@@ -13,6 +13,7 @@ All URIs are relative to *https://api.wall.et*
 | [**CreateVirtualBusinessCardVCard**](InteractionsApi.md#createvirtualbusinesscardvcard) | **GET** /wallet/virtualBusinessCard/vCard/{id} | Download a non-representative&#39;s Virtual Business Card |
 | [**FetchActiveDynamicVouchers**](InteractionsApi.md#fetchactivedynamicvouchers) | **GET** /wallet/dyanmicVoucher/fetchActive | Get a merchant&#39;s active dynamic vouchers |
 | [**FetchActivePrizeGamePromotion**](InteractionsApi.md#fetchactiveprizegamepromotion) | **GET** /wallet/prizeGame/active/{merchantID} | Get the active prize-game promotion Guest-facing read that drives the game UI and the Official Rules surface: sponsor (the merchant), title, honest odds disclosure, prize list, play limits, and the minimum age. Returns { active: false } when the merchant has no live promotion for the game. |
+| [**FetchActivePrizeGamePromotionForGuest**](InteractionsApi.md#fetchactiveprizegamepromotionforguest) | **POST** /wallet/prizeGame/active/{merchantID} | Get the active prize-game promotion, with this guest&#39;s plays left The same read as the GET, with the guest&#39;s phone-verification token in the body instead of the URL, so it stays out of proxy access logs. Returns playsRemaining when the token is valid. |
 | [**FetchAdvertisementCreditScansFromList**](InteractionsApi.md#fetchadvertisementcreditscansfromlist) | **POST** /wallet/advertisementCredit/fetchScans/{merchantID} | Get multiple credit scans w/ array of IDs |
 | [**FetchAllStaticVouchersAssociatedWithCustomerWithVoucherID**](InteractionsApi.md#fetchallstaticvouchersassociatedwithcustomerwithvoucherid) | **GET** /wallet/staticVoucher/all | Get a customer&#39;s static vouchers on the basis of a given voucher ID |
 | [**FetchCustomerTicketsWithToken**](InteractionsApi.md#fetchcustomerticketswithtoken) | **POST** /wallet/tickets/fetchCustomerTicketsWithToken | Get a customer&#39;s upcoming tickets via phone verification token |
@@ -878,6 +879,103 @@ No authorization required
 ### HTTP request headers
 
  - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+<a id="fetchactiveprizegamepromotionforguest"></a>
+# **FetchActivePrizeGamePromotionForGuest**
+> WTPrizeGameActivePromotion FetchActivePrizeGamePromotionForGuest (string merchantID, WTPrizeGameActiveRequest wTPrizeGameActiveRequest)
+
+Get the active prize-game promotion, with this guest's plays left The same read as the GET, with the guest's phone-verification token in the body instead of the URL, so it stays out of proxy access logs. Returns playsRemaining when the token is valid.
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class FetchActivePrizeGamePromotionForGuestExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new InteractionsApi(httpClient, config, httpClientHandler);
+            var merchantID = "merchantID_example";  // string | 
+            var wTPrizeGameActiveRequest = new WTPrizeGameActiveRequest(); // WTPrizeGameActiveRequest | 
+
+            try
+            {
+                // Get the active prize-game promotion, with this guest's plays left The same read as the GET, with the guest's phone-verification token in the body instead of the URL, so it stays out of proxy access logs. Returns playsRemaining when the token is valid.
+                WTPrizeGameActivePromotion result = apiInstance.FetchActivePrizeGamePromotionForGuest(merchantID, wTPrizeGameActiveRequest);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling InteractionsApi.FetchActivePrizeGamePromotionForGuest: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the FetchActivePrizeGamePromotionForGuestWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Get the active prize-game promotion, with this guest's plays left The same read as the GET, with the guest's phone-verification token in the body instead of the URL, so it stays out of proxy access logs. Returns playsRemaining when the token is valid.
+    ApiResponse<WTPrizeGameActivePromotion> response = apiInstance.FetchActivePrizeGamePromotionForGuestWithHttpInfo(merchantID, wTPrizeGameActiveRequest);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling InteractionsApi.FetchActivePrizeGamePromotionForGuestWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **merchantID** | **string** |  |  |
+| **wTPrizeGameActiveRequest** | [**WTPrizeGameActiveRequest**](WTPrizeGameActiveRequest.md) |  |  |
+
+### Return type
+
+[**WTPrizeGameActivePromotion**](WTPrizeGameActivePromotion.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
 

@@ -4,6 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**ClaimByDate** | **DateTime** |  | [optional] 
+**ClaimTerms** | **string** |  | [optional] 
+**ItemID** | **string** |  | [optional] 
 **Title** | **string** |  | [optional] 
 **ScanID** | **string** |  | 
 **AdvertisementCreditID** | **string** |  | 

@@ -6,11 +6,11 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.68.0**, built 2026-11-25T22:28:14.181Z
+    **Spec version 2.68.1**, built 2026-11-30T20:02:20.726Z
   license:
     name: https://wallet.law
   title: wallet-api
-  version: 2.68.0
+  version: 2.68.1
 servers:
 - description: Production API
   url: https://api.wall.et
@@ -5022,8 +5022,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:11.017Z
-                    updatedAt: 2026-11-25T22:26:11.017Z
+                    createdAt: 2026-11-30T20:00:11.164Z
+                    updatedAt: 2026-11-30T20:00:11.164Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -25251,8 +25251,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-25T22:26:15.555Z
-                    updatedAt: 2026-11-25T22:26:15.555Z
+                    createdAt: 2026-11-30T20:00:16.444Z
+                    updatedAt: 2026-11-30T20:00:16.444Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25326,8 +25326,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-25T22:26:15.516Z
-                    updatedAt: 2026-11-25T22:26:15.516Z
+                    createdAt: 2026-11-30T20:00:16.401Z
+                    updatedAt: 2026-11-30T20:00:16.401Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25401,8 +25401,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-25T22:26:15.560Z
-                    updatedAt: 2026-11-25T22:26:15.560Z
+                    createdAt: 2026-11-30T20:00:16.449Z
+                    updatedAt: 2026-11-30T20:00:16.449Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25482,8 +25482,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-25T22:26:15.542Z
-                    updatedAt: 2026-11-25T22:26:15.542Z
+                    createdAt: 2026-11-30T20:00:16.429Z
+                    updatedAt: 2026-11-30T20:00:16.429Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25583,8 +25583,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-25T22:26:15.527Z
-                    updatedAt: 2026-11-25T22:26:15.527Z
+                    createdAt: 2026-11-30T20:00:16.412Z
+                    updatedAt: 2026-11-30T20:00:16.412Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25880,8 +25880,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.677Z
-                    updatedAt: 2026-11-25T22:26:15.677Z
+                    createdAt: 2026-11-30T20:00:16.592Z
+                    updatedAt: 2026-11-30T20:00:16.592Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -25958,8 +25958,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.623Z
-                    updatedAt: 2026-11-25T22:26:15.623Z
+                    createdAt: 2026-11-30T20:00:16.534Z
+                    updatedAt: 2026-11-30T20:00:16.534Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26036,8 +26036,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.682Z
-                    updatedAt: 2026-11-25T22:26:15.682Z
+                    createdAt: 2026-11-30T20:00:16.596Z
+                    updatedAt: 2026-11-30T20:00:16.596Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26120,8 +26120,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.664Z
-                    updatedAt: 2026-11-25T22:26:15.664Z
+                    createdAt: 2026-11-30T20:00:16.577Z
+                    updatedAt: 2026-11-30T20:00:16.577Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26224,8 +26224,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.638Z
-                    updatedAt: 2026-11-25T22:26:15.638Z
+                    createdAt: 2026-11-30T20:00:16.546Z
+                    updatedAt: 2026-11-30T20:00:16.546Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26469,8 +26469,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.823Z
-                    updatedAt: 2026-11-25T22:26:15.823Z
+                    createdAt: 2026-11-30T20:00:16.746Z
+                    updatedAt: 2026-11-30T20:00:16.746Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -26556,8 +26556,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.771Z
-                    updatedAt: 2026-11-25T22:26:15.771Z
+                    createdAt: 2026-11-30T20:00:16.683Z
+                    updatedAt: 2026-11-30T20:00:16.683Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26644,8 +26644,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.827Z
-                    updatedAt: 2026-11-25T22:26:15.827Z
+                    createdAt: 2026-11-30T20:00:16.751Z
+                    updatedAt: 2026-11-30T20:00:16.751Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26738,8 +26738,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.809Z
-                    updatedAt: 2026-11-25T22:26:15.809Z
+                    createdAt: 2026-11-30T20:00:16.728Z
+                    updatedAt: 2026-11-30T20:00:16.728Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26852,8 +26852,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.782Z
-                    updatedAt: 2026-11-25T22:26:15.782Z
+                    createdAt: 2026-11-30T20:00:16.697Z
+                    updatedAt: 2026-11-30T20:00:16.697Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27075,8 +27075,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.833Z
-                    updatedAt: 2026-11-25T22:26:15.833Z
+                    createdAt: 2026-11-30T20:00:16.758Z
+                    updatedAt: 2026-11-30T20:00:16.758Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27205,8 +27205,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.901Z
-                    updatedAt: 2026-11-25T22:26:15.901Z
+                    createdAt: 2026-11-30T20:00:16.840Z
+                    updatedAt: 2026-11-30T20:00:16.840Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27421,8 +27421,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.886Z
-                    updatedAt: 2026-11-25T22:26:15.886Z
+                    createdAt: 2026-11-30T20:00:16.823Z
+                    updatedAt: 2026-11-30T20:00:16.823Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27572,8 +27572,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.916Z
-                    updatedAt: 2026-11-25T22:26:15.916Z
+                    createdAt: 2026-11-30T20:00:16.862Z
+                    updatedAt: 2026-11-30T20:00:16.862Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -27696,8 +27696,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:15.924Z
-                    updatedAt: 2026-11-25T22:26:15.924Z
+                    createdAt: 2026-11-30T20:00:16.871Z
+                    updatedAt: 2026-11-30T20:00:16.871Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -29159,6 +29159,52 @@ paths:
       summary: Get redemption log
       tags:
       - Merchant Credits
+  /prizePromotions/itemRules:
+    get:
+      operationId: fetchPrizeItemRules
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTPrizeItemRules"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: |-
+        The rules a prize-game item must meet
+        The label length limit, the claim-terms length limit, and the word lists a label may not use: words that
+        read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is
+        checked against the same rules.
+      tags:
+      - Prizes
   /v2/prizePromotions:
     post:
       operationId: createPrizePromotion
@@ -29220,10 +29266,11 @@ paths:
       - api_token: []
       summary: |-
         Create a prize-game promotion
-        Creates one instant-win promotion for the authenticated merchant. Guardrails enforced:
-        purchase-independent trigger only, odds within (0,1], currency-valued prizes belonging to
-        the merchant, total prize-pool value above $500 requires registration attestation, minimum
-        age 18, and only one live promotion per game type.
+        Creates one instant-win promotion for the authenticated merchant. Every play wins one of its
+        items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent
+        trigger only; items are claimable things, never cash, credit, gift cards or restricted products;
+        a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York
+        registration or exclusion; minimum age 18; and one live promotion per game type.
       tags:
       - Prizes
   /v2/prizePromotions/all:
@@ -29407,8 +29454,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.185Z
-                    updatedAt: 2026-11-25T22:26:16.185Z
+                    createdAt: 2026-11-30T20:00:17.221Z
+                    updatedAt: 2026-11-30T20:00:17.221Z
                     isActive: true
               schema:
                 items:
@@ -29504,8 +29551,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.189Z
-                    updatedAt: 2026-11-25T22:26:16.189Z
+                    createdAt: 2026-11-30T20:00:17.224Z
+                    updatedAt: 2026-11-30T20:00:17.224Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -29798,8 +29845,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.203Z
-                    updatedAt: 2026-11-25T22:26:16.203Z
+                    createdAt: 2026-11-30T20:00:17.239Z
+                    updatedAt: 2026-11-30T20:00:17.239Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30181,8 +30228,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.254Z
-                    updatedAt: 2026-11-25T22:26:16.254Z
+                    createdAt: 2026-11-30T20:00:17.297Z
+                    updatedAt: 2026-11-30T20:00:17.297Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30281,8 +30328,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.271Z
-                    updatedAt: 2026-11-25T22:26:16.271Z
+                    createdAt: 2026-11-30T20:00:17.314Z
+                    updatedAt: 2026-11-30T20:00:17.314Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30374,8 +30421,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.311Z
-                    updatedAt: 2026-11-25T22:26:16.311Z
+                    createdAt: 2026-11-30T20:00:17.359Z
+                    updatedAt: 2026-11-30T20:00:17.359Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30467,8 +30514,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.325Z
-                    updatedAt: 2026-11-25T22:26:16.325Z
+                    createdAt: 2026-11-30T20:00:17.376Z
+                    updatedAt: 2026-11-30T20:00:17.376Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30561,8 +30608,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.339Z
-                    updatedAt: 2026-11-25T22:26:16.339Z
+                    createdAt: 2026-11-30T20:00:17.397Z
+                    updatedAt: 2026-11-30T20:00:17.397Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -30654,8 +30701,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.345Z
-                    updatedAt: 2026-11-25T22:26:16.345Z
+                    createdAt: 2026-11-30T20:00:17.404Z
+                    updatedAt: 2026-11-30T20:00:17.404Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -30753,8 +30800,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-25T22:26:16.349Z
-                    updatedAt: 2026-11-25T22:26:16.349Z
+                    createdAt: 2026-11-30T20:00:17.410Z
+                    updatedAt: 2026-11-30T20:00:17.410Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31158,7 +31205,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-25T22:26:16.366Z
+                    dateTimeLastViewed: 2026-11-30T20:00:17.438Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31181,8 +31228,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-25T22:26:16.366Z
-                    updatedAt: 2026-11-25T22:26:16.366Z
+                    createdAt: 2026-11-30T20:00:17.438Z
+                    updatedAt: 2026-11-30T20:00:17.438Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31271,7 +31318,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-25T22:26:16.374Z
+                    dateTimeLastViewed: 2026-11-30T20:00:17.447Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31294,8 +31341,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-25T22:26:16.374Z
-                    updatedAt: 2026-11-25T22:26:16.374Z
+                    createdAt: 2026-11-30T20:00:17.447Z
+                    updatedAt: 2026-11-30T20:00:17.447Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31391,7 +31438,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-25T22:26:16.408Z
+                    dateTimeLastViewed: 2026-11-30T20:00:17.492Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31414,8 +31461,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-25T22:26:16.408Z
-                    updatedAt: 2026-11-25T22:26:16.408Z
+                    createdAt: 2026-11-30T20:00:17.492Z
+                    updatedAt: 2026-11-30T20:00:17.492Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -36816,6 +36863,63 @@ paths:
         Guest-facing read that drives the game UI and the Official Rules surface: sponsor (the
         merchant), title, honest odds disclosure, prize list, play limits, and the minimum age.
         Returns { active: false } when the merchant has no live promotion for the game.
+      tags:
+      - Interactions
+    post:
+      operationId: fetchActivePrizeGamePromotionForGuest
+      parameters:
+      - explode: false
+        in: path
+        name: merchantID
+        required: true
+        schema:
+          $ref: "#/components/schemas/NanoID"
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTPrizeGameActiveRequest"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTPrizeGameActivePromotion"
+          description: Ok
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security: []
+      summary: |-
+        Get the active prize-game promotion, with this guest's plays left
+        The same read as the GET, with the guest's phone-verification token in the body instead of the URL, so it
+        stays out of proxy access logs. Returns playsRemaining when the token is valid.
       tags:
       - Interactions
   /wallet/prizeGame/play:
@@ -56545,18 +56649,49 @@ components:
       - length
       - results
       - total
-    WTPrizeGameType:
-      enum:
-      - wheel
-      - dice
-      - card
-      - scratch
+    WTPrizeItemRules:
+      additionalProperties: false
+      example:
+        maxLabelLength: 0
+        maxClaimTermsLength: 6
+        valueTerms:
+        - valueTerms
+        - valueTerms
+        restrictedTerms:
+        - restrictedTerms
+        - restrictedTerms
+        maxPrizePoolValueCents: 1
+      properties:
+        maxLabelLength:
+          format: int32
+          type: integer
+        maxClaimTermsLength:
+          format: int32
+          type: integer
+        valueTerms:
+          items:
+            type: string
+          type: array
+          default: null
+        restrictedTerms:
+          items:
+            type: string
+          type: array
+          default: null
+        maxPrizePoolValueCents:
+          format: int32
+          type: integer
+      required:
+      - maxClaimTermsLength
+      - maxLabelLength
+      - restrictedTerms
+      - valueTerms
     WTPrizePromotionPrizeTier:
       additionalProperties: false
       example:
         advertisementCreditID: AC7y7huhdhhd
         inventory: 10
-        awardedCount: 0
+        awardedCount: 6
       properties:
         advertisementCreditID:
           example: AC7y7huhdhhd
@@ -56573,6 +56708,116 @@ components:
       required:
       - advertisementCreditID
       - inventory
+    WTPrizePromotionItem:
+      additionalProperties: false
+      example:
+        label: Free coffee
+        retailValueCents: 450
+        oddsBasisPoints: 2500
+        quantity: 50
+        claimTerms: Show this prize at the front counter.
+        claimByDate: 2000-01-23T04:56:07.000+00:00
+        id: id
+        remaining: 1
+        advertisementCreditID: advertisementCreditID
+      properties:
+        label:
+          example: Free coffee
+          maxLength: 24
+          minLength: 1
+          type: string
+        retailValueCents:
+          example: 450
+          format: int32
+          minimum: 1
+          type: integer
+        oddsBasisPoints:
+          example: 2500
+          format: int32
+          maximum: 10000
+          minimum: 1
+          type: integer
+        quantity:
+          example: 50
+          format: int32
+          minimum: 1
+          type: integer
+        claimTerms:
+          example: Show this prize at the front counter.
+          maxLength: 280
+          minLength: 1
+          type: string
+        claimByDate:
+          format: date-time
+          type: string
+        id:
+          type: string
+        remaining:
+          format: int32
+          type: integer
+        advertisementCreditID:
+          type: string
+      required:
+      - claimByDate
+      - claimTerms
+      - id
+      - label
+      - oddsBasisPoints
+      - quantity
+      - remaining
+      - retailValueCents
+    WTPrizeGameType:
+      enum:
+      - wheel
+      - dice
+      - card
+      - scratch
+    WTPrizePromotionItemCreateParams:
+      additionalProperties: false
+      example:
+        label: Free coffee
+        retailValueCents: 450
+        oddsBasisPoints: 2500
+        quantity: 50
+        claimTerms: Show this prize at the front counter.
+        claimByDate: 2000-01-23T04:56:07.000+00:00
+      properties:
+        label:
+          example: Free coffee
+          maxLength: 24
+          minLength: 1
+          type: string
+        retailValueCents:
+          example: 450
+          format: int32
+          minimum: 1
+          type: integer
+        oddsBasisPoints:
+          example: 2500
+          format: int32
+          maximum: 10000
+          minimum: 1
+          type: integer
+        quantity:
+          example: 50
+          format: int32
+          minimum: 1
+          type: integer
+        claimTerms:
+          example: Show this prize at the front counter.
+          maxLength: 280
+          minLength: 1
+          type: string
+        claimByDate:
+          format: date-time
+          type: string
+      required:
+      - claimByDate
+      - claimTerms
+      - label
+      - oddsBasisPoints
+      - quantity
+      - retailValueCents
     WTPrizeGamePlayLimitPeriod:
       enum:
       - day
@@ -56582,30 +56827,65 @@ components:
       - wallet_open
       - daily_free_play
       - public_code
+    WTPrizePromotionLargePoolStates:
+      enum:
+      - registered
+      - excluded
     WTPrizePromotion:
       additionalProperties: false
       example:
         gameType: wheel
         title: Spin & Win July
-        winOdds: 0.2
+        winOdds: 0.8008281904610115
         prizeTiers:
         - advertisementCreditID: AC7y7huhdhhd
           inventory: 10
-          awardedCount: 0
+          awardedCount: 6
         - advertisementCreditID: AC7y7huhdhhd
           inventory: 10
-          awardedCount: 0
+          awardedCount: 6
+        items:
+        - label: Free coffee
+          retailValueCents: 450
+          oddsBasisPoints: 2500
+          quantity: 50
+          claimTerms: Show this prize at the front counter.
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+          id: id
+          remaining: 1
+          advertisementCreditID: advertisementCreditID
+        - label: Free coffee
+          retailValueCents: 450
+          oddsBasisPoints: 2500
+          quantity: 50
+          claimTerms: Show this prize at the front counter.
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+          id: id
+          remaining: 1
+          advertisementCreditID: advertisementCreditID
+        noRestrictedItemsAttested: true
+        sponsorTermsAccepted: true
+        sponsorLegalName: sponsorLegalName
         perGuestPlayLimit: 1
         playLimitPeriod: day
         startDate: 2000-01-23T04:56:07.000+00:00
         endDate: 2000-01-23T04:56:07.000+00:00
+        timeZone: America/Los_Angeles
         triggerType: wallet_open
         minimumAge: 18
         registrationAttested: true
+        largePoolStates: registered
+        floridaNewYorkRegistrationAttested: true
         id: id
+        excludedStates:
+        - excludedStates
+        - excludedStates
+        sponsorTermsAcceptedAt: 2000-01-23T04:56:07.000+00:00
+        sponsorAddress: sponsorAddress
+        sponsorState: California
         merchantID: merchantID
         isActive: true
-        totalPrizePoolValue: 1
+        totalPrizePoolValue: 5
         oddsDisclosure: oddsDisclosure
       properties:
         gameType:
@@ -56615,16 +56895,25 @@ components:
           minLength: 1
           type: string
         winOdds:
-          example: 0.2
           format: double
-          maximum: 1
-          minimum: 0.0000010
           type: number
         prizeTiers:
           items:
             $ref: "#/components/schemas/WTPrizePromotionPrizeTier"
           type: array
           default: null
+        items:
+          items:
+            $ref: "#/components/schemas/WTPrizePromotionItem"
+          type: array
+          default: null
+        noRestrictedItemsAttested:
+          type: boolean
+        sponsorTermsAccepted:
+          type: boolean
+        sponsorLegalName:
+          maxLength: 120
+          type: string
         perGuestPlayLimit:
           example: 1
           format: int32
@@ -56638,6 +56927,9 @@ components:
         endDate:
           format: date-time
           type: string
+        timeZone:
+          example: America/Los_Angeles
+          type: string
         triggerType:
           $ref: "#/components/schemas/WTPrizeGameTrigger"
         minimumAge:
@@ -56646,7 +56938,24 @@ components:
           type: integer
         registrationAttested:
           type: boolean
+        largePoolStates:
+          $ref: "#/components/schemas/WTPrizePromotionLargePoolStates"
+        floridaNewYorkRegistrationAttested:
+          type: boolean
         id:
+          type: string
+        excludedStates:
+          items:
+            type: string
+          type: array
+          default: null
+        sponsorTermsAcceptedAt:
+          format: date-time
+          type: string
+        sponsorAddress:
+          type: string
+        sponsorState:
+          example: California
           type: string
         merchantID:
           type: string
@@ -56673,25 +56982,44 @@ components:
       - triggerType
       - winOdds
     WTPrizePromotionCreateParams:
-      additionalProperties: {}
+      additionalProperties: false
       example:
         gameType: wheel
         title: Spin & Win July
-        winOdds: 0.2
+        winOdds: 1
         prizeTiers:
         - advertisementCreditID: AC7y7huhdhhd
           inventory: 10
-          awardedCount: 0
+          awardedCount: 6
         - advertisementCreditID: AC7y7huhdhhd
           inventory: 10
-          awardedCount: 0
+          awardedCount: 6
+        items:
+        - label: Free coffee
+          retailValueCents: 450
+          oddsBasisPoints: 2500
+          quantity: 50
+          claimTerms: Show this prize at the front counter.
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+        - label: Free coffee
+          retailValueCents: 450
+          oddsBasisPoints: 2500
+          quantity: 50
+          claimTerms: Show this prize at the front counter.
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+        noRestrictedItemsAttested: true
+        sponsorTermsAccepted: true
+        sponsorLegalName: sponsorLegalName
         perGuestPlayLimit: 1
         playLimitPeriod: day
         startDate: 2000-01-23T04:56:07.000+00:00
         endDate: 2000-01-23T04:56:07.000+00:00
+        timeZone: America/Los_Angeles
         triggerType: wallet_open
         minimumAge: 18
         registrationAttested: true
+        largePoolStates: registered
+        floridaNewYorkRegistrationAttested: true
       properties:
         gameType:
           $ref: "#/components/schemas/WTPrizeGameType"
@@ -56700,7 +57028,7 @@ components:
           minLength: 1
           type: string
         winOdds:
-          example: 0.2
+          example: 1
           format: double
           maximum: 1
           minimum: 0.0000010
@@ -56710,6 +57038,18 @@ components:
             $ref: "#/components/schemas/WTPrizePromotionPrizeTier"
           type: array
           default: null
+        items:
+          items:
+            $ref: "#/components/schemas/WTPrizePromotionItemCreateParams"
+          type: array
+          default: null
+        noRestrictedItemsAttested:
+          type: boolean
+        sponsorTermsAccepted:
+          type: boolean
+        sponsorLegalName:
+          maxLength: 120
+          type: string
         perGuestPlayLimit:
           example: 1
           format: int32
@@ -56723,6 +57063,9 @@ components:
         endDate:
           format: date-time
           type: string
+        timeZone:
+          example: America/Los_Angeles
+          type: string
         triggerType:
           $ref: "#/components/schemas/WTPrizeGameTrigger"
         minimumAge:
@@ -56731,16 +57074,18 @@ components:
           type: integer
         registrationAttested:
           type: boolean
+        largePoolStates:
+          $ref: "#/components/schemas/WTPrizePromotionLargePoolStates"
+        floridaNewYorkRegistrationAttested:
+          type: boolean
       required:
       - endDate
       - gameType
       - perGuestPlayLimit
       - playLimitPeriod
-      - prizeTiers
       - startDate
       - title
       - triggerType
-      - winOdds
     WTPrizePromotionUpdateParams:
       additionalProperties: false
       example:
@@ -59679,6 +60024,11 @@ components:
       - wave
       - pill
       - photo
+    WTWalletCornerStyle:
+      enum:
+      - ""
+      - square
+      - round
     WTBrandingFooterLink:
       additionalProperties: false
       example:
@@ -59698,6 +60048,11 @@ components:
         headerBackgroundColor: "#F10A44"
         headerButtonColor: "#FFFFFF"
         headerStyle: wave
+        pageBackgroundColor: "#f4f1ea"
+        cardBackgroundColor: "#ffffff"
+        cardTextColor: "#1d2b3a"
+        accentColor: "#e4572e"
+        cornerStyle: round
         leftMenuHeaderBackgroundColor: "#050343"
         leftMenuHeaderFontColor: "#812934"
         leftMenuSectionBackgroundColor: "#812934"
@@ -59807,6 +60162,26 @@ components:
           allOf:
           - $ref: "#/components/schemas/WTWalletHeaderStyle"
           example: wave
+        pageBackgroundColor:
+          example: "#f4f1ea"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cardBackgroundColor:
+          example: "#ffffff"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cardTextColor:
+          example: "#1d2b3a"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        accentColor:
+          example: "#e4572e"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cornerStyle:
+          allOf:
+          - $ref: "#/components/schemas/WTWalletCornerStyle"
+          example: round
         leftMenuHeaderBackgroundColor:
           example: "#050343"
           type: string
@@ -60625,6 +61000,53 @@ components:
       - status
       - transactionType
       - updatedAt
+    WTPrizeGameItem:
+      additionalProperties: false
+      example:
+        id: id
+        label: label
+        retailValueCents: 5
+        oddsBasisPoints: 5
+        currentOddsBasisPoints: 2.3021358869347655
+        quantity: 7
+        remaining: 9
+        claimTerms: claimTerms
+        claimByDate: 2000-01-23T04:56:07.000+00:00
+      properties:
+        id:
+          type: string
+        label:
+          type: string
+        retailValueCents:
+          format: int32
+          type: integer
+        oddsBasisPoints:
+          format: int32
+          type: integer
+        currentOddsBasisPoints:
+          format: double
+          type: number
+        quantity:
+          format: int32
+          type: integer
+        remaining:
+          format: int32
+          type: integer
+        claimTerms:
+          type: string
+        claimByDate:
+          format: date-time
+          type: string
+      required:
+      - claimByDate
+      - claimTerms
+      - currentOddsBasisPoints
+      - id
+      - label
+      - oddsBasisPoints
+      - quantity
+      - remaining
+      - retailValueCents
     WTPrizeGameActivePromotion:
       additionalProperties: false
       example:
@@ -60632,18 +61054,45 @@ components:
         promotionID: promotionID
         gameType: wheel
         sponsorName: sponsorName
+        sponsorLegalName: sponsorLegalName
+        sponsorAddress: sponsorAddress
+        sponsorState: California
         title: title
         oddsDisclosure: oddsDisclosure
         minimumAge: 0
         startDate: 2000-01-23T04:56:07.000+00:00
         endDate: 2000-01-23T04:56:07.000+00:00
+        timeZone: America/Los_Angeles
         perGuestPlayLimit: 6
         playLimitPeriod: day
+        playsRemaining: 1
         prizes:
         - discountValueDisplay: discountValueDisplay
           title: title
         - discountValueDisplay: discountValueDisplay
           title: title
+        items:
+        - id: id
+          label: label
+          retailValueCents: 5
+          oddsBasisPoints: 5
+          currentOddsBasisPoints: 2.3021358869347655
+          quantity: 7
+          remaining: 9
+          claimTerms: claimTerms
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+        - id: id
+          label: label
+          retailValueCents: 5
+          oddsBasisPoints: 5
+          currentOddsBasisPoints: 2.3021358869347655
+          quantity: 7
+          remaining: 9
+          claimTerms: claimTerms
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+        excludedStates:
+        - excludedStates
+        - excludedStates
         noPurchaseNecessary: true
       properties:
         active:
@@ -60653,6 +61102,13 @@ components:
         gameType:
           $ref: "#/components/schemas/WTPrizeGameType"
         sponsorName:
+          type: string
+        sponsorLegalName:
+          type: string
+        sponsorAddress:
+          type: string
+        sponsorState:
+          example: California
           type: string
         title:
           type: string
@@ -60667,20 +61123,48 @@ components:
         endDate:
           format: date-time
           type: string
+        timeZone:
+          example: America/Los_Angeles
+          type: string
         perGuestPlayLimit:
           format: int32
           type: integer
         playLimitPeriod:
           $ref: "#/components/schemas/WTPrizeGamePlayLimitPeriod"
+        playsRemaining:
+          format: int32
+          type: integer
         prizes:
           items:
             $ref: "#/components/schemas/WTPrizeGameActivePromotion_prizes_inner"
+          type: array
+          default: null
+        items:
+          items:
+            $ref: "#/components/schemas/WTPrizeGameItem"
+          type: array
+          default: null
+        excludedStates:
+          items:
+            type: string
           type: array
           default: null
         noPurchaseNecessary:
           type: boolean
       required:
       - active
+    WTPrizeGameActiveRequest:
+      additionalProperties: false
+      example:
+        gameType: wheel
+        phoneVerificationToken: phoneVerificationToken
+      properties:
+        gameType:
+          $ref: "#/components/schemas/WTPrizeGameType"
+        phoneVerificationToken:
+          type: string
+      required:
+      - gameType
     WTPrizeGamePlayResult:
       additionalProperties: false
       example:
@@ -60688,6 +61172,9 @@ components:
         playsRemaining: 0
         oddsDisclosure: oddsDisclosure
         prize:
+          claimByDate: 2000-01-23T04:56:07.000+00:00
+          claimTerms: claimTerms
+          itemID: itemID
           title: title
           scanID: scanID
           advertisementCreditID: advertisementCreditID
@@ -60712,6 +61199,7 @@ components:
       example:
         promotionID: promotionID
         phoneVerificationToken: phoneVerificationToken
+        excludedStatesResidencyConfirmed: true
       properties:
         promotionID:
           minLength: 1
@@ -60719,6 +61207,8 @@ components:
         phoneVerificationToken:
           minLength: 1
           type: string
+        excludedStatesResidencyConfirmed:
+          type: boolean
       required:
       - phoneVerificationToken
       - promotionID
@@ -60728,6 +61218,11 @@ components:
         headerBackgroundColor: headerBackgroundColor
         headerButtonColor: headerButtonColor
         headerStyle: wave
+        pageBackgroundColor: "#f4f1ea"
+        cardBackgroundColor: "#ffffff"
+        cardTextColor: "#1d2b3a"
+        accentColor: "#e4572e"
+        cornerStyle: round
         leftMenuHeaderBackgroundColor: leftMenuHeaderBackgroundColor
         leftMenuHeaderFontColor: leftMenuHeaderFontColor
         leftMenuSectionBackgroundColor: leftMenuSectionBackgroundColor
@@ -60840,6 +61335,26 @@ components:
           allOf:
           - $ref: "#/components/schemas/WTWalletHeaderStyle"
           example: wave
+        pageBackgroundColor:
+          example: "#f4f1ea"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cardBackgroundColor:
+          example: "#ffffff"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cardTextColor:
+          example: "#1d2b3a"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        accentColor:
+          example: "#e4572e"
+          pattern: "^(#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}))?$"
+          type: string
+        cornerStyle:
+          allOf:
+          - $ref: "#/components/schemas/WTWalletCornerStyle"
+          example: round
         leftMenuHeaderBackgroundColor:
           type: string
         leftMenuHeaderFontColor:
@@ -64077,10 +64592,20 @@ components:
       - title
     WTPrizeGamePlayResult_prize:
       example:
+        claimByDate: 2000-01-23T04:56:07.000+00:00
+        claimTerms: claimTerms
+        itemID: itemID
         title: title
         scanID: scanID
         advertisementCreditID: advertisementCreditID
       properties:
+        claimByDate:
+          format: date-time
+          type: string
+        claimTerms:
+          type: string
+        itemID:
+          type: string
         title:
           type: string
         scanID:

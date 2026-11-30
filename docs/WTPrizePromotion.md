@@ -8,14 +8,25 @@ Name | Type | Description | Notes
 **Title** | **string** |  | 
 **WinOdds** | **double** |  | 
 **PrizeTiers** | [**List&lt;WTPrizePromotionPrizeTier&gt;**](WTPrizePromotionPrizeTier.md) |  | 
+**Items** | [**List&lt;WTPrizePromotionItem&gt;**](WTPrizePromotionItem.md) |  | [optional] 
+**NoRestrictedItemsAttested** | **bool** |  | [optional] 
+**SponsorTermsAccepted** | **bool** |  | [optional] 
+**SponsorLegalName** | **string** |  | [optional] 
 **PerGuestPlayLimit** | **int** |  | 
 **PlayLimitPeriod** | **WTPrizeGamePlayLimitPeriod** |  | 
 **StartDate** | **DateTime** |  | 
 **EndDate** | **DateTime** |  | 
+**VarTimeZone** | **string** |  | [optional] 
 **TriggerType** | **WTPrizeGameTrigger** |  | 
 **MinimumAge** | **int** |  | [optional] 
 **RegistrationAttested** | **bool** |  | [optional] 
+**LargePoolStates** | **WTPrizePromotionLargePoolStates** |  | [optional] 
+**FloridaNewYorkRegistrationAttested** | **bool** |  | [optional] 
 **Id** | **string** |  | 
+**ExcludedStates** | **List&lt;string&gt;** |  | [optional] 
+**SponsorTermsAcceptedAt** | **DateTime** |  | [optional] 
+**SponsorAddress** | **string** |  | [optional] 
+**SponsorState** | **string** |  | [optional] 
 **MerchantID** | **string** |  | 
 **IsActive** | **bool** |  | 
 **TotalPrizePoolValue** | **int** |  | 
