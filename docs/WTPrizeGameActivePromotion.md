@@ -27,6 +27,8 @@ Name | Type | Description | Notes
 **Items** | [**List&lt;WTPrizeGameItem&gt;**](WTPrizeGameItem.md) |  | [optional] 
 **ExcludedStates** | **List&lt;string&gt;** |  | [optional] 
 **NoPurchaseNecessary** | **bool** |  | [optional] 
+**State** | **WTPrizeGameState** |  | [optional] 
+**Placement** | **WTPrizeGamePlacement** |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

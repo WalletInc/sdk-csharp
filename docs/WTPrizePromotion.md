@@ -24,6 +24,7 @@ Name | Type | Description | Notes
 **RegistrationAttested** | **bool** |  | [optional] 
 **LargePoolStates** | **WTPrizePromotionLargePoolStates** |  | [optional] 
 **FloridaNewYorkRegistrationAttested** | **bool** |  | [optional] 
+**Placement** | **WTPrizeGamePlacement** |  | [optional] 
 **Id** | **string** |  | 
 **ExcludedStates** | **List&lt;string&gt;** |  | [optional] 
 **SponsorTermsAcceptedAt** | **DateTime** |  | [optional] 

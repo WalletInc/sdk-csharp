@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T03:13:19.888Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -57,6 +57,12 @@ namespace WalletInc.Model
         /// </summary>
         [DataMember(Name = "largePoolStates", EmitDefaultValue = false)]
         public WTPrizePromotionLargePoolStates? LargePoolStates { get; set; }
+
+        /// <summary>
+        /// Gets or Sets Placement
+        /// </summary>
+        [DataMember(Name = "placement", EmitDefaultValue = false)]
+        public WTPrizeGamePlacement? Placement { get; set; }
         /// <summary>
         /// Initializes a new instance of the <see cref="WTPrizePromotionCreateParams" /> class.
         /// </summary>
@@ -85,7 +91,8 @@ namespace WalletInc.Model
         /// <param name="registrationAttested">registrationAttested.</param>
         /// <param name="largePoolStates">largePoolStates.</param>
         /// <param name="floridaNewYorkRegistrationAttested">floridaNewYorkRegistrationAttested.</param>
-        public WTPrizePromotionCreateParams(WTPrizeGameType gameType = default, string title = default, double winOdds = default, List<WTPrizePromotionPrizeTier> prizeTiers = default, List<WTPrizePromotionItemCreateParams> items = default, bool noRestrictedItemsAttested = default, bool sponsorTermsAccepted = default, string sponsorLegalName = default, string freePlayLocation = default, string paymentDesignID = default, int perGuestPlayLimit = default, WTPrizeGamePlayLimitPeriod playLimitPeriod = default, DateTime startDate = default, DateTime endDate = default, string varTimeZone = default, WTPrizeGameTrigger triggerType = default, int minimumAge = default, bool registrationAttested = default, WTPrizePromotionLargePoolStates? largePoolStates = default, bool floridaNewYorkRegistrationAttested = default)
+        /// <param name="placement">placement.</param>
+        public WTPrizePromotionCreateParams(WTPrizeGameType gameType = default, string title = default, double winOdds = default, List<WTPrizePromotionPrizeTier> prizeTiers = default, List<WTPrizePromotionItemCreateParams> items = default, bool noRestrictedItemsAttested = default, bool sponsorTermsAccepted = default, string sponsorLegalName = default, string freePlayLocation = default, string paymentDesignID = default, int perGuestPlayLimit = default, WTPrizeGamePlayLimitPeriod playLimitPeriod = default, DateTime startDate = default, DateTime endDate = default, string varTimeZone = default, WTPrizeGameTrigger triggerType = default, int minimumAge = default, bool registrationAttested = default, WTPrizePromotionLargePoolStates? largePoolStates = default, bool floridaNewYorkRegistrationAttested = default, WTPrizeGamePlacement? placement = default)
         {
             this.GameType = gameType;
             // to ensure "title" is required (not null)
@@ -112,6 +119,7 @@ namespace WalletInc.Model
             this.RegistrationAttested = registrationAttested;
             this.LargePoolStates = largePoolStates;
             this.FloridaNewYorkRegistrationAttested = floridaNewYorkRegistrationAttested;
+            this.Placement = placement;
         }
 
         /// <summary>
@@ -256,6 +264,7 @@ namespace WalletInc.Model
             sb.Append("  RegistrationAttested: ").Append(RegistrationAttested).Append("\n");
             sb.Append("  LargePoolStates: ").Append(LargePoolStates).Append("\n");
             sb.Append("  FloridaNewYorkRegistrationAttested: ").Append(FloridaNewYorkRegistrationAttested).Append("\n");
+            sb.Append("  Placement: ").Append(Placement).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }

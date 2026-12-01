@@ -24,6 +24,7 @@ Name | Type | Description | Notes
 **RegistrationAttested** | **bool** |  | [optional] 
 **LargePoolStates** | **WTPrizePromotionLargePoolStates** |  | [optional] 
 **FloridaNewYorkRegistrationAttested** | **bool** |  | [optional] 
+**Placement** | **WTPrizeGamePlacement** |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

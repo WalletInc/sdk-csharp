@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T03:13:19.888Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -33,14 +33,22 @@ namespace WalletInc.Model
     [DataContract(Name = "WTPrizePromotionUpdateParams")]
     public partial class WTPrizePromotionUpdateParams : IValidatableObject
     {
+
+        /// <summary>
+        /// Gets or Sets Placement
+        /// </summary>
+        [DataMember(Name = "placement", EmitDefaultValue = false)]
+        public WTPrizeGamePlacement? Placement { get; set; }
         /// <summary>
         /// Initializes a new instance of the <see cref="WTPrizePromotionUpdateParams" /> class.
         /// </summary>
         /// <param name="isActive">isActive.</param>
+        /// <param name="placement">placement.</param>
         /// <param name="endDate">endDate.</param>
-        public WTPrizePromotionUpdateParams(bool isActive = default, DateTime endDate = default)
+        public WTPrizePromotionUpdateParams(bool isActive = default, WTPrizeGamePlacement? placement = default, DateTime endDate = default)
         {
             this.IsActive = isActive;
+            this.Placement = placement;
             this.EndDate = endDate;
         }
 
@@ -65,6 +73,7 @@ namespace WalletInc.Model
             StringBuilder sb = new StringBuilder();
             sb.Append("class WTPrizePromotionUpdateParams {\n");
             sb.Append("  IsActive: ").Append(IsActive).Append("\n");
+            sb.Append("  Placement: ").Append(Placement).Append("\n");
             sb.Append("  EndDate: ").Append(EndDate).Append("\n");
             sb.Append("}\n");
             return sb.ToString();

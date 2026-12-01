@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T03:13:19.888Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -51,6 +51,18 @@ namespace WalletInc.Model
         /// </summary>
         [DataMember(Name = "playLimitPeriod", EmitDefaultValue = false)]
         public WTPrizeGamePlayLimitPeriod? PlayLimitPeriod { get; set; }
+
+        /// <summary>
+        /// Gets or Sets State
+        /// </summary>
+        [DataMember(Name = "state", EmitDefaultValue = false)]
+        public WTPrizeGameState? State { get; set; }
+
+        /// <summary>
+        /// Gets or Sets Placement
+        /// </summary>
+        [DataMember(Name = "placement", EmitDefaultValue = false)]
+        public WTPrizeGamePlacement? Placement { get; set; }
         /// <summary>
         /// Initializes a new instance of the <see cref="WTPrizeGameActivePromotion" /> class.
         /// </summary>
@@ -82,7 +94,9 @@ namespace WalletInc.Model
         /// <param name="items">items.</param>
         /// <param name="excludedStates">excludedStates.</param>
         /// <param name="noPurchaseNecessary">noPurchaseNecessary.</param>
-        public WTPrizeGameActivePromotion(bool active = default, string promotionID = default, WTPrizeGameType? gameType = default, WTPrizeGameTrigger? triggerType = default, string sponsorName = default, string sponsorLegalName = default, string sponsorAddress = default, string sponsorState = default, bool isPlatformSponsor = default, string freePlayLocation = default, string title = default, string oddsDisclosure = default, int minimumAge = default, DateTime startDate = default, DateTime endDate = default, string varTimeZone = default, int perGuestPlayLimit = default, WTPrizeGamePlayLimitPeriod? playLimitPeriod = default, int playsRemaining = default, List<WTPrizeGameActivePromotionPrizesInner> prizes = default, List<WTPrizeGameItem> items = default, List<string> excludedStates = default, bool noPurchaseNecessary = default)
+        /// <param name="state">state.</param>
+        /// <param name="placement">placement.</param>
+        public WTPrizeGameActivePromotion(bool active = default, string promotionID = default, WTPrizeGameType? gameType = default, WTPrizeGameTrigger? triggerType = default, string sponsorName = default, string sponsorLegalName = default, string sponsorAddress = default, string sponsorState = default, bool isPlatformSponsor = default, string freePlayLocation = default, string title = default, string oddsDisclosure = default, int minimumAge = default, DateTime startDate = default, DateTime endDate = default, string varTimeZone = default, int perGuestPlayLimit = default, WTPrizeGamePlayLimitPeriod? playLimitPeriod = default, int playsRemaining = default, List<WTPrizeGameActivePromotionPrizesInner> prizes = default, List<WTPrizeGameItem> items = default, List<string> excludedStates = default, bool noPurchaseNecessary = default, WTPrizeGameState? state = default, WTPrizeGamePlacement? placement = default)
         {
             this.Active = active;
             this.PromotionID = promotionID;
@@ -107,6 +121,8 @@ namespace WalletInc.Model
             this.Items = items;
             this.ExcludedStates = excludedStates;
             this.NoPurchaseNecessary = noPurchaseNecessary;
+            this.State = state;
+            this.Placement = placement;
         }
 
         /// <summary>
@@ -266,6 +282,8 @@ namespace WalletInc.Model
             sb.Append("  Items: ").Append(Items).Append("\n");
             sb.Append("  ExcludedStates: ").Append(ExcludedStates).Append("\n");
             sb.Append("  NoPurchaseNecessary: ").Append(NoPurchaseNecessary).Append("\n");
+            sb.Append("  State: ").Append(State).Append("\n");
+            sb.Append("  Placement: ").Append(Placement).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
