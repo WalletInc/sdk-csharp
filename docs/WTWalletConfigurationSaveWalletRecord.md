@@ -81,6 +81,8 @@ Name | Type | Description | Notes
 **SocialTwitterURL** | **string** |  | [optional] 
 **SocialLinkedInURL** | **string** |  | [optional] 
 **SocialTikTokURL** | **string** |  | [optional] 
+**SocialSpotifyURL** | **string** |  | [optional] 
+**SocialAppleMusicURL** | **string** |  | [optional] 
 **SocialBackgroundColor** | **string** |  | [optional] 
 **SocialFontColor** | **string** |  | [optional] 
 **PrimaryPhoneNumber** | **string** |  | [optional] 

@@ -215,7 +215,6 @@ docs/PickVSStaticVoucherExcludeKeyofVSStaticVoucherRedeemedAtOrRefundedAtOrLastV
 docs/PickVSStaticVoucherExcludeKeyofVSStaticVoucherRedeemedAtOrRefundedAtOrLastViewedAtRegisterID.md
 docs/PickWTEmailSubscriberUpdateParamsExcludeKeyofWTEmailSubscriberUpdateParamsId.md
 docs/PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail.md
-docs/PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday.md
 docs/PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber.md
 docs/PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID.md
 docs/PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId.md
@@ -439,6 +438,7 @@ docs/WTMemberUpdateAppliedReport.md
 docs/WTMemberUpdateJob.md
 docs/WTMemberUpdateJobRequest.md
 docs/WTMemberUpdateJobStatus.md
+docs/WTMemberUpdateParams.md
 docs/WTMemberUpdatePreviewReport.md
 docs/WTMemberUpdateRevertRefusal.md
 docs/WTMemberUpdateRevertRefusalReason.md
@@ -649,13 +649,7 @@ docs/WhatsNewStage.md
 docs/WixTerminalApi.md
 docs/WooCommerceTerminalApi.md
 git_push.sh
-src/WalletInc.Test/Model/WTPrizeGameActiveRequestTests.cs
-src/WalletInc.Test/Model/WTPrizeGameItemTests.cs
-src/WalletInc.Test/Model/WTPrizeItemRulesTests.cs
-src/WalletInc.Test/Model/WTPrizePromotionItemCreateParamsTests.cs
-src/WalletInc.Test/Model/WTPrizePromotionItemTests.cs
-src/WalletInc.Test/Model/WTPrizePromotionLargePoolStatesTests.cs
-src/WalletInc.Test/Model/WTWalletCornerStyleTests.cs
+src/WalletInc.Test/Model/WTMemberUpdateParamsTests.cs
 src/WalletInc.Test/WalletInc.Test.csproj
 src/WalletInc/Api/APIKeysApi.cs
 src/WalletInc/Api/AmenitiesApi.cs
@@ -915,7 +909,6 @@ src/WalletInc/Model/PickVSStaticVoucherExcludeKeyofVSStaticVoucherRedeemedAtOrRe
 src/WalletInc/Model/PickVSStaticVoucherExcludeKeyofVSStaticVoucherRedeemedAtOrRefundedAtOrLastViewedAtRegisterID.cs
 src/WalletInc/Model/PickWTEmailSubscriberUpdateParamsExcludeKeyofWTEmailSubscriberUpdateParamsId.cs
 src/WalletInc/Model/PickWTEmployeeCreateExcludeKeyofWTEmployeeCreateEmail.cs
-src/WalletInc/Model/PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday.cs
 src/WalletInc/Model/PickWTMerchantCreditMemberIDOrCreditAmountOrMobileNumber.cs
 src/WalletInc/Model/PickWTMerchantURLUpdateExcludeKeyofWTMerchantURLUpdateUrlID.cs
 src/WalletInc/Model/PickWTNewsArticleUpdateParamsExcludeKeyofWTNewsArticleUpdateParamsId.cs
@@ -1118,6 +1111,7 @@ src/WalletInc/Model/WTMemberUpdateAppliedReport.cs
 src/WalletInc/Model/WTMemberUpdateJob.cs
 src/WalletInc/Model/WTMemberUpdateJobRequest.cs
 src/WalletInc/Model/WTMemberUpdateJobStatus.cs
+src/WalletInc/Model/WTMemberUpdateParams.cs
 src/WalletInc/Model/WTMemberUpdatePreviewReport.cs
 src/WalletInc/Model/WTMemberUpdateRevertRefusal.cs
 src/WalletInc/Model/WTMemberUpdateRevertRefusalReason.cs

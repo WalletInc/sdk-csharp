@@ -4,16 +4,126 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
+| [**AdjustMemberPoints**](ClubMembersApi.md#adjustmemberpoints) | **POST** /membership/member/{memberID}/points/adjust | Adjust a member&#39;s points |
 | [**ArchiveMember**](ClubMembersApi.md#archivemember) | **DELETE** /v2/membership/member/{id} | Archive Member |
 | [**CreateMember**](ClubMembersApi.md#createmember) | **POST** /v2/membership/member | Create Member |
 | [**FetchMemberById**](ClubMembersApi.md#fetchmemberbyid) | **GET** /v2/membership/member/{id} | Get Member |
 | [**FetchMemberHistoryLog**](ClubMembersApi.md#fetchmemberhistorylog) | **POST** /v2/membership/member/history/log | Get Member history |
+| [**FetchMemberPointsLedger**](ClubMembersApi.md#fetchmemberpointsledger) | **GET** /membership/member/{memberID}/points/ledger | Get a member&#39;s points history |
 | [**FetchMemberRedemptionLog**](ClubMembersApi.md#fetchmemberredemptionlog) | **POST** /v2/membership/member/redemption/log | Get Member redemption log |
 | [**FetchMembersByPage**](ClubMembersApi.md#fetchmembersbypage) | **POST** /v2/membership/member/page | Get Members |
 | [**FetchMembersCount**](ClubMembersApi.md#fetchmemberscount) | **GET** /v2/membership/member/count | Count Members |
+| [**FetchPointsSettings**](ClubMembersApi.md#fetchpointssettings) | **GET** /membership/points/settings | Get points settings |
 | [**RestoreMember**](ClubMembersApi.md#restoremember) | **PATCH** /v2/membership/member/{id} | Restore Member |
+| [**SavePointsSettings**](ClubMembersApi.md#savepointssettings) | **PUT** /membership/points/settings | Save points settings |
 | [**SearchMembers**](ClubMembersApi.md#searchmembers) | **POST** /v2/membership/member/search | Search for Members |
 | [**UpdateMember**](ClubMembersApi.md#updatemember) | **PUT** /v2/membership/member/{id} | Update Member |
+
+<a id="adjustmemberpoints"></a>
+# **AdjustMemberPoints**
+> WTPointsAdjustResult AdjustMemberPoints (string memberID, WTPointsAdjustParams wTPointsAdjustParams)
+
+Adjust a member's points
+
+Adds or removes points with a reason. A change that would take the balance below zero is refused, not floored. Sending the same `idempotencyKey` again returns the original result with `replayed: true`.
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class AdjustMemberPointsExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // Configure API key authorization: api_token
+            config.AddApiKey("access-token", "YOUR_API_KEY");
+            // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+            // config.AddApiKeyPrefix("access-token", "Bearer");
+
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new ClubMembersApi(httpClient, config, httpClientHandler);
+            var memberID = "memberID_example";  // string | 
+            var wTPointsAdjustParams = new WTPointsAdjustParams(); // WTPointsAdjustParams | 
+
+            try
+            {
+                // Adjust a member's points
+                WTPointsAdjustResult result = apiInstance.AdjustMemberPoints(memberID, wTPointsAdjustParams);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling ClubMembersApi.AdjustMemberPoints: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the AdjustMemberPointsWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Adjust a member's points
+    ApiResponse<WTPointsAdjustResult> response = apiInstance.AdjustMemberPointsWithHttpInfo(memberID, wTPointsAdjustParams);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling ClubMembersApi.AdjustMemberPointsWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **memberID** | **string** |  |  |
+| **wTPointsAdjustParams** | [**WTPointsAdjustParams**](WTPointsAdjustParams.md) |  |  |
+
+### Return type
+
+[**WTPointsAdjustResult**](WTPointsAdjustResult.md)
+
+### Authorization
+
+[api_token](../README.md#api_token)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **401** | Authentication Failed |  -  |
+| **404** | Member not found |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 <a id="archivemember"></a>
 # **ArchiveMember**
@@ -421,6 +531,118 @@ catch (ApiException e)
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+<a id="fetchmemberpointsledger"></a>
+# **FetchMemberPointsLedger**
+> WTPointsLedgerPage FetchMemberPointsLedger (string memberID, int? pageNum = null, int? pageSize = null, DateTime? startDate = null, DateTime? endDate = null)
+
+Get a member's points history
+
+Every change to a member's points, newest first.
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class FetchMemberPointsLedgerExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // Configure API key authorization: api_token
+            config.AddApiKey("access-token", "YOUR_API_KEY");
+            // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+            // config.AddApiKeyPrefix("access-token", "Bearer");
+
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new ClubMembersApi(httpClient, config, httpClientHandler);
+            var memberID = "memberID_example";  // string | 
+            var pageNum = 1;  // int? |  (optional)  (default to 1)
+            var pageSize = 25;  // int? |  (optional)  (default to 25)
+            var startDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? |  (optional) 
+            var endDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? |  (optional) 
+
+            try
+            {
+                // Get a member's points history
+                WTPointsLedgerPage result = apiInstance.FetchMemberPointsLedger(memberID, pageNum, pageSize, startDate, endDate);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling ClubMembersApi.FetchMemberPointsLedger: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the FetchMemberPointsLedgerWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Get a member's points history
+    ApiResponse<WTPointsLedgerPage> response = apiInstance.FetchMemberPointsLedgerWithHttpInfo(memberID, pageNum, pageSize, startDate, endDate);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling ClubMembersApi.FetchMemberPointsLedgerWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **memberID** | **string** |  |  |
+| **pageNum** | **int?** |  | [optional] [default to 1] |
+| **pageSize** | **int?** |  | [optional] [default to 25] |
+| **startDate** | **DateTime?** |  | [optional]  |
+| **endDate** | **DateTime?** |  | [optional]  |
+
+### Return type
+
+[**WTPointsLedgerPage**](WTPointsLedgerPage.md)
+
+### Authorization
+
+[api_token](../README.md#api_token)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **401** | Authentication Failed |  -  |
+| **404** | Member not found |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 <a id="fetchmemberredemptionlog"></a>
 # **FetchMemberRedemptionLog**
 > MSMemberRedemptionPagination FetchMemberRedemptionLog (PaginationRequestWithIDAndWithoutSortOptions paginationRequestWithIDAndWithoutSortOptions)
@@ -719,6 +941,104 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+<a id="fetchpointssettings"></a>
+# **FetchPointsSettings**
+> WTPointsSettings FetchPointsSettings ()
+
+Get points settings
+
+Earning is off until the merchant switches it on. A merchant that never saved settings gets the defaults with `earningEnabled: false`.
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class FetchPointsSettingsExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // Configure API key authorization: api_token
+            config.AddApiKey("access-token", "YOUR_API_KEY");
+            // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+            // config.AddApiKeyPrefix("access-token", "Bearer");
+
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new ClubMembersApi(httpClient, config, httpClientHandler);
+
+            try
+            {
+                // Get points settings
+                WTPointsSettings result = apiInstance.FetchPointsSettings();
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling ClubMembersApi.FetchPointsSettings: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the FetchPointsSettingsWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Get points settings
+    ApiResponse<WTPointsSettings> response = apiInstance.FetchPointsSettingsWithHttpInfo();
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling ClubMembersApi.FetchPointsSettingsWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+This endpoint does not need any parameter.
+### Return type
+
+[**WTPointsSettings**](WTPointsSettings.md)
+
+### Authorization
+
+[api_token](../README.md#api_token)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **401** | Authentication Failed |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 <a id="restoremember"></a>
 # **RestoreMember**
 > WTMember RestoreMember (string id)
@@ -807,6 +1127,109 @@ catch (ApiException e)
 ### HTTP request headers
 
  - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **401** | Authentication Failed |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+<a id="savepointssettings"></a>
+# **SavePointsSettings**
+> WTPointsSettings SavePointsSettings (WTPointsSettingsSaveParams wTPointsSettingsSaveParams)
+
+Save points settings
+
+Refused with 422 when the merchant's plan doesn't include Points on Purchase.
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class SavePointsSettingsExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // Configure API key authorization: api_token
+            config.AddApiKey("access-token", "YOUR_API_KEY");
+            // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+            // config.AddApiKeyPrefix("access-token", "Bearer");
+
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new ClubMembersApi(httpClient, config, httpClientHandler);
+            var wTPointsSettingsSaveParams = new WTPointsSettingsSaveParams(); // WTPointsSettingsSaveParams | 
+
+            try
+            {
+                // Save points settings
+                WTPointsSettings result = apiInstance.SavePointsSettings(wTPointsSettingsSaveParams);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling ClubMembersApi.SavePointsSettings: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the SavePointsSettingsWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Save points settings
+    ApiResponse<WTPointsSettings> response = apiInstance.SavePointsSettingsWithHttpInfo(wTPointsSettingsSaveParams);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling ClubMembersApi.SavePointsSettingsWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **wTPointsSettingsSaveParams** | [**WTPointsSettingsSaveParams**](WTPointsSettingsSaveParams.md) |  |  |
+
+### Return type
+
+[**WTPointsSettings**](WTPointsSettings.md)
+
+### Authorization
+
+[api_token](../README.md#api_token)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
 
@@ -923,7 +1346,7 @@ catch (ApiException e)
 
 <a id="updatemember"></a>
 # **UpdateMember**
-> WTMember UpdateMember (string id, PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday)
+> WTMember UpdateMember (string id, WTMemberUpdateParams wTMemberUpdateParams)
 
 Update Member
 
@@ -954,12 +1377,12 @@ namespace Example
             HttpClientHandler httpClientHandler = new HttpClientHandler();
             var apiInstance = new ClubMembersApi(httpClient, config, httpClientHandler);
             var id = "id_example";  // string | 
-            var pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday = new PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday(); // PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday | 
+            var wTMemberUpdateParams = new WTMemberUpdateParams(); // WTMemberUpdateParams | 
 
             try
             {
                 // Update Member
-                WTMember result = apiInstance.UpdateMember(id, pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday);
+                WTMember result = apiInstance.UpdateMember(id, wTMemberUpdateParams);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -980,7 +1403,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Update Member
-    ApiResponse<WTMember> response = apiInstance.UpdateMemberWithHttpInfo(id, pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday);
+    ApiResponse<WTMember> response = apiInstance.UpdateMemberWithHttpInfo(id, wTMemberUpdateParams);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -998,7 +1421,7 @@ catch (ApiException e)
 | Name | Type | Description | Notes |
 |------|------|-------------|-------|
 | **id** | **string** |  |  |
-| **pickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday** | [**PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday**](PickWTMemberMemberIDOrFirstNameOrLastNameOrMembershipTierIDOrPointsAccruedOrMobileNumberOrEmailOrBirthday.md) |  |  |
+| **wTMemberUpdateParams** | [**WTMemberUpdateParams**](WTMemberUpdateParams.md) |  |  |
 
 ### Return type
 

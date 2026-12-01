@@ -6,11 +6,11 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.68.1**, built 2026-11-30T20:02:20.726Z
+    **Spec version 2.69.0**, built 2026-12-01T00:47:54.176Z
   license:
     name: https://wallet.law
   title: wallet-api
-  version: 2.68.1
+  version: 2.69.0
 servers:
 - description: Production API
   url: https://api.wall.et
@@ -5022,8 +5022,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:11.164Z
-                    updatedAt: 2026-11-30T20:00:11.164Z
+                    createdAt: 2026-12-01T00:46:02.763Z
+                    updatedAt: 2026-12-01T00:46:02.763Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -24688,7 +24688,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: "#/components/schemas/Pick_WTMember.memberID-or-firstName-or-lastName-or-membershipTierID-or-pointsAccrued-or-mobileNumber-or-email-or-birthday_"
+              $ref: "#/components/schemas/WTMemberUpdateParams"
         required: true
       responses:
         "200":
@@ -25090,6 +25090,683 @@ paths:
       summary: Get Member redemption log
       tags:
       - Club Members
+  /membership/points/settings:
+    get:
+      description: |-
+        Earning is off until the merchant switches it on. A merchant that never saved settings gets the
+        defaults with `earningEnabled: false`.
+      operationId: fetchPointsSettings
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    earningEnabled: true
+                    pointsPerDollar: 1
+                    awardCapCents: 50000
+                    updatedAt: 2026-11-17T10:00:00.000Z
+              schema:
+                $ref: "#/components/schemas/WTPointsSettings"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Get points settings
+      tags:
+      - Club Members
+    put:
+      description: Refused with 422 when the merchant's plan doesn't include Points
+        on Purchase.
+      operationId: savePointsSettings
+      parameters: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTPointsSettingsSaveParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTPointsSettings"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Save points settings
+      tags:
+      - Club Members
+  /membership/member/{memberID}/points/adjust:
+    post:
+      description: |-
+        Adds or removes points with a reason. A change that would take the balance below zero is refused, not
+        floored. Sending the same `idempotencyKey` again returns the original result with `replayed: true`.
+      operationId: adjustMemberPoints
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTPointsAdjustParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    entryID: 3f1c9a52-6d0b-4f8e-9b8a-2a4e6c1d7f90
+                    balance: 450
+                    replayed: false
+              schema:
+                $ref: "#/components/schemas/WTPointsAdjustResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Adjust a member's points
+      tags:
+      - Club Members
+  /membership/member/{memberID}/points/ledger:
+    get:
+      description: "Every change to a member's points, newest first."
+      operationId: fetchMemberPointsLedger
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      - explode: true
+        in: query
+        name: pageNum
+        required: false
+        schema:
+          default: 1
+          format: int32
+          minimum: 1
+          type: integer
+        style: form
+      - explode: true
+        in: query
+        name: pageSize
+        required: false
+        schema:
+          default: 25
+          format: int32
+          maximum: 100
+          minimum: 1
+          type: integer
+        style: form
+      - explode: true
+        in: query
+        name: startDate
+        required: false
+        schema:
+          format: date-time
+          type: string
+        style: form
+      - explode: true
+        in: query
+        name: endDate
+        required: false
+        schema:
+          format: date-time
+          type: string
+        style: form
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTPointsLedgerPage"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Get a member's points history
+      tags:
+      - Club Members
+  /membership/tier/{tierID}/threshold/preview:
+    post:
+      description: |-
+        Shows how many members would move up to this tier if `qualifyPoints` were saved. Changes nothing.
+        409 when another live tier already uses that threshold; 422 on a manual-only tier.
+      operationId: previewTierThreshold
+      parameters:
+      - explode: false
+        in: path
+        name: tierID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTierThresholdParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    direction: lower
+                    wouldUpgrade: 1240
+                    totalMembers: 2000
+              schema:
+                $ref: "#/components/schemas/WTTierThresholdPreview"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "409":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: DuplicateRowFound
+                    message: Another tier already uses this threshold.
+                    httpErrorCode: 409
+                    trackingCode: MSEDVE-409
+              schema:
+                $ref: "#/components/schemas/DuplicateRowFound"
+          description: Another tier uses this threshold
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Preview a tier threshold
+      tags:
+      - Membership Tiers
+  /membership/tier/{tierID}/threshold:
+    post:
+      description: |-
+        Saves the threshold as a new version and moves qualifying members up at once. Undo it with the
+        version id returned.
+      operationId: saveTierThreshold
+      parameters:
+      - explode: false
+        in: path
+        name: tierID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTierThresholdParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    versionID: 8d2e4b17-1f3a-4c6d-9e0b-5a7c3f2d1e84
+                    upgraded: 1238
+              schema:
+                $ref: "#/components/schemas/WTTierThresholdApplyResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "409":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: DuplicateRowFound
+                    message: Another tier already uses this threshold.
+                    httpErrorCode: 409
+                    trackingCode: MSEDVE-409
+              schema:
+                $ref: "#/components/schemas/DuplicateRowFound"
+          description: Another tier uses this threshold
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Save a tier threshold
+      tags:
+      - Membership Tiers
+  /membership/tier/{tierID}/threshold/versions:
+    get:
+      operationId: fetchTierThresholdVersions
+      parameters:
+      - explode: false
+        in: path
+        name: tierID
+        required: true
+        schema:
+          type: string
+        style: simple
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                items:
+                  $ref: "#/components/schemas/WTTierThresholdVersion"
+                type: array
+                default: null
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: List a tier's threshold versions
+      tags:
+      - Membership Tiers
+  /membership/tier/threshold/version/{versionID}/undo:
+    post:
+      description: |-
+        Moves back the members that version moved and restores the previous threshold, written as a new
+        version. Only the tier's current version can be undone (409 otherwise). Send `dryRun: true` first to
+        get the counts without changing anything.
+      operationId: undoTierThreshold
+      parameters:
+      - explode: false
+        in: path
+        name: versionID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTierThresholdUndoParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    movedAtSave: 1238
+                    movedByPurchasesSince: 14
+                    movedAgainSinceLeftAlone: 3
+                    discountUses: 412
+                    reverted: 1249
+                    thresholdRestoredTo: 100
+                    newVersionID: c41a0e9d-2b7f-4d38-8e16-0f5b9a3c7d22
+              schema:
+                $ref: "#/components/schemas/WTTierThresholdUndoResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "409":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: DuplicateRowFound
+                    message: Only the tier's current threshold can be undone.
+                    httpErrorCode: 409
+                    trackingCode: MSEDVE-409
+              schema:
+                $ref: "#/components/schemas/DuplicateRowFound"
+          description: Not the current version
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Undo a tier threshold change
+      tags:
+      - Membership Tiers
   /v2/membership/tier/all:
     get:
       operationId: fetchAllMembershipTiers
@@ -25251,8 +25928,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-30T20:00:16.444Z
-                    updatedAt: 2026-11-30T20:00:16.444Z
+                    createdAt: 2026-12-01T00:46:06.819Z
+                    updatedAt: 2026-12-01T00:46:06.819Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25326,8 +26003,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-30T20:00:16.401Z
-                    updatedAt: 2026-11-30T20:00:16.401Z
+                    createdAt: 2026-12-01T00:46:06.784Z
+                    updatedAt: 2026-12-01T00:46:06.784Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25401,8 +26078,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-30T20:00:16.449Z
-                    updatedAt: 2026-11-30T20:00:16.449Z
+                    createdAt: 2026-12-01T00:46:06.822Z
+                    updatedAt: 2026-12-01T00:46:06.822Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25482,8 +26159,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-30T20:00:16.429Z
-                    updatedAt: 2026-11-30T20:00:16.429Z
+                    createdAt: 2026-12-01T00:46:06.807Z
+                    updatedAt: 2026-12-01T00:46:06.807Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25583,8 +26260,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-11-30T20:00:16.412Z
-                    updatedAt: 2026-11-30T20:00:16.412Z
+                    createdAt: 2026-12-01T00:46:06.794Z
+                    updatedAt: 2026-12-01T00:46:06.794Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -25880,8 +26557,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.592Z
-                    updatedAt: 2026-11-30T20:00:16.592Z
+                    createdAt: 2026-12-01T00:46:06.921Z
+                    updatedAt: 2026-12-01T00:46:06.921Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -25958,8 +26635,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.534Z
-                    updatedAt: 2026-11-30T20:00:16.534Z
+                    createdAt: 2026-12-01T00:46:06.874Z
+                    updatedAt: 2026-12-01T00:46:06.874Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26036,8 +26713,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.596Z
-                    updatedAt: 2026-11-30T20:00:16.596Z
+                    createdAt: 2026-12-01T00:46:06.925Z
+                    updatedAt: 2026-12-01T00:46:06.925Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26120,8 +26797,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.577Z
-                    updatedAt: 2026-11-30T20:00:16.577Z
+                    createdAt: 2026-12-01T00:46:06.909Z
+                    updatedAt: 2026-12-01T00:46:06.909Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26224,8 +26901,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.546Z
-                    updatedAt: 2026-11-30T20:00:16.546Z
+                    createdAt: 2026-12-01T00:46:06.887Z
+                    updatedAt: 2026-12-01T00:46:06.887Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26469,8 +27146,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.746Z
-                    updatedAt: 2026-11-30T20:00:16.746Z
+                    createdAt: 2026-12-01T00:46:07.035Z
+                    updatedAt: 2026-12-01T00:46:07.035Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -26556,8 +27233,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.683Z
-                    updatedAt: 2026-11-30T20:00:16.683Z
+                    createdAt: 2026-12-01T00:46:06.993Z
+                    updatedAt: 2026-12-01T00:46:06.993Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26644,8 +27321,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.751Z
-                    updatedAt: 2026-11-30T20:00:16.751Z
+                    createdAt: 2026-12-01T00:46:07.039Z
+                    updatedAt: 2026-12-01T00:46:07.039Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26738,8 +27415,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.728Z
-                    updatedAt: 2026-11-30T20:00:16.728Z
+                    createdAt: 2026-12-01T00:46:07.024Z
+                    updatedAt: 2026-12-01T00:46:07.024Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -26852,8 +27529,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.697Z
-                    updatedAt: 2026-11-30T20:00:16.697Z
+                    createdAt: 2026-12-01T00:46:07.002Z
+                    updatedAt: 2026-12-01T00:46:07.002Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27075,8 +27752,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.758Z
-                    updatedAt: 2026-11-30T20:00:16.758Z
+                    createdAt: 2026-12-01T00:46:07.045Z
+                    updatedAt: 2026-12-01T00:46:07.045Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27205,8 +27882,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.840Z
-                    updatedAt: 2026-11-30T20:00:16.840Z
+                    createdAt: 2026-12-01T00:46:07.105Z
+                    updatedAt: 2026-12-01T00:46:07.105Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27421,8 +28098,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.823Z
-                    updatedAt: 2026-11-30T20:00:16.823Z
+                    createdAt: 2026-12-01T00:46:07.093Z
+                    updatedAt: 2026-12-01T00:46:07.093Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27572,8 +28249,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.862Z
-                    updatedAt: 2026-11-30T20:00:16.862Z
+                    createdAt: 2026-12-01T00:46:07.118Z
+                    updatedAt: 2026-12-01T00:46:07.118Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -27696,8 +28373,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:16.871Z
-                    updatedAt: 2026-11-30T20:00:16.871Z
+                    createdAt: 2026-12-01T00:46:07.125Z
+                    updatedAt: 2026-12-01T00:46:07.125Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -29454,8 +30131,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.221Z
-                    updatedAt: 2026-11-30T20:00:17.221Z
+                    createdAt: 2026-12-01T00:46:07.395Z
+                    updatedAt: 2026-12-01T00:46:07.395Z
                     isActive: true
               schema:
                 items:
@@ -29551,8 +30228,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.224Z
-                    updatedAt: 2026-11-30T20:00:17.224Z
+                    createdAt: 2026-12-01T00:46:07.397Z
+                    updatedAt: 2026-12-01T00:46:07.397Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -29845,8 +30522,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.239Z
-                    updatedAt: 2026-11-30T20:00:17.239Z
+                    createdAt: 2026-12-01T00:46:07.408Z
+                    updatedAt: 2026-12-01T00:46:07.408Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30228,8 +30905,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.297Z
-                    updatedAt: 2026-11-30T20:00:17.297Z
+                    createdAt: 2026-12-01T00:46:07.451Z
+                    updatedAt: 2026-12-01T00:46:07.451Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30328,8 +31005,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.314Z
-                    updatedAt: 2026-11-30T20:00:17.314Z
+                    createdAt: 2026-12-01T00:46:07.463Z
+                    updatedAt: 2026-12-01T00:46:07.463Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30421,8 +31098,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.359Z
-                    updatedAt: 2026-11-30T20:00:17.359Z
+                    createdAt: 2026-12-01T00:46:07.499Z
+                    updatedAt: 2026-12-01T00:46:07.499Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30514,8 +31191,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.376Z
-                    updatedAt: 2026-11-30T20:00:17.376Z
+                    createdAt: 2026-12-01T00:46:07.512Z
+                    updatedAt: 2026-12-01T00:46:07.512Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30608,8 +31285,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.397Z
-                    updatedAt: 2026-11-30T20:00:17.397Z
+                    createdAt: 2026-12-01T00:46:07.526Z
+                    updatedAt: 2026-12-01T00:46:07.526Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -30701,8 +31378,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.404Z
-                    updatedAt: 2026-11-30T20:00:17.404Z
+                    createdAt: 2026-12-01T00:46:07.530Z
+                    updatedAt: 2026-12-01T00:46:07.530Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -30800,8 +31477,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-11-30T20:00:17.410Z
-                    updatedAt: 2026-11-30T20:00:17.410Z
+                    createdAt: 2026-12-01T00:46:07.534Z
+                    updatedAt: 2026-12-01T00:46:07.534Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31205,7 +31882,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-30T20:00:17.438Z
+                    dateTimeLastViewed: 2026-12-01T00:46:07.548Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31228,8 +31905,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-30T20:00:17.438Z
-                    updatedAt: 2026-11-30T20:00:17.438Z
+                    createdAt: 2026-12-01T00:46:07.549Z
+                    updatedAt: 2026-12-01T00:46:07.549Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31318,7 +31995,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-30T20:00:17.447Z
+                    dateTimeLastViewed: 2026-12-01T00:46:07.556Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31341,8 +32018,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-30T20:00:17.447Z
-                    updatedAt: 2026-11-30T20:00:17.447Z
+                    createdAt: 2026-12-01T00:46:07.556Z
+                    updatedAt: 2026-12-01T00:46:07.556Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31438,7 +32115,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-11-30T20:00:17.492Z
+                    dateTimeLastViewed: 2026-12-01T00:46:07.584Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31461,8 +32138,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-11-30T20:00:17.492Z
-                    updatedAt: 2026-11-30T20:00:17.492Z
+                    createdAt: 2026-12-01T00:46:07.584Z
+                    updatedAt: 2026-12-01T00:46:07.584Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -34599,6 +35276,389 @@ paths:
       security:
       - api_token: []
       summary: Search for Member's rewards
+      tags:
+      - Wallet Mobile Terminal
+  /pos/web/member/{memberID}/points/award:
+    post:
+      description: |-
+        Awards points for the amount the guest paid. When the merchant has earning switched off, nothing is
+        awarded and the answer is `{skipped: "earning_off"}`. A check over the merchant's per-check limit is
+        refused with 422. Sending the same `idempotencyKey` again returns the original award.
+      operationId: awardPointsFromWebTerminal
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTPointsAwardParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    entryID: 3f1c9a52-6d0b-4f8e-9b8a-2a4e6c1d7f90
+                    pointsAwarded: 42
+                    balance: 512
+                    lifetimeEarned: 812
+                    earned12Months: 640
+                    previousTierID: MTdh36a61Jyd
+                    newTierID: MTk2Lq9wPz4x
+                    tierChanged: true
+                    newTierName: Gold
+                    replayed: false
+              schema:
+                $ref: "#/components/schemas/WTPointsAwardResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Award points
+      tags:
+      - Wallet Web Terminal
+  /pos/web/member/{memberID}/points/award/{idempotencyKey}/undo:
+    post:
+      description: |-
+        Takes back what's left of an award. If the award moved the member up a tier and nothing has moved them
+        since, the upgrade is taken back too. 422 when nothing is left to reverse.
+      operationId: undoPointsAwardFromWebTerminal
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      - explode: false
+        in: path
+        name: idempotencyKey
+        required: true
+        schema:
+          type: string
+        style: simple
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    pointsReversed: 42
+                    balance: 470
+                    tierReverted:
+                      fromTierID: MTk2Lq9wPz4x
+                      toTierID: MTdh36a61Jyd
+                    replayed: false
+              schema:
+                $ref: "#/components/schemas/WTPointsAwardUndoResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Undo an award
+      tags:
+      - Wallet Web Terminal
+  /pos/mobile/member/{memberID}/points/award:
+    post:
+      description: Same as the web terminal's award.
+      operationId: awardPointsFromMobileTerminal
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTPointsAwardParams"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    entryID: 3f1c9a52-6d0b-4f8e-9b8a-2a4e6c1d7f90
+                    pointsAwarded: 42
+                    balance: 512
+                    lifetimeEarned: 812
+                    earned12Months: 640
+                    previousTierID: MTdh36a61Jyd
+                    newTierID: MTk2Lq9wPz4x
+                    tierChanged: true
+                    newTierName: Gold
+                    replayed: false
+              schema:
+                $ref: "#/components/schemas/WTPointsAwardResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Award points
+      tags:
+      - Wallet Mobile Terminal
+  /pos/mobile/member/{memberID}/points/award/{idempotencyKey}/undo:
+    post:
+      description: Same as the web terminal's undo.
+      operationId: undoPointsAwardFromMobileTerminal
+      parameters:
+      - explode: false
+        in: path
+        name: memberID
+        required: true
+        schema:
+          type: string
+        style: simple
+      - explode: false
+        in: path
+        name: idempotencyKey
+        required: true
+        schema:
+          type: string
+        style: simple
+      responses:
+        "200":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    pointsReversed: 42
+                    balance: 470
+                    tierReverted:
+                      fromTierID: MTk2Lq9wPz4x
+                      toTierID: MTdh36a61Jyd
+                    replayed: false
+              schema:
+                $ref: "#/components/schemas/WTPointsAwardUndoResult"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "404":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: NotFound
+                    message: Not found.
+                    httpErrorCode: 404
+                    trackingCode: PTS-404
+              schema:
+                $ref: "#/components/schemas/NotFound"
+          description: Member not found
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Undo an award
       tags:
       - Wallet Mobile Terminal
   /v2/pos/shopify/item/{itemID}:
@@ -53159,8 +54219,17 @@ components:
       - membershipTierID
       - mobileNumber
       - pointsAccrued
-    Pick_WTMember.memberID-or-firstName-or-lastName-or-membershipTierID-or-pointsAccrued-or-mobileNumber-or-email-or-birthday_:
-      description: "From T, pick a set of properties whose keys are in the union K"
+    WTMemberUpdateParams:
+      additionalProperties: false
+      example:
+        memberID: 1hdue82
+        firstName: John
+        lastName: Doe
+        membershipTierID: MTjdu37eua98
+        mobileNumber: "+18047552674"
+        email: email
+        birthday: 2002-06-22
+        pointsAccrued: 0
       properties:
         memberID:
           description: Member ID as represented by the merchant
@@ -53193,8 +54262,6 @@ components:
           example: 2002-06-22
           type: string
         pointsAccrued:
-          description: The number of points that the member has accrued
-          example: 125
           format: int32
           minimum: 0
           type: integer
@@ -53204,7 +54271,6 @@ components:
       - memberID
       - membershipTierID
       - mobileNumber
-      - pointsAccrued
     PaginatedWTMembers:
       additionalProperties: false
       example:
@@ -53719,7 +54785,12 @@ components:
       required:
       - fileName
     WTPointsSettings:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        earningEnabled: true
+        pointsPerDollar: 0.8008281904610115
+        awardCapCents: 6.027456183070403
+        updatedAt: 2000-01-23T04:56:07.000+00:00
       properties:
         earningEnabled:
           description: Off until the merchant switches it on. A merchant that never
@@ -53746,7 +54817,11 @@ components:
       - pointsPerDollar
       - updatedAt
     WTPointsSettingsSaveParams:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        earningEnabled: true
+        pointsPerDollar: 8.017481076419653
+        awardCapCents: 1
       properties:
         earningEnabled:
           type: boolean
@@ -53764,7 +54839,11 @@ components:
       - earningEnabled
       - pointsPerDollar
     WTPointsAdjustResult:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        entryID: entryID
+        balance: 0.8008281904610115
+        replayed: true
       properties:
         entryID:
           type: string
@@ -53778,7 +54857,11 @@ components:
       - entryID
       - replayed
     WTPointsAdjustParams:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        delta: 0
+        reason: reason
+        idempotencyKey: idempotencyKey
       properties:
         delta:
           description: Points to add (positive) or remove (negative). Never zero.
@@ -53807,7 +54890,18 @@ components:
       - adjust
       - expire
     WTPointsLedgerEntry:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        id: id
+        entryType: earn
+        points: 0.8008281904610115
+        source: source
+        sourceLabel: sourceLabel
+        createdAt: 2000-01-23T04:56:07.000+00:00
+        employeeName: employeeName
+        reason: reason
+        eligibleAmountCents: 6.027456183070403
+        balanceAfter: 1.4658129805029452
       properties:
         id:
           type: string
@@ -53852,7 +54946,31 @@ components:
       - source
       - sourceLabel
     WTPointsLedgerPage:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        results:
+        - id: id
+          entryType: earn
+          points: 0.8008281904610115
+          source: source
+          sourceLabel: sourceLabel
+          createdAt: 2000-01-23T04:56:07.000+00:00
+          employeeName: employeeName
+          reason: reason
+          eligibleAmountCents: 6.027456183070403
+          balanceAfter: 1.4658129805029452
+        - id: id
+          entryType: earn
+          points: 0.8008281904610115
+          source: source
+          sourceLabel: sourceLabel
+          createdAt: 2000-01-23T04:56:07.000+00:00
+          employeeName: employeeName
+          reason: reason
+          eligibleAmountCents: 6.027456183070403
+          balanceAfter: 1.4658129805029452
+        length: 5.962133916683182
+        total: 5.637376656633329
       properties:
         results:
           items:
@@ -53876,7 +54994,11 @@ components:
       - first
       - "off"
     WTTierThresholdPreview:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        direction: raise
+        wouldUpgrade: 0.8008281904610115
+        totalMembers: 6.027456183070403
       properties:
         direction:
           $ref: "#/components/schemas/WTTierThresholdDirection"
@@ -53895,7 +55017,9 @@ components:
       - totalMembers
       - wouldUpgrade
     WTTierThresholdParams:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        qualifyPoints: 1
       properties:
         qualifyPoints:
           description: |-
@@ -53908,7 +55032,10 @@ components:
       required:
       - qualifyPoints
     WTTierThresholdApplyResult:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        versionID: versionID
+        upgraded: 0.8008281904610115
       properties:
         versionID:
           type: string
@@ -53923,7 +55050,17 @@ components:
       - set
       - undo
     WTTierThresholdVersion:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        versionID: versionID
+        previousQualifyPoints: 0.8008281904610115
+        qualifyPoints: 6.027456183070403
+        kind: set
+        upgradedAtSave: 1.4658129805029452
+        employeeName: employeeName
+        createdAt: 2000-01-23T04:56:07.000+00:00
+        undoneAt: 2000-01-23T04:56:07.000+00:00
+        canUndo: true
       properties:
         versionID:
           type: string
@@ -53965,7 +55102,15 @@ components:
       - upgradedAtSave
       - versionID
     WTTierThresholdUndoResult:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        movedAtSave: 0.8008281904610115
+        movedByPurchasesSince: 6.027456183070403
+        movedAgainSinceLeftAlone: 1.4658129805029452
+        discountUses: 5.962133916683182
+        reverted: 5.637376656633329
+        thresholdRestoredTo: 2.3021358869347655
+        newVersionID: newVersionID
       properties:
         movedAtSave:
           format: double
@@ -54000,7 +55145,9 @@ components:
       - reverted
       - thresholdRestoredTo
     WTTierThresholdUndoParams:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        dryRun: true
       properties:
         dryRun:
           description: Count what an undo would do without changing anything.
@@ -58742,7 +59889,19 @@ components:
       type: string
       nullable: false
     WTPointsAwardResult:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        skipped: ""
+        entryID: entryID
+        pointsAwarded: 0.8008281904610115
+        balance: 6.027456183070403
+        lifetimeEarned: 1.4658129805029452
+        earned12Months: 5.962133916683182
+        previousTierID: previousTierID
+        newTierID: newTierID
+        tierChanged: true
+        newTierName: newTierName
+        replayed: true
       properties:
         skipped:
           allOf:
@@ -58781,7 +59940,10 @@ components:
             idempotency key.
           type: boolean
     WTPointsAwardParams:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        checkAmountCents: 0
+        idempotencyKey: idempotencyKey
       properties:
         checkAmountCents:
           description: "The amount the guest paid, in cents, after Wallet discounts\
@@ -58800,7 +59962,7 @@ components:
       - checkAmountCents
       - idempotencyKey
     WTPointsTierReverted:
-      additionalProperties: {}
+      additionalProperties: false
       properties:
         fromTierID:
           type: string
@@ -58810,7 +59972,12 @@ components:
       - fromTierID
       - toTierID
     WTPointsAwardUndoResult:
-      additionalProperties: {}
+      additionalProperties: false
+      example:
+        pointsReversed: 0.8008281904610115
+        balance: 6.027456183070403
+        tierReverted: ""
+        replayed: true
       properties:
         pointsReversed:
           format: double
@@ -60122,6 +61289,8 @@ components:
         socialTwitterURL: socialTwitterURL
         socialLinkedInURL: socialLinkedInURL
         socialTikTokURL: socialTikTokURL
+        socialSpotifyURL: https://open.spotify.com/artist/0abc
+        socialAppleMusicURL: https://music.apple.com/us/artist/name/123
         socialBackgroundColor: socialBackgroundColor
         socialFontColor: socialFontColor
         primaryPhoneNumber: primaryPhoneNumber
@@ -60334,6 +61503,14 @@ components:
         socialLinkedInURL:
           type: string
         socialTikTokURL:
+          type: string
+        socialSpotifyURL:
+          example: https://open.spotify.com/artist/0abc
+          pattern: ^(https://\S+)?$
+          type: string
+        socialAppleMusicURL:
+          example: https://music.apple.com/us/artist/name/123
+          pattern: ^(https://\S+)?$
           type: string
         socialBackgroundColor:
           type: string
@@ -61292,6 +62469,8 @@ components:
         socialTwitterURL: socialTwitterURL
         socialLinkedInURL: socialLinkedInURL
         socialTikTokURL: socialTikTokURL
+        socialSpotifyURL: https://open.spotify.com/artist/0abc
+        socialAppleMusicURL: https://music.apple.com/us/artist/name/123
         socialBackgroundColor: socialBackgroundColor
         socialFontColor: socialFontColor
         primaryPhoneNumber: primaryPhoneNumber
@@ -61501,6 +62680,14 @@ components:
         socialLinkedInURL:
           type: string
         socialTikTokURL:
+          type: string
+        socialSpotifyURL:
+          example: https://open.spotify.com/artist/0abc
+          pattern: ^(https://\S+)?$
+          type: string
+        socialAppleMusicURL:
+          example: https://music.apple.com/us/artist/name/123
+          pattern: ^(https://\S+)?$
           type: string
         socialBackgroundColor:
           type: string
