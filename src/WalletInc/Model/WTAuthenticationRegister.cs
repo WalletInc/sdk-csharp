@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T18:24:32.497Z
+ * Wallet Inc. API reference.  **Spec version 2.69.1**, built 2026-12-01T20:16:09.641Z
  *
  * The version of the OpenAPI document: 2.69.1
  * Contact: development@wallet.inc
@@ -76,7 +76,8 @@ namespace WalletInc.Model
         /// <param name="affiliateID">affiliateID.</param>
         /// <param name="firstPromoterTrackingID">firstPromoterTrackingID.</param>
         /// <param name="firstPromoterAffiliateID">firstPromoterAffiliateID.</param>
-        public WTAuthenticationRegister(string firstName = default, string lastName = default, string email = default, string password = default, string hearAboutUs = default, string hearAboutUsDetails = default, string companyName = default, string merchantType = default, string streetAddress1 = default, string streetAddress2 = default, string city = default, string state = default, string zip = default, string country = default, string phoneNumber = default, string ein = default, string acceptedTermsVersion = default, string acceptedPrivacyVersion = default, string utmSource = default, string utmMedium = default, string utmTerm = default, string utmContent = default, string utmCampaign = default, string utmSourcePlatform = default, string utmCreativeFormat = default, string utmMarketingTactic = default, string httpReferrer = default, string landingPage = default, string gaClientId = default, string gaMeasurementId = default, bool adsConsentDeclined = default, string recaptchaToken = default, string affiliateID = default, string firstPromoterTrackingID = default, string firstPromoterAffiliateID = default)
+        /// <param name="referringMerchantID">referringMerchantID.</param>
+        public WTAuthenticationRegister(string firstName = default, string lastName = default, string email = default, string password = default, string hearAboutUs = default, string hearAboutUsDetails = default, string companyName = default, string merchantType = default, string streetAddress1 = default, string streetAddress2 = default, string city = default, string state = default, string zip = default, string country = default, string phoneNumber = default, string ein = default, string acceptedTermsVersion = default, string acceptedPrivacyVersion = default, string utmSource = default, string utmMedium = default, string utmTerm = default, string utmContent = default, string utmCampaign = default, string utmSourcePlatform = default, string utmCreativeFormat = default, string utmMarketingTactic = default, string httpReferrer = default, string landingPage = default, string gaClientId = default, string gaMeasurementId = default, bool adsConsentDeclined = default, string recaptchaToken = default, string affiliateID = default, string firstPromoterTrackingID = default, string firstPromoterAffiliateID = default, string referringMerchantID = default)
         {
             // to ensure "firstName" is required (not null)
             if (firstName == null)
@@ -138,6 +139,7 @@ namespace WalletInc.Model
             this.AffiliateID = affiliateID;
             this.FirstPromoterTrackingID = firstPromoterTrackingID;
             this.FirstPromoterAffiliateID = firstPromoterAffiliateID;
+            this.ReferringMerchantID = referringMerchantID;
         }
 
         /// <summary>
@@ -420,6 +422,12 @@ namespace WalletInc.Model
         public string FirstPromoterAffiliateID { get; set; }
 
         /// <summary>
+        /// Gets or Sets ReferringMerchantID
+        /// </summary>
+        [DataMember(Name = "referringMerchantID", EmitDefaultValue = false)]
+        public string ReferringMerchantID { get; set; }
+
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -462,6 +470,7 @@ namespace WalletInc.Model
             sb.Append("  AffiliateID: ").Append(AffiliateID).Append("\n");
             sb.Append("  FirstPromoterTrackingID: ").Append(FirstPromoterTrackingID).Append("\n");
             sb.Append("  FirstPromoterAffiliateID: ").Append(FirstPromoterAffiliateID).Append("\n");
+            sb.Append("  ReferringMerchantID: ").Append(ReferringMerchantID).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
