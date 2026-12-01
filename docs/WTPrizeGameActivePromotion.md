@@ -7,10 +7,13 @@ Name | Type | Description | Notes
 **Active** | **bool** |  | 
 **PromotionID** | **string** |  | [optional] 
 **GameType** | **WTPrizeGameType** |  | [optional] 
+**TriggerType** | **WTPrizeGameTrigger** |  | [optional] 
 **SponsorName** | **string** |  | [optional] 
 **SponsorLegalName** | **string** |  | [optional] 
 **SponsorAddress** | **string** |  | [optional] 
 **SponsorState** | **string** |  | [optional] 
+**IsPlatformSponsor** | **bool** |  | [optional] 
+**FreePlayLocation** | **string** |  | [optional] 
 **Title** | **string** |  | [optional] 
 **OddsDisclosure** | **string** |  | [optional] 
 **MinimumAge** | **int** |  | [optional] 

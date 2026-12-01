@@ -12,6 +12,8 @@ Name | Type | Description | Notes
 **NoRestrictedItemsAttested** | **bool** |  | [optional] 
 **SponsorTermsAccepted** | **bool** |  | [optional] 
 **SponsorLegalName** | **string** |  | [optional] 
+**FreePlayLocation** | **string** |  | [optional] 
+**PaymentDesignID** | **string** |  | [optional] 
 **PerGuestPlayLimit** | **int** |  | 
 **PlayLimitPeriod** | **WTPrizeGamePlayLimitPeriod** |  | 
 **StartDate** | **DateTime** |  | 
