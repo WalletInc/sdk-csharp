@@ -516,6 +516,8 @@ docs/WTPrizeGamePlayLimitPeriod.md
 docs/WTPrizeGamePlayRequest.md
 docs/WTPrizeGamePlayResult.md
 docs/WTPrizeGamePlayResultPrize.md
+docs/WTPrizeGameState.md
+docs/WTPrizeGameStateEntry.md
 docs/WTPrizeGameTrigger.md
 docs/WTPrizeGameType.md
 docs/WTPrizeItemRules.md
@@ -646,6 +648,7 @@ docs/WhatsNewStage.md
 docs/WixTerminalApi.md
 docs/WooCommerceTerminalApi.md
 git_push.sh
+src/WalletInc.Test/Model/WTPrizeGameStateEntryTests.cs
 src/WalletInc.Test/WalletInc.Test.csproj
 src/WalletInc/Api/APIKeysApi.cs
 src/WalletInc/Api/AmenitiesApi.cs
@@ -1185,6 +1188,8 @@ src/WalletInc/Model/WTPrizeGamePlayLimitPeriod.cs
 src/WalletInc/Model/WTPrizeGamePlayRequest.cs
 src/WalletInc/Model/WTPrizeGamePlayResult.cs
 src/WalletInc/Model/WTPrizeGamePlayResultPrize.cs
+src/WalletInc/Model/WTPrizeGameState.cs
+src/WalletInc/Model/WTPrizeGameStateEntry.cs
 src/WalletInc/Model/WTPrizeGameTrigger.cs
 src/WalletInc/Model/WTPrizeGameType.cs
 src/WalletInc/Model/WTPrizeItemRules.cs
