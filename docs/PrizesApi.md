@@ -14,7 +14,7 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchPrizePromotions**](PrizesApi.md#fetchprizepromotions) | **GET** /v2/prizePromotions/all | List the merchant&#39;s prize-game promotions |
 | [**RestoreAdvertisementCredit**](PrizesApi.md#restoreadvertisementcredit) | **PATCH** /v2/payment/advertisementCredit/{id} | Restore Prize |
 | [**UpdateAdvertisementCredit**](PrizesApi.md#updateadvertisementcredit) | **PUT** /v2/payment/advertisementCredit/{id} | Update Prize |
-| [**UpdatePrizePromotion**](PrizesApi.md#updateprizepromotion) | **PUT** /v2/prizePromotions/{promotionID} | Update a prize-game promotion Deactivate a promotion or bring its end date forward. |
+| [**UpdatePrizePromotion**](PrizesApi.md#updateprizepromotion) | **PUT** /v2/prizePromotions/{promotionID} | Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \&quot;last updated\&quot; date. |
 
 <a id="archiveadvertisementcredit"></a>
 # **ArchiveAdvertisementCredit**
@@ -1025,7 +1025,7 @@ catch (ApiException e)
 # **UpdatePrizePromotion**
 > WTPrizePromotion UpdatePrizePromotion (string promotionID, WTPrizePromotionUpdateParams wTPrizePromotionUpdateParams)
 
-Update a prize-game promotion Deactivate a promotion or bring its end date forward.
+Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
 
 ### Example
 ```csharp
@@ -1058,7 +1058,7 @@ namespace Example
 
             try
             {
-                // Update a prize-game promotion Deactivate a promotion or bring its end date forward.
+                // Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
                 WTPrizePromotion result = apiInstance.UpdatePrizePromotion(promotionID, wTPrizePromotionUpdateParams);
                 Debug.WriteLine(result);
             }
@@ -1079,7 +1079,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Update a prize-game promotion Deactivate a promotion or bring its end date forward.
+    // Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
     ApiResponse<WTPrizePromotion> response = apiInstance.UpdatePrizePromotionWithHttpInfo(promotionID, wTPrizePromotionUpdateParams);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

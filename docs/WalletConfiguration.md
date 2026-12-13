@@ -49,6 +49,7 @@ Name | Type | Description | Notes
 **IsDining** | **bool** |  | 
 **IsLounges** | **bool** |  | 
 **IsMapDirections** | **bool** |  | 
+**BusinessHours** | [**WTHours**](WTHours.md) |  | [optional] 
 **IsDonationEnabled** | **bool** |  | 
 **DonationLabel** | **string** |  | [optional] 
 **IsLinkBook** | **bool** |  | 
@@ -108,6 +109,7 @@ Name | Type | Description | Notes
 **DesktopFrameBackgroundColor** | **string** |  | [optional] 
 **DesktopFrameBackgroundImageURL** | **string** |  | [optional] 
 **DesktopFrameByline** | **string** |  | [optional] 
+**OpenNow** | [**WTOpenNow**](WTOpenNow.md) |  | [optional] 
 **Id** | **string** |  | 
 **CreatedAt** | **DateTime** |  | 
 **UpdatedAt** | **DateTime** |  | 

@@ -49,6 +49,7 @@ Name | Type | Description | Notes
 **IsDining** | **bool** |  | [optional] 
 **IsLounges** | **bool** |  | [optional] 
 **IsMapDirections** | **bool** |  | [optional] 
+**BusinessHours** | [**WTHours**](WTHours.md) |  | [optional] 
 **IsDonationEnabled** | **bool** |  | [optional] 
 **DonationLabel** | **string** |  | [optional] 
 **IsLinkBook** | **bool** |  | [optional] 

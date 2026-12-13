@@ -15,6 +15,11 @@ Name | Type | Description | Notes
 **OrderNumber** | **int** |  | 
 **MediaURL** | **string** |  | [optional] 
 **AdditionalInfoURL** | **string** |  | [optional] 
+**ActionType** | **WTItemActionType** |  | [optional] 
+**Photos** | [**List&lt;WTItemPhoto&gt;**](WTItemPhoto.md) |  | [optional] 
+**Badge** | **WTItemBadge** |  | [optional] 
+**ShowFrom** | **string** |  | [optional] 
+**ShowUntil** | **string** |  | [optional] 
 **PriceAmount** | **int** |  | [optional] 
 **Currency** | **string** |  | [optional] 
 **IsBuyable** | **bool** |  | [optional] 

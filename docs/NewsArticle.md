@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **Url** | **string** |  | 
 **MediaURL** | **string** |  | [optional] 
 **PublishedDate** | **DateTime** |  | [optional] 
+**IsPinned** | **bool** |  | [optional] 
 **Id** | [**AmenityId**](AmenityId.md) |  | 
 **PageID** | **string** |  | [optional] 
 **CreatedAt** | **DateTime** |  | 

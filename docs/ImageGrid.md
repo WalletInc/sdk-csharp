@@ -9,6 +9,8 @@ Name | Type | Description | Notes
 **MediaURL** | **string** |  | 
 **SequenceNumber** | **int** |  | 
 **IsPinned** | **bool** |  | [optional] 
+**AltText** | **string** |  | [optional] 
+**Album** | **string** |  | [optional] 
 **Id** | [**AmenityId**](AmenityId.md) |  | 
 **CreatedAt** | **DateTime** |  | 
 **UpdatedAt** | **DateTime** |  | 

@@ -9,6 +9,12 @@ Name | Type | Description | Notes
 **StartDateTime** | **DateTime** |  | 
 **Price** | **string** |  | 
 **Url** | **string** |  | 
+**ActionType** | **WTItemActionType** |  | [optional] 
+**Photos** | [**List&lt;WTItemPhoto&gt;**](WTItemPhoto.md) |  | [optional] 
+**Badge** | **WTItemBadge** |  | [optional] 
+**ShowFrom** | **string** |  | [optional] 
+**ShowUntil** | **string** |  | [optional] 
+**EndDateTime** | **DateTime** |  | [optional] 
 **OrderNumber** | **int** |  | 
 **IsSoldOut** | **bool** | Denotes if the event has been sold out | 
 **MediaURL** | **string** |  | [optional] 

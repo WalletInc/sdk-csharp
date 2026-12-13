@@ -6,11 +6,11 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.73.2**, built 2026-12-11T00:21:00.845Z
+    **Spec version 2.74.0**, built 2026-12-13T19:18:56.108Z
   license:
     name: https://wallet.law
   title: wallet-api
-  version: 2.73.2
+  version: 2.74.0
 servers:
 - description: Production API
   url: https://api.wall.et
@@ -5022,8 +5022,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:18.465Z
-                    updatedAt: 2026-12-11T00:19:18.465Z
+                    createdAt: 2026-12-13T19:16:53.109Z
+                    updatedAt: 2026-12-13T19:16:53.109Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -25928,8 +25928,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-11T00:19:22.272Z
-                    updatedAt: 2026-12-11T00:19:22.272Z
+                    createdAt: 2026-12-13T19:16:57.453Z
+                    updatedAt: 2026-12-13T19:16:57.453Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26003,8 +26003,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-11T00:19:22.232Z
-                    updatedAt: 2026-12-11T00:19:22.232Z
+                    createdAt: 2026-12-13T19:16:57.412Z
+                    updatedAt: 2026-12-13T19:16:57.412Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26078,8 +26078,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-11T00:19:22.277Z
-                    updatedAt: 2026-12-11T00:19:22.277Z
+                    createdAt: 2026-12-13T19:16:57.457Z
+                    updatedAt: 2026-12-13T19:16:57.457Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26159,8 +26159,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-11T00:19:22.259Z
-                    updatedAt: 2026-12-11T00:19:22.259Z
+                    createdAt: 2026-12-13T19:16:57.439Z
+                    updatedAt: 2026-12-13T19:16:57.439Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26260,8 +26260,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-11T00:19:22.243Z
-                    updatedAt: 2026-12-11T00:19:22.243Z
+                    createdAt: 2026-12-13T19:16:57.422Z
+                    updatedAt: 2026-12-13T19:16:57.422Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26557,8 +26557,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.383Z
-                    updatedAt: 2026-12-11T00:19:22.383Z
+                    createdAt: 2026-12-13T19:16:57.555Z
+                    updatedAt: 2026-12-13T19:16:57.555Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26635,8 +26635,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.332Z
-                    updatedAt: 2026-12-11T00:19:22.332Z
+                    createdAt: 2026-12-13T19:16:57.508Z
+                    updatedAt: 2026-12-13T19:16:57.508Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26713,8 +26713,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.387Z
-                    updatedAt: 2026-12-11T00:19:22.387Z
+                    createdAt: 2026-12-13T19:16:57.559Z
+                    updatedAt: 2026-12-13T19:16:57.559Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26797,8 +26797,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.369Z
-                    updatedAt: 2026-12-11T00:19:22.369Z
+                    createdAt: 2026-12-13T19:16:57.542Z
+                    updatedAt: 2026-12-13T19:16:57.542Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26901,8 +26901,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.343Z
-                    updatedAt: 2026-12-11T00:19:22.343Z
+                    createdAt: 2026-12-13T19:16:57.518Z
+                    updatedAt: 2026-12-13T19:16:57.518Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -27146,8 +27146,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.505Z
-                    updatedAt: 2026-12-11T00:19:22.505Z
+                    createdAt: 2026-12-13T19:16:57.679Z
+                    updatedAt: 2026-12-13T19:16:57.679Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -27233,8 +27233,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.459Z
-                    updatedAt: 2026-12-11T00:19:22.459Z
+                    createdAt: 2026-12-13T19:16:57.630Z
+                    updatedAt: 2026-12-13T19:16:57.630Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27321,8 +27321,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.510Z
-                    updatedAt: 2026-12-11T00:19:22.510Z
+                    createdAt: 2026-12-13T19:16:57.683Z
+                    updatedAt: 2026-12-13T19:16:57.683Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27415,8 +27415,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.492Z
-                    updatedAt: 2026-12-11T00:19:22.492Z
+                    createdAt: 2026-12-13T19:16:57.667Z
+                    updatedAt: 2026-12-13T19:16:57.667Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27529,8 +27529,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.469Z
-                    updatedAt: 2026-12-11T00:19:22.469Z
+                    createdAt: 2026-12-13T19:16:57.640Z
+                    updatedAt: 2026-12-13T19:16:57.640Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27752,8 +27752,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.516Z
-                    updatedAt: 2026-12-11T00:19:22.516Z
+                    createdAt: 2026-12-13T19:16:57.689Z
+                    updatedAt: 2026-12-13T19:16:57.689Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27882,8 +27882,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.582Z
-                    updatedAt: 2026-12-11T00:19:22.582Z
+                    createdAt: 2026-12-13T19:16:57.764Z
+                    updatedAt: 2026-12-13T19:16:57.764Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28098,8 +28098,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.569Z
-                    updatedAt: 2026-12-11T00:19:22.569Z
+                    createdAt: 2026-12-13T19:16:57.751Z
+                    updatedAt: 2026-12-13T19:16:57.751Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28249,8 +28249,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.597Z
-                    updatedAt: 2026-12-11T00:19:22.597Z
+                    createdAt: 2026-12-13T19:16:57.777Z
+                    updatedAt: 2026-12-13T19:16:57.777Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -28373,8 +28373,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.603Z
-                    updatedAt: 2026-12-11T00:19:22.603Z
+                    createdAt: 2026-12-13T19:16:57.782Z
+                    updatedAt: 2026-12-13T19:16:57.782Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -30077,7 +30077,7 @@ paths:
       - api_token: []
       summary: |-
         Update a prize-game promotion
-        Deactivate a promotion or bring its end date forward.
+        Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules "last updated" date.
       tags:
       - Prizes
   /v2/payment/staticVoucherCampaign/all:
@@ -30131,8 +30131,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.882Z
-                    updatedAt: 2026-12-11T00:19:22.882Z
+                    createdAt: 2026-12-13T19:16:58.049Z
+                    updatedAt: 2026-12-13T19:16:58.049Z
                     isActive: true
               schema:
                 items:
@@ -30228,8 +30228,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.884Z
-                    updatedAt: 2026-12-11T00:19:22.884Z
+                    createdAt: 2026-12-13T19:16:58.051Z
+                    updatedAt: 2026-12-13T19:16:58.051Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30522,8 +30522,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.898Z
-                    updatedAt: 2026-12-11T00:19:22.898Z
+                    createdAt: 2026-12-13T19:16:58.062Z
+                    updatedAt: 2026-12-13T19:16:58.062Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30905,8 +30905,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.950Z
-                    updatedAt: 2026-12-11T00:19:22.950Z
+                    createdAt: 2026-12-13T19:16:58.110Z
+                    updatedAt: 2026-12-13T19:16:58.110Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31005,8 +31005,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:22.965Z
-                    updatedAt: 2026-12-11T00:19:22.965Z
+                    createdAt: 2026-12-13T19:16:58.125Z
+                    updatedAt: 2026-12-13T19:16:58.125Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31098,8 +31098,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:23.009Z
-                    updatedAt: 2026-12-11T00:19:23.009Z
+                    createdAt: 2026-12-13T19:16:58.163Z
+                    updatedAt: 2026-12-13T19:16:58.163Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31191,8 +31191,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:23.022Z
-                    updatedAt: 2026-12-11T00:19:23.022Z
+                    createdAt: 2026-12-13T19:16:58.177Z
+                    updatedAt: 2026-12-13T19:16:58.177Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31285,8 +31285,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:23.038Z
-                    updatedAt: 2026-12-11T00:19:23.038Z
+                    createdAt: 2026-12-13T19:16:58.193Z
+                    updatedAt: 2026-12-13T19:16:58.193Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31378,8 +31378,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:23.043Z
-                    updatedAt: 2026-12-11T00:19:23.043Z
+                    createdAt: 2026-12-13T19:16:58.198Z
+                    updatedAt: 2026-12-13T19:16:58.198Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31477,8 +31477,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-11T00:19:23.048Z
-                    updatedAt: 2026-12-11T00:19:23.048Z
+                    createdAt: 2026-12-13T19:16:58.202Z
+                    updatedAt: 2026-12-13T19:16:58.202Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31882,7 +31882,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-11T00:19:23.065Z
+                    dateTimeLastViewed: 2026-12-13T19:16:58.217Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31905,8 +31905,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-11T00:19:23.065Z
-                    updatedAt: 2026-12-11T00:19:23.065Z
+                    createdAt: 2026-12-13T19:16:58.217Z
+                    updatedAt: 2026-12-13T19:16:58.217Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31995,7 +31995,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-11T00:19:23.074Z
+                    dateTimeLastViewed: 2026-12-13T19:16:58.225Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32018,8 +32018,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-11T00:19:23.074Z
-                    updatedAt: 2026-12-11T00:19:23.074Z
+                    createdAt: 2026-12-13T19:16:58.225Z
+                    updatedAt: 2026-12-13T19:16:58.225Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -32115,7 +32115,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-11T00:19:23.110Z
+                    dateTimeLastViewed: 2026-12-13T19:16:58.256Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32138,8 +32138,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-11T00:19:23.110Z
-                    updatedAt: 2026-12-11T00:19:23.110Z
+                    createdAt: 2026-12-13T19:16:58.256Z
+                    updatedAt: 2026-12-13T19:16:58.256Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -40686,6 +40686,153 @@ components:
       minLength: 12
       pattern: "^[a-zA-Z0-9]+$"
       type: string
+    WTOpenNow:
+      additionalProperties: false
+      properties:
+        isOpen:
+          type: boolean
+        changesAt:
+          example: 2026-12-10T06:00:00.000Z
+          type: string
+          nullable: true
+        changesAtLocal:
+          example: 22:00
+          type: string
+          nullable: true
+      required:
+      - changesAt
+      - changesAtLocal
+      - isOpen
+    WTItemActionType:
+      enum:
+      - book
+      - reserve
+      - order
+      - call
+      - directions
+      - buy
+      - learn_more
+      example: reserve
+    WTItemPhoto:
+      additionalProperties: false
+      example:
+        mediaURL: https://media.wall.et/photo.jpg
+        altText: The patio at sunset
+      properties:
+        mediaURL:
+          example: https://media.wall.et/photo.jpg
+          minLength: 1
+          type: string
+        altText:
+          example: The patio at sunset
+          maxLength: 250
+          type: string
+      required:
+      - mediaURL
+    WTItemBadge:
+      enum:
+      - new
+      - popular
+      - seasonal
+      - chefs_pick
+    WTMenuScheduleWindow:
+      additionalProperties: false
+      example:
+        days:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        start: 11:00
+        end: 15:00
+      properties:
+        days:
+          example:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          items:
+            format: double
+            type: number
+          maxItems: 7
+          minItems: 1
+          type: array
+          default: null
+        start:
+          example: 11:00
+          pattern: "^\\d{2}:\\d{2}$"
+          type: string
+        end:
+          example: 15:00
+          pattern: "^\\d{2}:\\d{2}$"
+          type: string
+      required:
+      - days
+      - end
+      - start
+    WTHoursWindow:
+      additionalProperties: false
+      properties:
+        start:
+          example: 10:00
+          pattern: "^\\d{2}:\\d{2}$"
+          type: string
+        end:
+          example: 16:00
+          pattern: "^\\d{2}:\\d{2}$"
+          type: string
+      required:
+      - end
+      - start
+    WTHoursSpecialDate:
+      additionalProperties: false
+      properties:
+        date:
+          example: 2026-12-25
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+          type: string
+        closed:
+          example: true
+          type: boolean
+        windows:
+          items:
+            $ref: "#/components/schemas/WTHoursWindow"
+          maxItems: 3
+          type: array
+          default: null
+      required:
+      - closed
+      - date
+    WTHours:
+      additionalProperties: false
+      properties:
+        timeZone:
+          example: America/Los_Angeles
+          type: string
+        regular:
+          items:
+            $ref: "#/components/schemas/WTMenuScheduleWindow"
+          maxItems: 21
+          type: array
+          default: null
+        special:
+          items:
+            $ref: "#/components/schemas/WTHoursSpecialDate"
+          maxItems: 60
+          type: array
+          default: null
+      required:
+      - regular
+      - timeZone
+    WTAmenityAccess:
+      description: Who may use an amenity.
+      enum:
+      - everyone
+      - hotel_guests
+      - members
     Amenity:
       additionalProperties: false
       example:
@@ -40695,10 +40842,29 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/pool
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        location: "Main floor, near the cage"
+        access: ""
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
         isActive: true
+        openNow: ""
         merchantID: 736dhakidk
       properties:
         title:
@@ -40723,6 +40889,42 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/pool
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
+        access:
+          allOf:
+          - $ref: "#/components/schemas/WTAmenityAccess"
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -40733,6 +40935,10 @@ components:
           type: string
         isActive:
           type: boolean
+        openNow:
+          allOf:
+          - $ref: "#/components/schemas/WTOpenNow"
+          nullable: true
         merchantID:
           allOf:
           - $ref: "#/components/schemas/MerchantID"
@@ -40756,6 +40962,24 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/pool
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        location: "Main floor, near the cage"
+        access: ""
       properties:
         title:
           example: This is the title of the amenity
@@ -40779,6 +41003,42 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/pool
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
+        access:
+          allOf:
+          - $ref: "#/components/schemas/WTAmenityAccess"
+          nullable: true
       required:
       - description
       - orderNumber
@@ -40792,6 +41052,24 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/pool
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        location: "Main floor, near the cage"
+        access: ""
       properties:
         title:
           example: This is the title of the amenity
@@ -40815,6 +41093,42 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/pool
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
+        access:
+          allOf:
+          - $ref: "#/components/schemas/WTAmenityAccess"
+          nullable: true
       required:
       - description
       - orderNumber
@@ -41153,6 +41467,7 @@ components:
       - ai-assistants
       - n8n-io
       - website-widget
+      - orders
       type: string
     SubscriptionProduct:
       additionalProperties: false
@@ -42531,6 +42846,13 @@ components:
           type: string
       required:
       - memberID
+    WTDressCode:
+      description: How guests are expected to dress.
+      enum:
+      - casual
+      - smart_casual
+      - business
+      - formal
     Dining:
       additionalProperties: false
       example:
@@ -42540,10 +42862,31 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/restaurants/steak-house
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        cuisine: Italian
+        priceLevel: 3
+        dressCode: ""
+        menuURL: https://your-site.com/menus/steak-house.pdf
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
         isActive: true
+        openNow: ""
         merchantID: 736dhakidk
       properties:
         title:
@@ -42568,6 +42911,53 @@ components:
         additionalInfoURL:
           example: https://your-site.com/restaurants/steak-house
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        cuisine:
+          example: Italian
+          maxLength: 40
+          type: string
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        menuURL:
+          example: https://your-site.com/menus/steak-house.pdf
+          type: string
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -42578,6 +42968,10 @@ components:
           type: string
         isActive:
           type: boolean
+        openNow:
+          allOf:
+          - $ref: "#/components/schemas/WTOpenNow"
+          nullable: true
         merchantID:
           allOf:
           - $ref: "#/components/schemas/MerchantID"
@@ -42601,6 +42995,26 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/restaurants/steak-house
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        cuisine: Italian
+        priceLevel: 3
+        dressCode: ""
+        menuURL: https://your-site.com/menus/steak-house.pdf
       properties:
         title:
           example: This is the title of the dining option
@@ -42624,6 +43038,53 @@ components:
         additionalInfoURL:
           example: https://your-site.com/restaurants/steak-house
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        cuisine:
+          example: Italian
+          maxLength: 40
+          type: string
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        menuURL:
+          example: https://your-site.com/menus/steak-house.pdf
+          type: string
+          nullable: true
       required:
       - description
       - orderNumber
@@ -42637,6 +43098,26 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/restaurants/steak-house
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        cuisine: Italian
+        priceLevel: 3
+        dressCode: ""
+        menuURL: https://your-site.com/menus/steak-house.pdf
       properties:
         title:
           example: This is the title of the dining option
@@ -42660,6 +43141,53 @@ components:
         additionalInfoURL:
           example: https://your-site.com/restaurants/steak-house
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        cuisine:
+          example: Italian
+          maxLength: 40
+          type: string
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        menuURL:
+          example: https://your-site.com/menus/steak-house.pdf
+          type: string
+          nullable: true
       required:
       - description
       - orderNumber
@@ -46974,6 +47502,12 @@ components:
           type: string
       required:
       - password
+    WTVenueAgeLimit:
+      description: "The minimum guest age shown on a venue. Display only: it does\
+        \ not gate a purchase (that is `WTAgeRestriction`)."
+      enum:
+      - 18+
+      - 21+
     Gaming:
       additionalProperties: false
       example:
@@ -46983,10 +47517,32 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/games/blackjack
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        ageLimit: ""
+        gameType: Blackjack
+        minBetCents: 1000
+        maxBetCents: 50000
+        location: "Main floor, near the cage"
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
         isActive: true
+        openNow: ""
         merchantID: 736dhakidk
       properties:
         title:
@@ -47011,6 +47567,61 @@ components:
         additionalInfoURL:
           example: https://your-site.com/games/blackjack
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        gameType:
+          example: Blackjack
+          maxLength: 40
+          type: string
+          nullable: true
+        minBetCents:
+          example: 1000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        maxBetCents:
+          example: 50000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -47021,6 +47632,10 @@ components:
           type: string
         isActive:
           type: boolean
+        openNow:
+          allOf:
+          - $ref: "#/components/schemas/WTOpenNow"
+          nullable: true
         merchantID:
           allOf:
           - $ref: "#/components/schemas/MerchantID"
@@ -47044,6 +47659,27 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/games/blackjack
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        ageLimit: ""
+        gameType: Blackjack
+        minBetCents: 1000
+        maxBetCents: 50000
+        location: "Main floor, near the cage"
       properties:
         title:
           example: This is the title of the gaming option
@@ -47067,6 +47703,61 @@ components:
         additionalInfoURL:
           example: https://your-site.com/games/blackjack
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        gameType:
+          example: Blackjack
+          maxLength: 40
+          type: string
+          nullable: true
+        minBetCents:
+          example: 1000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        maxBetCents:
+          example: 50000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
       required:
       - description
       - orderNumber
@@ -47080,6 +47771,27 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/games/blackjack
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        ageLimit: ""
+        gameType: Blackjack
+        minBetCents: 1000
+        maxBetCents: 50000
+        location: "Main floor, near the cage"
       properties:
         title:
           example: This is the title of the gaming option
@@ -47103,6 +47815,61 @@ components:
         additionalInfoURL:
           example: https://your-site.com/games/blackjack
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        gameType:
+          example: Blackjack
+          maxLength: 40
+          type: string
+          nullable: true
+        minBetCents:
+          example: 1000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        maxBetCents:
+          example: 50000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
+        location:
+          example: "Main floor, near the cage"
+          maxLength: 60
+          type: string
+          nullable: true
       required:
       - description
       - orderNumber
@@ -47115,6 +47882,8 @@ components:
         mediaURL: https://example.com/image.gif
         sequenceNumber: 1
         isPinned: true
+        altText: The bar on a busy Friday night
+        album: Food & drink
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
@@ -47141,6 +47910,15 @@ components:
         isPinned:
           example: true
           type: boolean
+        altText:
+          example: The bar on a busy Friday night
+          maxLength: 250
+          type: string
+        album:
+          example: Food & drink
+          maxLength: 40
+          type: string
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -47174,6 +47952,8 @@ components:
         mediaURL: https://example.com/image.gif
         sequenceNumber: 1
         isPinned: true
+        altText: The bar on a busy Friday night
+        album: Food & drink
       properties:
         title:
           example: This is the title of the image
@@ -47195,6 +47975,15 @@ components:
         isPinned:
           example: true
           type: boolean
+        altText:
+          example: The bar on a busy Friday night
+          maxLength: 250
+          type: string
+        album:
+          example: Food & drink
+          maxLength: 40
+          type: string
+          nullable: true
       required:
       - mediaURL
       - sequenceNumber
@@ -47208,6 +47997,8 @@ components:
         mediaURL: https://example.com/image.gif
         sequenceNumber: 1
         isPinned: true
+        altText: The bar on a busy Friday night
+        album: Food & drink
       properties:
         title:
           example: This is the title of the image
@@ -47229,6 +48020,15 @@ components:
         isPinned:
           example: true
           type: boolean
+        altText:
+          example: The bar on a busy Friday night
+          maxLength: 250
+          type: string
+        album:
+          example: Food & drink
+          maxLength: 40
+          type: string
+          nullable: true
       required:
       - mediaURL
       - sequenceNumber
@@ -47512,10 +48312,31 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/lounges/sky-lounge
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        priceLevel: 3
+        dressCode: ""
+        ageLimit: ""
+        coverChargeCents: 2000
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
         isActive: true
+        openNow: ""
         merchantID: 736dhakidk
       properties:
         title:
@@ -47540,6 +48361,55 @@ components:
         additionalInfoURL:
           example: https://your-site.com/lounges/sky-lounge
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        coverChargeCents:
+          example: 2000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -47550,6 +48420,10 @@ components:
           type: string
         isActive:
           type: boolean
+        openNow:
+          allOf:
+          - $ref: "#/components/schemas/WTOpenNow"
+          nullable: true
         merchantID:
           allOf:
           - $ref: "#/components/schemas/MerchantID"
@@ -47573,6 +48447,26 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/lounges/sky-lounge
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        priceLevel: 3
+        dressCode: ""
+        ageLimit: ""
+        coverChargeCents: 2000
       properties:
         title:
           example: This is the title of the lounge
@@ -47596,6 +48490,55 @@ components:
         additionalInfoURL:
           example: https://your-site.com/lounges/sky-lounge
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        coverChargeCents:
+          example: 2000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
       required:
       - description
       - orderNumber
@@ -47609,6 +48552,26 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-site.com/lounges/sky-lounge
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        hours: ""
+        priceLevel: 3
+        dressCode: ""
+        ageLimit: ""
+        coverChargeCents: 2000
       properties:
         title:
           example: This is the title of the lounge
@@ -47632,6 +48595,55 @@ components:
         additionalInfoURL:
           example: https://your-site.com/lounges/sky-lounge
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        hours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
+        priceLevel:
+          example: 3
+          format: int32
+          maximum: 4
+          minimum: 1
+          type: integer
+          nullable: true
+        dressCode:
+          allOf:
+          - $ref: "#/components/schemas/WTDressCode"
+          nullable: true
+        ageLimit:
+          allOf:
+          - $ref: "#/components/schemas/WTVenueAgeLimit"
+          nullable: true
+        coverChargeCents:
+          example: 2000
+          format: int32
+          maximum: 10000000
+          minimum: 0
+          type: integer
+          nullable: true
       required:
       - description
       - orderNumber
@@ -47775,44 +48787,6 @@ components:
       - fileName
       - fileSize
       - fileType
-    WTMenuScheduleWindow:
-      additionalProperties: false
-      example:
-        days:
-        - 1
-        - 2
-        - 3
-        - 4
-        - 5
-        start: 11:00
-        end: 15:00
-      properties:
-        days:
-          example:
-          - 1
-          - 2
-          - 3
-          - 4
-          - 5
-          items:
-            format: double
-            type: number
-          maxItems: 7
-          minItems: 1
-          type: array
-          default: null
-        start:
-          example: 11:00
-          pattern: "^\\d{2}:\\d{2}$"
-          type: string
-        end:
-          example: 15:00
-          pattern: "^\\d{2}:\\d{2}$"
-          type: string
-      required:
-      - days
-      - end
-      - start
     WTMenuCategory:
       additionalProperties: false
       example:
@@ -49703,6 +50677,9 @@ components:
         publishedDate:
           format: date-time
           type: string
+        isPinned:
+          type: boolean
+          nullable: true
       required:
       - body
       - orderNumber
@@ -49717,6 +50694,7 @@ components:
         url: https://example.com/news-article.html
         mediaURL: https://media.wall.et/H847Sjudbw.png
         publishedDate: 2000-01-23T04:56:07.000+00:00
+        isPinned: true
         id: CMueJDL982Hs
         pageID: ARaBcDeFgHiJ
         createdAt: 2000-01-23T04:56:07.000+00:00
@@ -49746,6 +50724,9 @@ components:
         publishedDate:
           format: date-time
           type: string
+        isPinned:
+          type: boolean
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         pageID:
@@ -49783,6 +50764,7 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         publishedDate: 2000-01-23T04:56:07.000+00:00
+        isPinned: true
       properties:
         title:
           example: This is the title of the news article
@@ -49806,6 +50788,9 @@ components:
         publishedDate:
           format: date-time
           type: string
+        isPinned:
+          type: boolean
+          nullable: true
       required:
       - body
       - orderNumber
@@ -49820,6 +50805,7 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         publishedDate: 2000-01-23T04:56:07.000+00:00
+        isPinned: true
       properties:
         title:
           example: This is the title of the news article
@@ -49843,6 +50829,9 @@ components:
         publishedDate:
           format: date-time
           type: string
+        isPinned:
+          type: boolean
+          nullable: true
       required:
       - body
       - orderNumber
@@ -50427,6 +51416,22 @@ components:
         startDateTime: 2000-01-23T04:56:07.000+00:00
         price: "43.29"
         url: https://example.com/performance.html
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        endDateTime: 2026-12-24T21:00:00Z
         orderNumber: 5
         isSoldOut: true
         mediaURL: https://media.wall.et/H847Sjudbw.png
@@ -50458,6 +51463,34 @@ components:
         url:
           example: https://example.com/performance.html
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        endDateTime:
+          example: 2026-12-24T21:00:00Z
+          format: date-time
+          type: string
+          nullable: true
         orderNumber:
           example: 5
           format: int32
@@ -50521,6 +51554,22 @@ components:
         startDateTime: 2000-01-23T04:56:07.000+00:00
         price: "43.29"
         url: https://example.com/performance.html
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        endDateTime: 2026-12-24T21:00:00Z
         orderNumber: 5
         isSoldOut: true
         mediaURL: https://media.wall.et/H847Sjudbw.png
@@ -50546,6 +51595,34 @@ components:
         url:
           example: https://example.com/performance.html
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        endDateTime:
+          example: 2026-12-24T21:00:00Z
+          format: date-time
+          type: string
+          nullable: true
         orderNumber:
           example: 5
           format: int32
@@ -50586,6 +51663,22 @@ components:
         startDateTime: 2000-01-23T04:56:07.000+00:00
         price: "43.29"
         url: https://example.com/performance.html
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        endDateTime: 2026-12-24T21:00:00Z
         orderNumber: 5
         isSoldOut: true
         mediaURL: https://media.wall.et/H847Sjudbw.png
@@ -50611,6 +51704,34 @@ components:
         url:
           example: https://example.com/performance.html
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        endDateTime:
+          example: 2026-12-24T21:00:00Z
+          format: date-time
+          type: string
+          nullable: true
         orderNumber:
           example: 5
           format: int32
@@ -50928,6 +52049,21 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/product-1/buy-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -50979,6 +52115,29 @@ components:
         additionalInfoURL:
           example: https://your-website.com/product-1/buy-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -51040,6 +52199,21 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/product-1/buy-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -51084,6 +52258,29 @@ components:
         additionalInfoURL:
           example: https://your-website.com/product-1/buy-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -51122,6 +52319,21 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/product-1/buy-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -51166,6 +52378,29 @@ components:
         additionalInfoURL:
           example: https://your-website.com/product-1/buy-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -51780,6 +53015,24 @@ components:
           default: null
       required:
       - items
+    WTRoomSizeUnit:
+      description: The unit of a room's size.
+      enum:
+      - sqft
+      - sqm
+    WTRoomAmenity:
+      description: "A room facility, shown to guests as an icon chip."
+      enum:
+      - wifi
+      - tv
+      - minibar
+      - coffee
+      - safe
+      - balcony
+      - kitchen
+      - bathtub
+      - accessible
+      - pet_friendly
     RoomRate:
       additionalProperties: false
       example:
@@ -51789,6 +53042,29 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/king-bedroom
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        sleeps: 2
+        bedType: 1 King
+        roomSize: 320
+        roomSizeUnit: ""
+        roomAmenities:
+        - wifi
+        - wifi
+        isPriceFrom: true
         id: CMueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
@@ -51817,6 +53093,61 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/king-bedroom
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        sleeps:
+          example: 2
+          format: int32
+          maximum: 20
+          minimum: 1
+          type: integer
+          nullable: true
+        bedType:
+          example: 1 King
+          maxLength: 40
+          type: string
+          nullable: true
+        roomSize:
+          example: 320
+          format: int32
+          maximum: 10000
+          minimum: 1
+          type: integer
+          nullable: true
+        roomSizeUnit:
+          allOf:
+          - $ref: "#/components/schemas/WTRoomSizeUnit"
+          nullable: true
+        roomAmenities:
+          items:
+            $ref: "#/components/schemas/WTRoomAmenity"
+          type: array
+          nullable: true
+          default: null
+        isPriceFrom:
+          type: boolean
+          nullable: true
         id:
           $ref: "#/components/schemas/Amenity_id"
         createdAt:
@@ -51850,6 +53181,29 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/king-bedroom
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        sleeps: 2
+        bedType: 1 King
+        roomSize: 320
+        roomSizeUnit: ""
+        roomAmenities:
+        - wifi
+        - wifi
+        isPriceFrom: true
       properties:
         title:
           example: This is the title of the room & rate
@@ -51873,6 +53227,61 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/king-bedroom
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        sleeps:
+          example: 2
+          format: int32
+          maximum: 20
+          minimum: 1
+          type: integer
+          nullable: true
+        bedType:
+          example: 1 King
+          maxLength: 40
+          type: string
+          nullable: true
+        roomSize:
+          example: 320
+          format: int32
+          maximum: 10000
+          minimum: 1
+          type: integer
+          nullable: true
+        roomSizeUnit:
+          allOf:
+          - $ref: "#/components/schemas/WTRoomSizeUnit"
+          nullable: true
+        roomAmenities:
+          items:
+            $ref: "#/components/schemas/WTRoomAmenity"
+          type: array
+          nullable: true
+          default: null
+        isPriceFrom:
+          type: boolean
+          nullable: true
       required:
       - description
       - orderNumber
@@ -51886,6 +53295,29 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://hotels.com/your-property/king-bedroom
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        sleeps: 2
+        bedType: 1 King
+        roomSize: 320
+        roomSizeUnit: ""
+        roomAmenities:
+        - wifi
+        - wifi
+        isPriceFrom: true
       properties:
         title:
           example: This is the title of the room & rate
@@ -51909,6 +53341,61 @@ components:
         additionalInfoURL:
           example: https://hotels.com/your-property/king-bedroom
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        sleeps:
+          example: 2
+          format: int32
+          maximum: 20
+          minimum: 1
+          type: integer
+          nullable: true
+        bedType:
+          example: 1 King
+          maxLength: 40
+          type: string
+          nullable: true
+        roomSize:
+          example: 320
+          format: int32
+          maximum: 10000
+          minimum: 1
+          type: integer
+          nullable: true
+        roomSizeUnit:
+          allOf:
+          - $ref: "#/components/schemas/WTRoomSizeUnit"
+          nullable: true
+        roomAmenities:
+          items:
+            $ref: "#/components/schemas/WTRoomAmenity"
+          type: array
+          nullable: true
+          default: null
+        isPriceFrom:
+          type: boolean
+          nullable: true
       required:
       - description
       - orderNumber
@@ -51929,6 +53416,23 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/service-1/reserve-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        durationMinutes: 90
+        isPriceFrom: true
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -51980,6 +53484,39 @@ components:
         additionalInfoURL:
           example: https://your-website.com/service-1/reserve-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        durationMinutes:
+          example: 90
+          format: int32
+          maximum: 1440
+          minimum: 5
+          type: integer
+          nullable: true
+        isPriceFrom:
+          type: boolean
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -52041,6 +53578,23 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/service-1/reserve-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        durationMinutes: 90
+        isPriceFrom: true
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -52085,6 +53639,39 @@ components:
         additionalInfoURL:
           example: https://your-website.com/service-1/reserve-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        durationMinutes:
+          example: 90
+          format: int32
+          maximum: 1440
+          minimum: 5
+          type: integer
+          nullable: true
+        isPriceFrom:
+          type: boolean
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -52123,6 +53710,23 @@ components:
         orderNumber: 1
         mediaURL: https://media.wall.et/H847Sjudbw.png
         additionalInfoURL: https://your-website.com/service-1/reserve-now
+        actionType: ""
+        photos:
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        - mediaURL: https://media.wall.et/photo.jpg
+          altText: The patio at sunset
+        badge: ""
+        showFrom: 2026-12-24T17:00:00Z
+        showUntil: 2027-01-02T08:00:00Z
+        durationMinutes: 90
+        isPriceFrom: true
         priceAmount: 2500
         currency: usd
         isBuyable: true
@@ -52167,6 +53771,39 @@ components:
         additionalInfoURL:
           example: https://your-website.com/service-1/reserve-now
           type: string
+        actionType:
+          allOf:
+          - $ref: "#/components/schemas/WTItemActionType"
+          nullable: true
+        photos:
+          items:
+            $ref: "#/components/schemas/WTItemPhoto"
+          maxItems: 10
+          type: array
+          nullable: true
+          default: null
+        badge:
+          allOf:
+          - $ref: "#/components/schemas/WTItemBadge"
+          nullable: true
+        showFrom:
+          example: 2026-12-24T17:00:00Z
+          type: string
+          nullable: true
+        showUntil:
+          example: 2027-01-02T08:00:00Z
+          type: string
+          nullable: true
+        durationMinutes:
+          example: 90
+          format: int32
+          maximum: 1440
+          minimum: 5
+          type: integer
+          nullable: true
+        isPriceFrom:
+          type: boolean
+          nullable: true
         priceAmount:
           example: 2500
           format: int32
@@ -57996,6 +59633,7 @@ components:
         isActive: true
         totalPrizePoolValue: 5
         oddsDisclosure: oddsDisclosure
+        rulesUpdatedAt: 2000-01-23T04:56:07.000+00:00
       properties:
         gameType:
           $ref: "#/components/schemas/WTPrizeGameType"
@@ -58083,6 +59721,9 @@ components:
           format: int32
           type: integer
         oddsDisclosure:
+          type: string
+        rulesUpdatedAt:
+          format: date-time
           type: string
       required:
       - endDate
@@ -58222,6 +59863,7 @@ components:
         isActive: true
         placement: link
         endDate: 2000-01-23T04:56:07.000+00:00
+        title: Spin & Win August
       properties:
         isActive:
           type: boolean
@@ -58229,6 +59871,10 @@ components:
           $ref: "#/components/schemas/WTPrizeGamePlacement"
         endDate:
           format: date-time
+          type: string
+        title:
+          example: Spin & Win August
+          minLength: 1
           type: string
     WTStaticVoucherCampaign:
       additionalProperties: false
@@ -61250,6 +62896,7 @@ components:
         isDining: true
         isLounges: true
         isMapDirections: true
+        businessHours: ""
         isDonationEnabled: true
         donationLabel: tip
         isLinkBook: true
@@ -61426,6 +63073,10 @@ components:
           type: boolean
         isMapDirections:
           type: boolean
+        businessHours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
         isDonationEnabled:
           type: boolean
         donationLabel:
@@ -62284,6 +63935,7 @@ components:
         isDining: true
         isLounges: true
         isMapDirections: true
+        businessHours: ""
         isDonationEnabled: true
         donationLabel: tip
         isLinkBook: true
@@ -62347,6 +63999,7 @@ components:
         desktopFrameBackgroundColor: desktopFrameBackgroundColor
         desktopFrameBackgroundImageURL: desktopFrameBackgroundImageURL
         desktopFrameByline: desktopFrameByline
+        openNow: ""
         id: ueJDL982Hs
         createdAt: 2000-01-23T04:56:07.000+00:00
         updatedAt: 2000-01-23T04:56:07.000+00:00
@@ -62457,6 +64110,10 @@ components:
           type: boolean
         isMapDirections:
           type: boolean
+        businessHours:
+          allOf:
+          - $ref: "#/components/schemas/WTHours"
+          nullable: true
         isDonationEnabled:
           type: boolean
         donationLabel:
@@ -62595,6 +64252,10 @@ components:
           type: string
         desktopFrameByline:
           type: string
+        openNow:
+          allOf:
+          - $ref: "#/components/schemas/WTOpenNow"
+          nullable: true
         id:
           example: ueJDL982Hs
           maxLength: 10

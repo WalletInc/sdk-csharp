@@ -10,6 +10,17 @@ Name | Type | Description | Notes
 **OrderNumber** | **int** |  | 
 **MediaURL** | **string** |  | [optional] 
 **AdditionalInfoURL** | **string** |  | [optional] 
+**ActionType** | **WTItemActionType** |  | [optional] 
+**Photos** | [**List&lt;WTItemPhoto&gt;**](WTItemPhoto.md) |  | [optional] 
+**Badge** | **WTItemBadge** |  | [optional] 
+**ShowFrom** | **string** |  | [optional] 
+**ShowUntil** | **string** |  | [optional] 
+**Sleeps** | **int** |  | [optional] 
+**BedType** | **string** |  | [optional] 
+**RoomSize** | **int** |  | [optional] 
+**RoomSizeUnit** | **WTRoomSizeUnit** |  | [optional] 
+**RoomAmenities** | [**List&lt;WTRoomAmenity&gt;**](WTRoomAmenity.md) |  | [optional] 
+**IsPriceFrom** | **bool** |  | [optional] 
 **Id** | [**AmenityId**](AmenityId.md) |  | 
 **CreatedAt** | **DateTime** |  | 
 **UpdatedAt** | **DateTime** |  | 

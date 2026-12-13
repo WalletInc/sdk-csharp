@@ -306,6 +306,7 @@ docs/WTAdvertisementCreditCreateParams.md
 docs/WTAdvertisementCreditScan.md
 docs/WTAdvertisementCreditUpdateParams.md
 docs/WTAgeRestriction.md
+docs/WTAmenityAccess.md
 docs/WTAmenityCreateParams.md
 docs/WTAmenityUpdateParams.md
 docs/WTAndroidKeystoreResponse.md
@@ -361,6 +362,7 @@ docs/WTCustomerSearchByPhoneNumber.md
 docs/WTDiningCreateParams.md
 docs/WTDiningUpdateParams.md
 docs/WTDisclosureBasis.md
+docs/WTDressCode.md
 docs/WTDynamicVoucher.md
 docs/WTDynamicVoucherCreateParams.md
 docs/WTDynamicVoucherRedemption.md
@@ -408,6 +410,9 @@ docs/WTGuestCreatePaymentIntentRequest.md
 docs/WTGuestCreatePaymentIntentResponse.md
 docs/WTGuestDonationRequest.md
 docs/WTGuestOrderReceipt.md
+docs/WTHours.md
+docs/WTHoursSpecialDate.md
+docs/WTHoursWindow.md
 docs/WTImageGridCreateParams.md
 docs/WTImageGridUpdateParams.md
 docs/WTImportConsentBasis.md
@@ -418,6 +423,9 @@ docs/WTInfoGenesisLookupRequestErrors.md
 docs/WTInfoGenesisRecordFilterParameters.md
 docs/WTInfoGenesisRoutingIDs.md
 docs/WTInfoGenesisUniquePostingIDs.md
+docs/WTItemActionType.md
+docs/WTItemBadge.md
+docs/WTItemPhoto.md
 docs/WTLeadFiConsumerProfile.md
 docs/WTLeadFiConsumerProfileAddress.md
 docs/WTLeadFiConsumerProfileAssets.md
@@ -475,6 +483,7 @@ docs/WTMessageInstance.md
 docs/WTMessageType.md
 docs/WTNewsArticleCreateParams.md
 docs/WTNewsArticleUpdateParams.md
+docs/WTOpenNow.md
 docs/WTOptInList.md
 docs/WTOptInListCreationParams.md
 docs/WTOrder.md
@@ -556,8 +565,10 @@ docs/WTRelatedItemUsage.md
 docs/WTRelatedItems.md
 docs/WTRelatedItemsUpdate.md
 docs/WTRole.md
+docs/WTRoomAmenity.md
 docs/WTRoomRateCreateParams.md
 docs/WTRoomRateUpdateParams.md
+docs/WTRoomSizeUnit.md
 docs/WTSMSAcquirePhoneNumber.md
 docs/WTSMSImportOptInListSubscribers.md
 docs/WTSMSImportedListCreate.md
@@ -608,6 +619,7 @@ docs/WTTrafficClass.md
 docs/WTTwilioRequestAuthyCode.md
 docs/WTTwilioVerifyAuthyCode.md
 docs/WTTwilioVerifyAuthyCodeResponse.md
+docs/WTVenueAgeLimit.md
 docs/WTVideoCreateParams.md
 docs/WTVideoOrientation.md
 docs/WTVideoPlaybackSource.md
@@ -648,6 +660,18 @@ docs/WhatsNewStage.md
 docs/WixTerminalApi.md
 docs/WooCommerceTerminalApi.md
 git_push.sh
+src/WalletInc.Test/Model/WTAmenityAccessTests.cs
+src/WalletInc.Test/Model/WTDressCodeTests.cs
+src/WalletInc.Test/Model/WTHoursSpecialDateTests.cs
+src/WalletInc.Test/Model/WTHoursTests.cs
+src/WalletInc.Test/Model/WTHoursWindowTests.cs
+src/WalletInc.Test/Model/WTItemActionTypeTests.cs
+src/WalletInc.Test/Model/WTItemBadgeTests.cs
+src/WalletInc.Test/Model/WTItemPhotoTests.cs
+src/WalletInc.Test/Model/WTOpenNowTests.cs
+src/WalletInc.Test/Model/WTRoomAmenityTests.cs
+src/WalletInc.Test/Model/WTRoomSizeUnitTests.cs
+src/WalletInc.Test/Model/WTVenueAgeLimitTests.cs
 src/WalletInc.Test/WalletInc.Test.csproj
 src/WalletInc/Api/APIKeysApi.cs
 src/WalletInc/Api/AmenitiesApi.cs
@@ -977,6 +1001,7 @@ src/WalletInc/Model/WTAdvertisementCreditCreateParams.cs
 src/WalletInc/Model/WTAdvertisementCreditScan.cs
 src/WalletInc/Model/WTAdvertisementCreditUpdateParams.cs
 src/WalletInc/Model/WTAgeRestriction.cs
+src/WalletInc/Model/WTAmenityAccess.cs
 src/WalletInc/Model/WTAmenityCreateParams.cs
 src/WalletInc/Model/WTAmenityUpdateParams.cs
 src/WalletInc/Model/WTAndroidKeystoreResponse.cs
@@ -1032,6 +1057,7 @@ src/WalletInc/Model/WTCustomerSearchByPhoneNumber.cs
 src/WalletInc/Model/WTDiningCreateParams.cs
 src/WalletInc/Model/WTDiningUpdateParams.cs
 src/WalletInc/Model/WTDisclosureBasis.cs
+src/WalletInc/Model/WTDressCode.cs
 src/WalletInc/Model/WTDynamicVoucher.cs
 src/WalletInc/Model/WTDynamicVoucherCreateParams.cs
 src/WalletInc/Model/WTDynamicVoucherRedemption.cs
@@ -1079,6 +1105,9 @@ src/WalletInc/Model/WTGuestCreatePaymentIntentRequest.cs
 src/WalletInc/Model/WTGuestCreatePaymentIntentResponse.cs
 src/WalletInc/Model/WTGuestDonationRequest.cs
 src/WalletInc/Model/WTGuestOrderReceipt.cs
+src/WalletInc/Model/WTHours.cs
+src/WalletInc/Model/WTHoursSpecialDate.cs
+src/WalletInc/Model/WTHoursWindow.cs
 src/WalletInc/Model/WTImageGridCreateParams.cs
 src/WalletInc/Model/WTImageGridUpdateParams.cs
 src/WalletInc/Model/WTImportConsentBasis.cs
@@ -1089,6 +1118,9 @@ src/WalletInc/Model/WTInfoGenesisLookupRequestErrors.cs
 src/WalletInc/Model/WTInfoGenesisRecordFilterParameters.cs
 src/WalletInc/Model/WTInfoGenesisRoutingIDs.cs
 src/WalletInc/Model/WTInfoGenesisUniquePostingIDs.cs
+src/WalletInc/Model/WTItemActionType.cs
+src/WalletInc/Model/WTItemBadge.cs
+src/WalletInc/Model/WTItemPhoto.cs
 src/WalletInc/Model/WTLeadFiConsumerProfile.cs
 src/WalletInc/Model/WTLeadFiConsumerProfileAddress.cs
 src/WalletInc/Model/WTLeadFiConsumerProfileAssets.cs
@@ -1146,6 +1178,7 @@ src/WalletInc/Model/WTMessageInstance.cs
 src/WalletInc/Model/WTMessageType.cs
 src/WalletInc/Model/WTNewsArticleCreateParams.cs
 src/WalletInc/Model/WTNewsArticleUpdateParams.cs
+src/WalletInc/Model/WTOpenNow.cs
 src/WalletInc/Model/WTOptInList.cs
 src/WalletInc/Model/WTOptInListCreationParams.cs
 src/WalletInc/Model/WTOrder.cs
@@ -1227,8 +1260,10 @@ src/WalletInc/Model/WTRelatedItemUsage.cs
 src/WalletInc/Model/WTRelatedItems.cs
 src/WalletInc/Model/WTRelatedItemsUpdate.cs
 src/WalletInc/Model/WTRole.cs
+src/WalletInc/Model/WTRoomAmenity.cs
 src/WalletInc/Model/WTRoomRateCreateParams.cs
 src/WalletInc/Model/WTRoomRateUpdateParams.cs
+src/WalletInc/Model/WTRoomSizeUnit.cs
 src/WalletInc/Model/WTSMSAcquirePhoneNumber.cs
 src/WalletInc/Model/WTSMSImportOptInListSubscribers.cs
 src/WalletInc/Model/WTSMSImportedListCreate.cs
@@ -1279,6 +1314,7 @@ src/WalletInc/Model/WTTrafficClass.cs
 src/WalletInc/Model/WTTwilioRequestAuthyCode.cs
 src/WalletInc/Model/WTTwilioVerifyAuthyCode.cs
 src/WalletInc/Model/WTTwilioVerifyAuthyCodeResponse.cs
+src/WalletInc/Model/WTVenueAgeLimit.cs
 src/WalletInc/Model/WTVideoCreateParams.cs
 src/WalletInc/Model/WTVideoOrientation.cs
 src/WalletInc/Model/WTVideoPlaybackSource.cs
