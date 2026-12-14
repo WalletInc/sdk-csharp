@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Username** | **string** |  | 
 **Password** | **string** |  | 
+**TurnstileToken** | **string** |  | [optional] 
 **SsoPayload** | **string** |  | 
 **SigPayload** | **string** |  | 
 
