@@ -6,7 +6,7 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+    **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
   license:
     name: https://wallet.law
   title: wallet-api
@@ -5022,8 +5022,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:04.980Z
-                    updatedAt: 2026-12-14T12:10:04.980Z
+                    createdAt: 2026-12-14T16:01:26.833Z
+                    updatedAt: 2026-12-14T16:01:26.833Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -25928,8 +25928,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T12:10:09.933Z
-                    updatedAt: 2026-12-14T12:10:09.933Z
+                    createdAt: 2026-12-14T16:01:29.700Z
+                    updatedAt: 2026-12-14T16:01:29.700Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26003,8 +26003,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T12:10:09.888Z
-                    updatedAt: 2026-12-14T12:10:09.888Z
+                    createdAt: 2026-12-14T16:01:29.677Z
+                    updatedAt: 2026-12-14T16:01:29.677Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26078,8 +26078,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T12:10:09.937Z
-                    updatedAt: 2026-12-14T12:10:09.937Z
+                    createdAt: 2026-12-14T16:01:29.703Z
+                    updatedAt: 2026-12-14T16:01:29.703Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26159,8 +26159,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T12:10:09.917Z
-                    updatedAt: 2026-12-14T12:10:09.917Z
+                    createdAt: 2026-12-14T16:01:29.693Z
+                    updatedAt: 2026-12-14T16:01:29.693Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26260,8 +26260,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T12:10:09.899Z
-                    updatedAt: 2026-12-14T12:10:09.899Z
+                    createdAt: 2026-12-14T16:01:29.683Z
+                    updatedAt: 2026-12-14T16:01:29.683Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26557,8 +26557,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.051Z
-                    updatedAt: 2026-12-14T12:10:10.051Z
+                    createdAt: 2026-12-14T16:01:29.796Z
+                    updatedAt: 2026-12-14T16:01:29.796Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26635,8 +26635,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:09.995Z
-                    updatedAt: 2026-12-14T12:10:09.995Z
+                    createdAt: 2026-12-14T16:01:29.742Z
+                    updatedAt: 2026-12-14T16:01:29.742Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26713,8 +26713,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.055Z
-                    updatedAt: 2026-12-14T12:10:10.055Z
+                    createdAt: 2026-12-14T16:01:29.800Z
+                    updatedAt: 2026-12-14T16:01:29.800Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26797,8 +26797,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.033Z
-                    updatedAt: 2026-12-14T12:10:10.033Z
+                    createdAt: 2026-12-14T16:01:29.779Z
+                    updatedAt: 2026-12-14T16:01:29.779Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26901,8 +26901,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.006Z
-                    updatedAt: 2026-12-14T12:10:10.006Z
+                    createdAt: 2026-12-14T16:01:29.748Z
+                    updatedAt: 2026-12-14T16:01:29.748Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -27146,8 +27146,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.193Z
-                    updatedAt: 2026-12-14T12:10:10.193Z
+                    createdAt: 2026-12-14T16:01:29.887Z
+                    updatedAt: 2026-12-14T16:01:29.887Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -27233,8 +27233,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.137Z
-                    updatedAt: 2026-12-14T12:10:10.137Z
+                    createdAt: 2026-12-14T16:01:29.854Z
+                    updatedAt: 2026-12-14T16:01:29.854Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27321,8 +27321,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.197Z
-                    updatedAt: 2026-12-14T12:10:10.197Z
+                    createdAt: 2026-12-14T16:01:29.890Z
+                    updatedAt: 2026-12-14T16:01:29.890Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27415,8 +27415,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.178Z
-                    updatedAt: 2026-12-14T12:10:10.178Z
+                    createdAt: 2026-12-14T16:01:29.877Z
+                    updatedAt: 2026-12-14T16:01:29.877Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27529,8 +27529,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.148Z
-                    updatedAt: 2026-12-14T12:10:10.148Z
+                    createdAt: 2026-12-14T16:01:29.860Z
+                    updatedAt: 2026-12-14T16:01:29.860Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27752,8 +27752,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.204Z
-                    updatedAt: 2026-12-14T12:10:10.204Z
+                    createdAt: 2026-12-14T16:01:29.898Z
+                    updatedAt: 2026-12-14T16:01:29.898Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27882,8 +27882,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.289Z
-                    updatedAt: 2026-12-14T12:10:10.289Z
+                    createdAt: 2026-12-14T16:01:29.961Z
+                    updatedAt: 2026-12-14T16:01:29.961Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28098,8 +28098,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.275Z
-                    updatedAt: 2026-12-14T12:10:10.275Z
+                    createdAt: 2026-12-14T16:01:29.947Z
+                    updatedAt: 2026-12-14T16:01:29.947Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28249,8 +28249,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.304Z
-                    updatedAt: 2026-12-14T12:10:10.304Z
+                    createdAt: 2026-12-14T16:01:29.978Z
+                    updatedAt: 2026-12-14T16:01:29.978Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -28373,8 +28373,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.310Z
-                    updatedAt: 2026-12-14T12:10:10.310Z
+                    createdAt: 2026-12-14T16:01:29.982Z
+                    updatedAt: 2026-12-14T16:01:29.982Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -30131,8 +30131,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.589Z
-                    updatedAt: 2026-12-14T12:10:10.589Z
+                    createdAt: 2026-12-14T16:01:30.144Z
+                    updatedAt: 2026-12-14T16:01:30.144Z
                     isActive: true
               schema:
                 items:
@@ -30228,8 +30228,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.591Z
-                    updatedAt: 2026-12-14T12:10:10.591Z
+                    createdAt: 2026-12-14T16:01:30.146Z
+                    updatedAt: 2026-12-14T16:01:30.146Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30522,8 +30522,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.604Z
-                    updatedAt: 2026-12-14T12:10:10.604Z
+                    createdAt: 2026-12-14T16:01:30.153Z
+                    updatedAt: 2026-12-14T16:01:30.153Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30905,8 +30905,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.658Z
-                    updatedAt: 2026-12-14T12:10:10.658Z
+                    createdAt: 2026-12-14T16:01:30.184Z
+                    updatedAt: 2026-12-14T16:01:30.184Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31005,8 +31005,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.673Z
-                    updatedAt: 2026-12-14T12:10:10.673Z
+                    createdAt: 2026-12-14T16:01:30.192Z
+                    updatedAt: 2026-12-14T16:01:30.192Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31098,8 +31098,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.727Z
-                    updatedAt: 2026-12-14T12:10:10.727Z
+                    createdAt: 2026-12-14T16:01:30.219Z
+                    updatedAt: 2026-12-14T16:01:30.219Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31191,8 +31191,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.740Z
-                    updatedAt: 2026-12-14T12:10:10.740Z
+                    createdAt: 2026-12-14T16:01:30.226Z
+                    updatedAt: 2026-12-14T16:01:30.226Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31285,8 +31285,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.755Z
-                    updatedAt: 2026-12-14T12:10:10.755Z
+                    createdAt: 2026-12-14T16:01:30.235Z
+                    updatedAt: 2026-12-14T16:01:30.235Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31378,8 +31378,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.761Z
-                    updatedAt: 2026-12-14T12:10:10.761Z
+                    createdAt: 2026-12-14T16:01:30.239Z
+                    updatedAt: 2026-12-14T16:01:30.239Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31477,8 +31477,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T12:10:10.765Z
-                    updatedAt: 2026-12-14T12:10:10.765Z
+                    createdAt: 2026-12-14T16:01:30.241Z
+                    updatedAt: 2026-12-14T16:01:30.241Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31882,7 +31882,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T12:10:10.782Z
+                    dateTimeLastViewed: 2026-12-14T16:01:30.251Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31905,8 +31905,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T12:10:10.782Z
-                    updatedAt: 2026-12-14T12:10:10.782Z
+                    createdAt: 2026-12-14T16:01:30.251Z
+                    updatedAt: 2026-12-14T16:01:30.251Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31995,7 +31995,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T12:10:10.790Z
+                    dateTimeLastViewed: 2026-12-14T16:01:30.256Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32018,8 +32018,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T12:10:10.790Z
-                    updatedAt: 2026-12-14T12:10:10.790Z
+                    createdAt: 2026-12-14T16:01:30.256Z
+                    updatedAt: 2026-12-14T16:01:30.256Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -32115,7 +32115,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T12:10:10.827Z
+                    dateTimeLastViewed: 2026-12-14T16:01:30.280Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32138,8 +32138,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T12:10:10.827Z
-                    updatedAt: 2026-12-14T12:10:10.827Z
+                    createdAt: 2026-12-14T16:01:30.280Z
+                    updatedAt: 2026-12-14T16:01:30.280Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -38794,6 +38794,66 @@ paths:
       summary: Login
       tags:
       - Authentication
+  /authentication/login/mfa:
+    post:
+      operationId: loginSecondFactor
+      parameters: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTAuthenticationLoginSecondFactorRequest"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema: {}
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: field name
+                      message: reason why validation failed
+                      value: validated value
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security: []
+      summary: "Login, second step (two-factor)"
+      tags:
+      - Authentication
   /authentication/status/{token}:
     get:
       operationId: loginStatus
@@ -38919,6 +38979,310 @@ paths:
           description: Internal Server Error
       security: []
       summary: Register
+      tags:
+      - Authentication
+  /authentication/mfa:
+    get:
+      operationId: twoFactorStatus
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTTwoFactorStatus"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: code
+                      message: That code didn't work. Check your authenticator app
+                        and try again.
+                      value: ""
+                      code: MFA_INVALID
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Two-factor sign-in status
+      tags:
+      - Authentication
+  /authentication/mfa/setup:
+    post:
+      operationId: twoFactorSetup
+      parameters: []
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTTwoFactorSetup"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: code
+                      message: That code didn't work. Check your authenticator app
+                        and try again.
+                      value: ""
+                      code: MFA_INVALID
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Start two-factor setup
+      tags:
+      - Authentication
+  /authentication/mfa/confirm:
+    post:
+      operationId: twoFactorConfirm
+      parameters: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTwoFactorCode"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTTwoFactorRecoveryCodes"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: code
+                      message: That code didn't work. Check your authenticator app
+                        and try again.
+                      value: ""
+                      code: MFA_INVALID
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Confirm two-factor setup
+      tags:
+      - Authentication
+  /authentication/mfa/recoveryCodes:
+    post:
+      operationId: twoFactorReplaceRecoveryCodes
+      parameters: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTwoFactorCode"
+        required: true
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WTTwoFactorRecoveryCodes"
+          description: Ok
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: code
+                      message: That code didn't work. Check your authenticator app
+                        and try again.
+                      value: ""
+                      code: MFA_INVALID
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Replace recovery codes
+      tags:
+      - Authentication
+  /authentication/mfa/disable:
+    post:
+      operationId: twoFactorDisable
+      parameters: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WTTwoFactorDisable"
+        required: true
+      responses:
+        "204":
+          description: Turned off
+        "401":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: AuthError
+                    message: Authentication Failed
+                    httpErrorCode: 401
+                    trackingCode: AUTH-1
+              schema:
+                $ref: "#/components/schemas/AuthError"
+          description: Authentication Failed
+        "422":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    fields:
+                    - name: code
+                      message: That code didn't work. Check your authenticator app
+                        and try again.
+                      value: ""
+                      code: MFA_INVALID
+                    message: Validation Failed
+              schema:
+                $ref: "#/components/schemas/FalsumError"
+          description: Validation Failed
+        "500":
+          content:
+            application/json:
+              examples:
+                Example 1:
+                  value:
+                    name: InternalServerError_500
+                    message: Internal Server Error
+                    httpErrorCode: 500
+                    trackingCode: ISE-1
+              schema:
+                $ref: "#/components/schemas/InternalServerError_500"
+          description: Internal Server Error
+      security:
+      - api_token: []
+      summary: Turn two-factor sign-in off
       tags:
       - Authentication
   /system/countries/all:
@@ -39084,6 +39448,7 @@ components:
         name: name
         message: message
         value: value
+        code: code
       properties:
         name:
           description: Name of the field
@@ -39093,6 +39458,10 @@ components:
           type: string
         value:
           description: The provided value
+          type: string
+        code:
+          description: "A machine-readable reason, when the API gives one (e.g. `MFA_REQUIRED`).\
+            \ Branch on this, not on the message."
           type: string
       required:
       - message
@@ -39108,9 +39477,12 @@ components:
         - name: name
           message: message
           value: value
+          code: code
         - name: name
           message: message
           value: value
+          code: code
+        mfaChallenge: mfaChallenge
       properties:
         message:
           type: string
@@ -39119,6 +39491,10 @@ components:
             $ref: "#/components/schemas/FalsumField"
           type: array
           default: null
+        mfaChallenge:
+          description: "Two-factor sign-in only: the single-use challenge to send\
+            \ to `POST /authentication/login/mfa` with the code"
+          type: string
       required:
       - fields
       - message
@@ -65207,6 +65583,7 @@ components:
         merchantCurrencyAbbreviation: merchantCurrencyAbbreviation
         merchantIndustry: merchantIndustry
         customDomain: customDomain
+        mfaSetupRequired: true
       properties:
         id:
           type: string
@@ -65242,6 +65619,8 @@ components:
           type: string
         customDomain:
           type: string
+        mfaSetupRequired:
+          type: boolean
       required:
       - createdAt
       - department
@@ -65276,6 +65655,26 @@ components:
       required:
       - password
       - username
+    WTAuthenticationLoginSecondFactorRequest:
+      additionalProperties: false
+      example:
+        mfa_challenge: mfa_challenge
+        mfa_code: "123456"
+        ssoPayload: ssoPayload
+        sigPayload: sigPayload
+      properties:
+        mfa_challenge:
+          type: string
+        mfa_code:
+          example: "123456"
+          type: string
+        ssoPayload:
+          type: string
+        sigPayload:
+          type: string
+      required:
+      - mfa_challenge
+      - mfa_code
     WTAuthenticationCheckSessionTokenStatusResponse:
       additionalProperties: false
       properties:
@@ -65507,6 +65906,82 @@ components:
       - sigPayload
       - ssoPayload
       - username
+    WTTwoFactorStatus:
+      additionalProperties: false
+      example:
+        enabled: true
+        required: true
+        recoveryCodesRemaining: 0.8008281904610115
+      properties:
+        enabled:
+          type: boolean
+        required:
+          type: boolean
+        recoveryCodesRemaining:
+          format: double
+          type: number
+      required:
+      - enabled
+      - recoveryCodesRemaining
+      - required
+    WTTwoFactorSetup:
+      additionalProperties: false
+      example:
+        secret: secret
+        otpauthURL: otpauthURL
+        qrCodeDataURL: qrCodeDataURL
+      properties:
+        secret:
+          type: string
+        otpauthURL:
+          type: string
+        qrCodeDataURL:
+          type: string
+      required:
+      - otpauthURL
+      - qrCodeDataURL
+      - secret
+    WTTwoFactorRecoveryCodes:
+      additionalProperties: false
+      example:
+        recoveryCodes:
+        - abcd-efgh
+        - jkmn-pqrs
+      properties:
+        recoveryCodes:
+          example:
+          - abcd-efgh
+          - jkmn-pqrs
+          items:
+            type: string
+          type: array
+          default: null
+      required:
+      - recoveryCodes
+    WTTwoFactorCode:
+      additionalProperties: false
+      example:
+        code: "123456"
+      properties:
+        code:
+          example: "123456"
+          type: string
+      required:
+      - code
+    WTTwoFactorDisable:
+      additionalProperties: false
+      example:
+        password: password
+        code: "123456"
+      properties:
+        password:
+          type: string
+        code:
+          example: "123456"
+          type: string
+      required:
+      - code
+      - password
     ChatCompletionAudio:
       additionalProperties: {}
       description: |-

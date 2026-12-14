@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -47,6 +47,24 @@ namespace WalletInc.Api
         /// <returns>ApiResponse of WTAuthenticationLoginResponse</returns>
         ApiResponse<WTAuthenticationLoginResponse> LoginWithHttpInfo(WTAuthenticationLoginRequest wTAuthenticationLoginRequest);
         /// <summary>
+        /// Login, second step (two-factor)
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <returns>Object</returns>
+        Object LoginSecondFactor(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest);
+
+        /// <summary>
+        /// Login, second step (two-factor)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <returns>ApiResponse of Object</returns>
+        ApiResponse<Object> LoginSecondFactorWithHttpInfo(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest);
+        /// <summary>
         /// Retrieve session token status
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
@@ -82,6 +100,92 @@ namespace WalletInc.Api
         /// <param name="wTAuthenticationRegister"></param>
         /// <returns>ApiResponse of Employee</returns>
         ApiResponse<Employee> RegisterWithHttpInfo(WTAuthenticationRegister wTAuthenticationRegister);
+        /// <summary>
+        /// Confirm two-factor setup
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>WTTwoFactorRecoveryCodes</returns>
+        WTTwoFactorRecoveryCodes TwoFactorConfirm(WTTwoFactorCode wTTwoFactorCode);
+
+        /// <summary>
+        /// Confirm two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>ApiResponse of WTTwoFactorRecoveryCodes</returns>
+        ApiResponse<WTTwoFactorRecoveryCodes> TwoFactorConfirmWithHttpInfo(WTTwoFactorCode wTTwoFactorCode);
+        /// <summary>
+        /// Turn two-factor sign-in off
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <returns></returns>
+        void TwoFactorDisable(WTTwoFactorDisable wTTwoFactorDisable);
+
+        /// <summary>
+        /// Turn two-factor sign-in off
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <returns>ApiResponse of Object(void)</returns>
+        ApiResponse<Object> TwoFactorDisableWithHttpInfo(WTTwoFactorDisable wTTwoFactorDisable);
+        /// <summary>
+        /// Replace recovery codes
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>WTTwoFactorRecoveryCodes</returns>
+        WTTwoFactorRecoveryCodes TwoFactorReplaceRecoveryCodes(WTTwoFactorCode wTTwoFactorCode);
+
+        /// <summary>
+        /// Replace recovery codes
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>ApiResponse of WTTwoFactorRecoveryCodes</returns>
+        ApiResponse<WTTwoFactorRecoveryCodes> TwoFactorReplaceRecoveryCodesWithHttpInfo(WTTwoFactorCode wTTwoFactorCode);
+        /// <summary>
+        /// Start two-factor setup
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>WTTwoFactorSetup</returns>
+        WTTwoFactorSetup TwoFactorSetup();
+
+        /// <summary>
+        /// Start two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>ApiResponse of WTTwoFactorSetup</returns>
+        ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo();
+        /// <summary>
+        /// Two-factor sign-in status
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>WTTwoFactorStatus</returns>
+        WTTwoFactorStatus TwoFactorStatus();
+
+        /// <summary>
+        /// Two-factor sign-in status
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>ApiResponse of WTTwoFactorStatus</returns>
+        ApiResponse<WTTwoFactorStatus> TwoFactorStatusWithHttpInfo();
         #endregion Synchronous Operations
     }
 
@@ -114,6 +218,29 @@ namespace WalletInc.Api
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (WTAuthenticationLoginResponse)</returns>
         System.Threading.Tasks.Task<ApiResponse<WTAuthenticationLoginResponse>> LoginWithHttpInfoAsync(WTAuthenticationLoginRequest wTAuthenticationLoginRequest, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Login, second step (two-factor)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of Object</returns>
+        System.Threading.Tasks.Task<Object> LoginSecondFactorAsync(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Login, second step (two-factor)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (Object)</returns>
+        System.Threading.Tasks.Task<ApiResponse<Object>> LoginSecondFactorWithHttpInfoAsync(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest, System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Retrieve session token status
         /// </summary>
@@ -160,6 +287,117 @@ namespace WalletInc.Api
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (Employee)</returns>
         System.Threading.Tasks.Task<ApiResponse<Employee>> RegisterWithHttpInfoAsync(WTAuthenticationRegister wTAuthenticationRegister, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Confirm two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorRecoveryCodes</returns>
+        System.Threading.Tasks.Task<WTTwoFactorRecoveryCodes> TwoFactorConfirmAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Confirm two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorRecoveryCodes)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorRecoveryCodes>> TwoFactorConfirmWithHttpInfoAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Turn two-factor sign-in off
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of void</returns>
+        System.Threading.Tasks.Task TwoFactorDisableAsync(WTTwoFactorDisable wTTwoFactorDisable, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Turn two-factor sign-in off
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse</returns>
+        System.Threading.Tasks.Task<ApiResponse<Object>> TwoFactorDisableWithHttpInfoAsync(WTTwoFactorDisable wTTwoFactorDisable, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Replace recovery codes
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorRecoveryCodes</returns>
+        System.Threading.Tasks.Task<WTTwoFactorRecoveryCodes> TwoFactorReplaceRecoveryCodesAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Replace recovery codes
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorRecoveryCodes)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorRecoveryCodes>> TwoFactorReplaceRecoveryCodesWithHttpInfoAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Start two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorSetup</returns>
+        System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Start two-factor setup
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorSetup)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Two-factor sign-in status
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorStatus</returns>
+        System.Threading.Tasks.Task<WTTwoFactorStatus> TwoFactorStatusAsync(System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Two-factor sign-in status
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorStatus)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorStatus>> TwoFactorStatusWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default);
         #endregion Asynchronous Operations
     }
 
@@ -491,6 +729,123 @@ namespace WalletInc.Api
         }
 
         /// <summary>
+        /// Login, second step (two-factor) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <returns>Object</returns>
+        public Object LoginSecondFactor(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest)
+        {
+            WalletInc.Client.ApiResponse<Object> localVarResponse = LoginSecondFactorWithHttpInfo(wTAuthenticationLoginSecondFactorRequest);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Login, second step (two-factor) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <returns>ApiResponse of Object</returns>
+        public WalletInc.Client.ApiResponse<Object> LoginSecondFactorWithHttpInfo(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest)
+        {
+            // verify the required parameter 'wTAuthenticationLoginSecondFactorRequest' is set
+            if (wTAuthenticationLoginSecondFactorRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTAuthenticationLoginSecondFactorRequest' when calling AuthenticationApi->LoginSecondFactor");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTAuthenticationLoginSecondFactorRequest;
+
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<Object>("/authentication/login/mfa", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("LoginSecondFactor", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Login, second step (two-factor) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of Object</returns>
+        public async System.Threading.Tasks.Task<Object> LoginSecondFactorAsync(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<Object> localVarResponse = await LoginSecondFactorWithHttpInfoAsync(wTAuthenticationLoginSecondFactorRequest, cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Login, second step (two-factor) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTAuthenticationLoginSecondFactorRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (Object)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<Object>> LoginSecondFactorWithHttpInfoAsync(WTAuthenticationLoginSecondFactorRequest wTAuthenticationLoginSecondFactorRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTAuthenticationLoginSecondFactorRequest' is set
+            if (wTAuthenticationLoginSecondFactorRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTAuthenticationLoginSecondFactorRequest' when calling AuthenticationApi->LoginSecondFactor");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTAuthenticationLoginSecondFactorRequest;
+
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<Object>("/authentication/login/mfa", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("LoginSecondFactor", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
         /// Retrieve session token status 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
@@ -716,6 +1071,607 @@ namespace WalletInc.Api
             if (this.ExceptionFactory != null)
             {
                 Exception _exception = this.ExceptionFactory("Register", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Confirm two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>WTTwoFactorRecoveryCodes</returns>
+        public WTTwoFactorRecoveryCodes TwoFactorConfirm(WTTwoFactorCode wTTwoFactorCode)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> localVarResponse = TwoFactorConfirmWithHttpInfo(wTTwoFactorCode);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Confirm two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>ApiResponse of WTTwoFactorRecoveryCodes</returns>
+        public WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> TwoFactorConfirmWithHttpInfo(WTTwoFactorCode wTTwoFactorCode)
+        {
+            // verify the required parameter 'wTTwoFactorCode' is set
+            if (wTTwoFactorCode == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorCode' when calling AuthenticationApi->TwoFactorConfirm");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorCode;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<WTTwoFactorRecoveryCodes>("/authentication/mfa/confirm", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorConfirm", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Confirm two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorRecoveryCodes</returns>
+        public async System.Threading.Tasks.Task<WTTwoFactorRecoveryCodes> TwoFactorConfirmAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> localVarResponse = await TwoFactorConfirmWithHttpInfoAsync(wTTwoFactorCode, cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Confirm two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorRecoveryCodes)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes>> TwoFactorConfirmWithHttpInfoAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTTwoFactorCode' is set
+            if (wTTwoFactorCode == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorCode' when calling AuthenticationApi->TwoFactorConfirm");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorCode;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<WTTwoFactorRecoveryCodes>("/authentication/mfa/confirm", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorConfirm", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Turn two-factor sign-in off 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <returns></returns>
+        public void TwoFactorDisable(WTTwoFactorDisable wTTwoFactorDisable)
+        {
+            TwoFactorDisableWithHttpInfo(wTTwoFactorDisable);
+        }
+
+        /// <summary>
+        /// Turn two-factor sign-in off 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <returns>ApiResponse of Object(void)</returns>
+        public WalletInc.Client.ApiResponse<Object> TwoFactorDisableWithHttpInfo(WTTwoFactorDisable wTTwoFactorDisable)
+        {
+            // verify the required parameter 'wTTwoFactorDisable' is set
+            if (wTTwoFactorDisable == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorDisable' when calling AuthenticationApi->TwoFactorDisable");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorDisable;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<Object>("/authentication/mfa/disable", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorDisable", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Turn two-factor sign-in off 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of void</returns>
+        public async System.Threading.Tasks.Task TwoFactorDisableAsync(WTTwoFactorDisable wTTwoFactorDisable, System.Threading.CancellationToken cancellationToken = default)
+        {
+            await TwoFactorDisableWithHttpInfoAsync(wTTwoFactorDisable, cancellationToken).ConfigureAwait(false);
+        }
+
+        /// <summary>
+        /// Turn two-factor sign-in off 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorDisable"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<Object>> TwoFactorDisableWithHttpInfoAsync(WTTwoFactorDisable wTTwoFactorDisable, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTTwoFactorDisable' is set
+            if (wTTwoFactorDisable == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorDisable' when calling AuthenticationApi->TwoFactorDisable");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorDisable;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<Object>("/authentication/mfa/disable", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorDisable", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Replace recovery codes 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>WTTwoFactorRecoveryCodes</returns>
+        public WTTwoFactorRecoveryCodes TwoFactorReplaceRecoveryCodes(WTTwoFactorCode wTTwoFactorCode)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> localVarResponse = TwoFactorReplaceRecoveryCodesWithHttpInfo(wTTwoFactorCode);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Replace recovery codes 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <returns>ApiResponse of WTTwoFactorRecoveryCodes</returns>
+        public WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> TwoFactorReplaceRecoveryCodesWithHttpInfo(WTTwoFactorCode wTTwoFactorCode)
+        {
+            // verify the required parameter 'wTTwoFactorCode' is set
+            if (wTTwoFactorCode == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorCode' when calling AuthenticationApi->TwoFactorReplaceRecoveryCodes");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorCode;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<WTTwoFactorRecoveryCodes>("/authentication/mfa/recoveryCodes", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorReplaceRecoveryCodes", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Replace recovery codes 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorRecoveryCodes</returns>
+        public async System.Threading.Tasks.Task<WTTwoFactorRecoveryCodes> TwoFactorReplaceRecoveryCodesAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes> localVarResponse = await TwoFactorReplaceRecoveryCodesWithHttpInfoAsync(wTTwoFactorCode, cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Replace recovery codes 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorCode"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorRecoveryCodes)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorRecoveryCodes>> TwoFactorReplaceRecoveryCodesWithHttpInfoAsync(WTTwoFactorCode wTTwoFactorCode, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTTwoFactorCode' is set
+            if (wTTwoFactorCode == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTTwoFactorCode' when calling AuthenticationApi->TwoFactorReplaceRecoveryCodes");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTTwoFactorCode;
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<WTTwoFactorRecoveryCodes>("/authentication/mfa/recoveryCodes", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorReplaceRecoveryCodes", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Start two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>WTTwoFactorSetup</returns>
+        public WTTwoFactorSetup TwoFactorSetup()
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = TwoFactorSetupWithHttpInfo();
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Start two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>ApiResponse of WTTwoFactorSetup</returns>
+        public WalletInc.Client.ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo()
+        {
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<WTTwoFactorSetup>("/authentication/mfa/setup", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorSetup", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Start two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorSetup</returns>
+        public async System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = await TwoFactorSetupWithHttpInfoAsync(cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Start two-factor setup 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorSetup)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default)
+        {
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<WTTwoFactorSetup>("/authentication/mfa/setup", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorSetup", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Two-factor sign-in status 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>WTTwoFactorStatus</returns>
+        public WTTwoFactorStatus TwoFactorStatus()
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorStatus> localVarResponse = TwoFactorStatusWithHttpInfo();
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Two-factor sign-in status 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <returns>ApiResponse of WTTwoFactorStatus</returns>
+        public WalletInc.Client.ApiResponse<WTTwoFactorStatus> TwoFactorStatusWithHttpInfo()
+        {
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Get<WTTwoFactorStatus>("/authentication/mfa", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorStatus", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Two-factor sign-in status 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTTwoFactorStatus</returns>
+        public async System.Threading.Tasks.Task<WTTwoFactorStatus> TwoFactorStatusAsync(System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTTwoFactorStatus> localVarResponse = await TwoFactorStatusWithHttpInfoAsync(cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Two-factor sign-in status 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTTwoFactorStatus)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorStatus>> TwoFactorStatusWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default)
+        {
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+
+            // authentication (api_token) required
+            if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
+            {
+                localVarRequestOptions.HeaderParameters.Add("access-token", this.Configuration.GetApiKeyWithPrefix("access-token"));
+            }
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.GetAsync<WTTwoFactorStatus>("/authentication/mfa", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("TwoFactorStatus", localVarResponse);
                 if (_exception != null) throw _exception;
             }
 

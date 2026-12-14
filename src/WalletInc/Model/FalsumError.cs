@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -43,7 +43,8 @@ namespace WalletInc.Model
         /// </summary>
         /// <param name="message">message (required).</param>
         /// <param name="fields">fields (required).</param>
-        public FalsumError(string message = default, List<FalsumField> fields = default)
+        /// <param name="mfaChallenge">Two-factor sign-in only: the single-use challenge to send to &#x60;POST /authentication/login/mfa&#x60; with the code.</param>
+        public FalsumError(string message = default, List<FalsumField> fields = default, string mfaChallenge = default)
         {
             // to ensure "message" is required (not null)
             if (message == null)
@@ -57,6 +58,7 @@ namespace WalletInc.Model
                 throw new ArgumentNullException("fields is a required property for FalsumError and cannot be null");
             }
             this.Fields = fields;
+            this.MfaChallenge = mfaChallenge;
         }
 
         /// <summary>
@@ -72,6 +74,13 @@ namespace WalletInc.Model
         public List<FalsumField> Fields { get; set; }
 
         /// <summary>
+        /// Two-factor sign-in only: the single-use challenge to send to &#x60;POST /authentication/login/mfa&#x60; with the code
+        /// </summary>
+        /// <value>Two-factor sign-in only: the single-use challenge to send to &#x60;POST /authentication/login/mfa&#x60; with the code</value>
+        [DataMember(Name = "mfaChallenge", EmitDefaultValue = false)]
+        public string MfaChallenge { get; set; }
+
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -81,6 +90,7 @@ namespace WalletInc.Model
             sb.Append("class FalsumError {\n");
             sb.Append("  Message: ").Append(Message).Append("\n");
             sb.Append("  Fields: ").Append(Fields).Append("\n");
+            sb.Append("  MfaChallenge: ").Append(MfaChallenge).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }

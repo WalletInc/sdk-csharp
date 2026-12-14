@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T12:12:25.538Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -57,7 +57,8 @@ namespace WalletInc.Model
         /// <param name="merchantCurrencyAbbreviation">merchantCurrencyAbbreviation.</param>
         /// <param name="merchantIndustry">merchantIndustry (required).</param>
         /// <param name="customDomain">customDomain.</param>
-        public WTAuthenticationLoginResponse(string id = default, DateTime createdAt = default, DateTime updatedAt = default, string firstName = default, string lastName = default, string username = default, string email = default, string merchantID = default, string employeeID = default, string profilePictureURL = default, string jobTitle = default, string department = default, string merchantName = default, string merchantCurrencyAbbreviation = default, string merchantIndustry = default, string customDomain = default)
+        /// <param name="mfaSetupRequired">mfaSetupRequired.</param>
+        public WTAuthenticationLoginResponse(string id = default, DateTime createdAt = default, DateTime updatedAt = default, string firstName = default, string lastName = default, string username = default, string email = default, string merchantID = default, string employeeID = default, string profilePictureURL = default, string jobTitle = default, string department = default, string merchantName = default, string merchantCurrencyAbbreviation = default, string merchantIndustry = default, string customDomain = default, bool mfaSetupRequired = default)
         {
             // to ensure "id" is required (not null)
             if (id == null)
@@ -135,6 +136,7 @@ namespace WalletInc.Model
             this.MerchantIndustry = merchantIndustry;
             this.MerchantCurrencyAbbreviation = merchantCurrencyAbbreviation;
             this.CustomDomain = customDomain;
+            this.MfaSetupRequired = mfaSetupRequired;
         }
 
         /// <summary>
@@ -234,6 +236,12 @@ namespace WalletInc.Model
         public string CustomDomain { get; set; }
 
         /// <summary>
+        /// Gets or Sets MfaSetupRequired
+        /// </summary>
+        [DataMember(Name = "mfaSetupRequired", EmitDefaultValue = true)]
+        public bool MfaSetupRequired { get; set; }
+
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -257,6 +265,7 @@ namespace WalletInc.Model
             sb.Append("  MerchantCurrencyAbbreviation: ").Append(MerchantCurrencyAbbreviation).Append("\n");
             sb.Append("  MerchantIndustry: ").Append(MerchantIndustry).Append("\n");
             sb.Append("  CustomDomain: ").Append(CustomDomain).Append("\n");
+            sb.Append("  MfaSetupRequired: ").Append(MfaSetupRequired).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }

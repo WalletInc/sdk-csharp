@@ -20,6 +20,7 @@ Name | Type | Description | Notes
 **MerchantCurrencyAbbreviation** | **string** |  | [optional] 
 **MerchantIndustry** | **string** |  | 
 **CustomDomain** | **string** |  | [optional] 
+**MfaSetupRequired** | **bool** |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

@@ -315,6 +315,7 @@ docs/WTAuthenticationCheckSessionTokenStatusResponse.md
 docs/WTAuthenticationForgotPassword.md
 docs/WTAuthenticationLoginRequest.md
 docs/WTAuthenticationLoginResponse.md
+docs/WTAuthenticationLoginSecondFactorRequest.md
 docs/WTAuthenticationRegister.md
 docs/WTAuthenticationRequestResetPassword.md
 docs/WTAuthenticationResetPassword.md
@@ -622,6 +623,11 @@ docs/WTTrafficClass.md
 docs/WTTwilioRequestAuthyCode.md
 docs/WTTwilioVerifyAuthyCode.md
 docs/WTTwilioVerifyAuthyCodeResponse.md
+docs/WTTwoFactorCode.md
+docs/WTTwoFactorDisable.md
+docs/WTTwoFactorRecoveryCodes.md
+docs/WTTwoFactorSetup.md
+docs/WTTwoFactorStatus.md
 docs/WTVenueAgeLimit.md
 docs/WTVideoCreateParams.md
 docs/WTVideoOrientation.md
@@ -663,6 +669,12 @@ docs/WhatsNewStage.md
 docs/WixTerminalApi.md
 docs/WooCommerceTerminalApi.md
 git_push.sh
+src/WalletInc.Test/Model/WTAuthenticationLoginSecondFactorRequestTests.cs
+src/WalletInc.Test/Model/WTTwoFactorCodeTests.cs
+src/WalletInc.Test/Model/WTTwoFactorDisableTests.cs
+src/WalletInc.Test/Model/WTTwoFactorRecoveryCodesTests.cs
+src/WalletInc.Test/Model/WTTwoFactorSetupTests.cs
+src/WalletInc.Test/Model/WTTwoFactorStatusTests.cs
 src/WalletInc.Test/WalletInc.Test.csproj
 src/WalletInc/Api/APIKeysApi.cs
 src/WalletInc/Api/AmenitiesApi.cs
@@ -1001,6 +1013,7 @@ src/WalletInc/Model/WTAuthenticationCheckSessionTokenStatusResponse.cs
 src/WalletInc/Model/WTAuthenticationForgotPassword.cs
 src/WalletInc/Model/WTAuthenticationLoginRequest.cs
 src/WalletInc/Model/WTAuthenticationLoginResponse.cs
+src/WalletInc/Model/WTAuthenticationLoginSecondFactorRequest.cs
 src/WalletInc/Model/WTAuthenticationRegister.cs
 src/WalletInc/Model/WTAuthenticationRequestResetPassword.cs
 src/WalletInc/Model/WTAuthenticationResetPassword.cs
@@ -1308,6 +1321,11 @@ src/WalletInc/Model/WTTrafficClass.cs
 src/WalletInc/Model/WTTwilioRequestAuthyCode.cs
 src/WalletInc/Model/WTTwilioVerifyAuthyCode.cs
 src/WalletInc/Model/WTTwilioVerifyAuthyCodeResponse.cs
+src/WalletInc/Model/WTTwoFactorCode.cs
+src/WalletInc/Model/WTTwoFactorDisable.cs
+src/WalletInc/Model/WTTwoFactorRecoveryCodes.cs
+src/WalletInc/Model/WTTwoFactorSetup.cs
+src/WalletInc/Model/WTTwoFactorStatus.cs
 src/WalletInc/Model/WTVenueAgeLimit.cs
 src/WalletInc/Model/WTVideoCreateParams.cs
 src/WalletInc/Model/WTVideoOrientation.cs
