@@ -6,11 +6,11 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.74.2**, built 2026-12-14T01:08:40.574Z
+    **Spec version 2.74.3**, built 2026-12-14T05:14:17.066Z
   license:
     name: https://wallet.law
   title: wallet-api
-  version: 2.74.2
+  version: 2.74.3
 servers:
 - description: Production API
   url: https://api.wall.et
@@ -5022,8 +5022,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:11.291Z
-                    updatedAt: 2026-12-14T01:06:11.291Z
+                    createdAt: 2026-12-14T05:12:27.516Z
+                    updatedAt: 2026-12-14T05:12:27.516Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -25928,8 +25928,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T01:06:16.803Z
-                    updatedAt: 2026-12-14T01:06:16.803Z
+                    createdAt: 2026-12-14T05:12:31.596Z
+                    updatedAt: 2026-12-14T05:12:31.596Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26003,8 +26003,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T01:06:16.755Z
-                    updatedAt: 2026-12-14T01:06:16.756Z
+                    createdAt: 2026-12-14T05:12:31.559Z
+                    updatedAt: 2026-12-14T05:12:31.559Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26078,8 +26078,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T01:06:16.808Z
-                    updatedAt: 2026-12-14T01:06:16.808Z
+                    createdAt: 2026-12-14T05:12:31.600Z
+                    updatedAt: 2026-12-14T05:12:31.600Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26159,8 +26159,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T01:06:16.787Z
-                    updatedAt: 2026-12-14T01:06:16.787Z
+                    createdAt: 2026-12-14T05:12:31.583Z
+                    updatedAt: 2026-12-14T05:12:31.583Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26260,8 +26260,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-14T01:06:16.768Z
-                    updatedAt: 2026-12-14T01:06:16.768Z
+                    createdAt: 2026-12-14T05:12:31.569Z
+                    updatedAt: 2026-12-14T05:12:31.569Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26557,8 +26557,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:16.941Z
-                    updatedAt: 2026-12-14T01:06:16.941Z
+                    createdAt: 2026-12-14T05:12:31.701Z
+                    updatedAt: 2026-12-14T05:12:31.701Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26635,8 +26635,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:16.879Z
-                    updatedAt: 2026-12-14T01:06:16.879Z
+                    createdAt: 2026-12-14T05:12:31.652Z
+                    updatedAt: 2026-12-14T05:12:31.652Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26713,8 +26713,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:16.947Z
-                    updatedAt: 2026-12-14T01:06:16.947Z
+                    createdAt: 2026-12-14T05:12:31.705Z
+                    updatedAt: 2026-12-14T05:12:31.705Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26797,8 +26797,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:16.924Z
-                    updatedAt: 2026-12-14T01:06:16.924Z
+                    createdAt: 2026-12-14T05:12:31.687Z
+                    updatedAt: 2026-12-14T05:12:31.687Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26901,8 +26901,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:16.892Z
-                    updatedAt: 2026-12-14T01:06:16.892Z
+                    createdAt: 2026-12-14T05:12:31.662Z
+                    updatedAt: 2026-12-14T05:12:31.662Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -27146,8 +27146,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.110Z
-                    updatedAt: 2026-12-14T01:06:17.110Z
+                    createdAt: 2026-12-14T05:12:31.828Z
+                    updatedAt: 2026-12-14T05:12:31.828Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -27233,8 +27233,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.049Z
-                    updatedAt: 2026-12-14T01:06:17.049Z
+                    createdAt: 2026-12-14T05:12:31.780Z
+                    updatedAt: 2026-12-14T05:12:31.780Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27321,8 +27321,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.114Z
-                    updatedAt: 2026-12-14T01:06:17.114Z
+                    createdAt: 2026-12-14T05:12:31.832Z
+                    updatedAt: 2026-12-14T05:12:31.832Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27415,8 +27415,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.094Z
-                    updatedAt: 2026-12-14T01:06:17.094Z
+                    createdAt: 2026-12-14T05:12:31.815Z
+                    updatedAt: 2026-12-14T05:12:31.815Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27529,8 +27529,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.061Z
-                    updatedAt: 2026-12-14T01:06:17.061Z
+                    createdAt: 2026-12-14T05:12:31.790Z
+                    updatedAt: 2026-12-14T05:12:31.790Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27752,8 +27752,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.123Z
-                    updatedAt: 2026-12-14T01:06:17.123Z
+                    createdAt: 2026-12-14T05:12:31.838Z
+                    updatedAt: 2026-12-14T05:12:31.838Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27882,8 +27882,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.216Z
-                    updatedAt: 2026-12-14T01:06:17.216Z
+                    createdAt: 2026-12-14T05:12:31.909Z
+                    updatedAt: 2026-12-14T05:12:31.909Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28098,8 +28098,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.199Z
-                    updatedAt: 2026-12-14T01:06:17.199Z
+                    createdAt: 2026-12-14T05:12:31.894Z
+                    updatedAt: 2026-12-14T05:12:31.894Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28249,8 +28249,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.243Z
-                    updatedAt: 2026-12-14T01:06:17.243Z
+                    createdAt: 2026-12-14T05:12:31.926Z
+                    updatedAt: 2026-12-14T05:12:31.926Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -28373,8 +28373,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.251Z
-                    updatedAt: 2026-12-14T01:06:17.251Z
+                    createdAt: 2026-12-14T05:12:31.932Z
+                    updatedAt: 2026-12-14T05:12:31.932Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -30131,8 +30131,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.574Z
-                    updatedAt: 2026-12-14T01:06:17.574Z
+                    createdAt: 2026-12-14T05:12:32.223Z
+                    updatedAt: 2026-12-14T05:12:32.223Z
                     isActive: true
               schema:
                 items:
@@ -30228,8 +30228,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.578Z
-                    updatedAt: 2026-12-14T01:06:17.578Z
+                    createdAt: 2026-12-14T05:12:32.226Z
+                    updatedAt: 2026-12-14T05:12:32.226Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30522,8 +30522,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.613Z
-                    updatedAt: 2026-12-14T01:06:17.613Z
+                    createdAt: 2026-12-14T05:12:32.240Z
+                    updatedAt: 2026-12-14T05:12:32.240Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30905,8 +30905,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.678Z
-                    updatedAt: 2026-12-14T01:06:17.678Z
+                    createdAt: 2026-12-14T05:12:32.293Z
+                    updatedAt: 2026-12-14T05:12:32.293Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31005,8 +31005,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.696Z
-                    updatedAt: 2026-12-14T01:06:17.696Z
+                    createdAt: 2026-12-14T05:12:32.309Z
+                    updatedAt: 2026-12-14T05:12:32.309Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31098,8 +31098,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.743Z
-                    updatedAt: 2026-12-14T01:06:17.743Z
+                    createdAt: 2026-12-14T05:12:32.351Z
+                    updatedAt: 2026-12-14T05:12:32.351Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31191,8 +31191,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.759Z
-                    updatedAt: 2026-12-14T01:06:17.759Z
+                    createdAt: 2026-12-14T05:12:32.365Z
+                    updatedAt: 2026-12-14T05:12:32.365Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31285,8 +31285,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.778Z
-                    updatedAt: 2026-12-14T01:06:17.778Z
+                    createdAt: 2026-12-14T05:12:32.385Z
+                    updatedAt: 2026-12-14T05:12:32.385Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31378,8 +31378,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.788Z
-                    updatedAt: 2026-12-14T01:06:17.788Z
+                    createdAt: 2026-12-14T05:12:32.391Z
+                    updatedAt: 2026-12-14T05:12:32.391Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31477,8 +31477,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-14T01:06:17.796Z
-                    updatedAt: 2026-12-14T01:06:17.796Z
+                    createdAt: 2026-12-14T05:12:32.396Z
+                    updatedAt: 2026-12-14T05:12:32.396Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31882,7 +31882,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T01:06:17.816Z
+                    dateTimeLastViewed: 2026-12-14T05:12:32.414Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -31905,8 +31905,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T01:06:17.816Z
-                    updatedAt: 2026-12-14T01:06:17.816Z
+                    createdAt: 2026-12-14T05:12:32.414Z
+                    updatedAt: 2026-12-14T05:12:32.414Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -31995,7 +31995,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T01:06:17.825Z
+                    dateTimeLastViewed: 2026-12-14T05:12:32.424Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32018,8 +32018,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T01:06:17.825Z
-                    updatedAt: 2026-12-14T01:06:17.825Z
+                    createdAt: 2026-12-14T05:12:32.424Z
+                    updatedAt: 2026-12-14T05:12:32.424Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -32115,7 +32115,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-14T01:06:17.864Z
+                    dateTimeLastViewed: 2026-12-14T05:12:32.463Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32138,8 +32138,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-14T01:06:17.864Z
-                    updatedAt: 2026-12-14T01:06:17.864Z
+                    createdAt: 2026-12-14T05:12:32.463Z
+                    updatedAt: 2026-12-14T05:12:32.463Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -65308,6 +65308,8 @@ components:
           type: string
         recaptcha_token:
           type: string
+        turnstile_token:
+          type: string
       required:
       - email
     WTAuthenticationRequestResetPassword:
@@ -65354,6 +65356,7 @@ components:
         ga_measurement_id: ga_measurement_id
         ads_consent_declined: false
         recaptcha_token: recaptcha_token
+        turnstile_token: turnstile_token
         affiliateID: affiliateID
         firstPromoterTrackingID: firstPromoterTrackingID
         firstPromoterAffiliateID: firstPromoterAffiliateID
@@ -65461,6 +65464,8 @@ components:
           example: false
           type: boolean
         recaptcha_token:
+          type: string
+        turnstile_token:
           type: string
         affiliateID:
           type: string

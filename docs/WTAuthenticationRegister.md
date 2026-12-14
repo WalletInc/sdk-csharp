@@ -36,6 +36,7 @@ Name | Type | Description | Notes
 **GaMeasurementId** | **string** |  | [optional] 
 **AdsConsentDeclined** | **bool** |  | [optional] 
 **RecaptchaToken** | **string** |  | [optional] 
+**TurnstileToken** | **string** |  | [optional] 
 **AffiliateID** | **string** |  | [optional] 
 **FirstPromoterTrackingID** | **string** |  | [optional] 
 **FirstPromoterAffiliateID** | **string** |  | [optional] 
