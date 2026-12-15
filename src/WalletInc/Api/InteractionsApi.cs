@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-15T15:29:32.533Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-15T20:04:03.987Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -71,8 +71,8 @@ namespace WalletInc.Api
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
-        /// <returns>string</returns>
-        string CreateEmployeeVCard(string id);
+        /// <returns>Object</returns>
+        Object CreateEmployeeVCard(string id);
 
         /// <summary>
         /// Download a representative&#39;s Virtual Business Card
@@ -82,8 +82,8 @@ namespace WalletInc.Api
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
-        /// <returns>ApiResponse of string</returns>
-        ApiResponse<string> CreateEmployeeVCardWithHttpInfo(string id);
+        /// <returns>ApiResponse of Object</returns>
+        ApiResponse<Object> CreateEmployeeVCardWithHttpInfo(string id);
         /// <summary>
         /// Create a guest tip / donation PaymentIntent (KAN-861)
         /// </summary>
@@ -560,8 +560,8 @@ namespace WalletInc.Api
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of string</returns>
-        System.Threading.Tasks.Task<string> CreateEmployeeVCardAsync(string id, System.Threading.CancellationToken cancellationToken = default);
+        /// <returns>Task of Object</returns>
+        System.Threading.Tasks.Task<Object> CreateEmployeeVCardAsync(string id, System.Threading.CancellationToken cancellationToken = default);
 
         /// <summary>
         /// Download a representative&#39;s Virtual Business Card
@@ -572,8 +572,8 @@ namespace WalletInc.Api
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of ApiResponse (string)</returns>
-        System.Threading.Tasks.Task<ApiResponse<string>> CreateEmployeeVCardWithHttpInfoAsync(string id, System.Threading.CancellationToken cancellationToken = default);
+        /// <returns>Task of ApiResponse (Object)</returns>
+        System.Threading.Tasks.Task<ApiResponse<Object>> CreateEmployeeVCardWithHttpInfoAsync(string id, System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create a guest tip / donation PaymentIntent (KAN-861)
         /// </summary>
@@ -1558,10 +1558,10 @@ namespace WalletInc.Api
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
-        /// <returns>string</returns>
-        public string CreateEmployeeVCard(string id)
+        /// <returns>Object</returns>
+        public Object CreateEmployeeVCard(string id)
         {
-            WalletInc.Client.ApiResponse<string> localVarResponse = CreateEmployeeVCardWithHttpInfo(id);
+            WalletInc.Client.ApiResponse<Object> localVarResponse = CreateEmployeeVCardWithHttpInfo(id);
             return localVarResponse.Data;
         }
 
@@ -1570,8 +1570,8 @@ namespace WalletInc.Api
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
-        /// <returns>ApiResponse of string</returns>
-        public WalletInc.Client.ApiResponse<string> CreateEmployeeVCardWithHttpInfo(string id)
+        /// <returns>ApiResponse of Object</returns>
+        public WalletInc.Client.ApiResponse<Object> CreateEmployeeVCardWithHttpInfo(string id)
         {
             // verify the required parameter 'id' is set
             if (id == null)
@@ -1597,7 +1597,7 @@ namespace WalletInc.Api
 
 
             // make the HTTP request
-            var localVarResponse = this.Client.Get<string>("/wallet/employee/vcard/{id}", localVarRequestOptions, this.Configuration);
+            var localVarResponse = this.Client.Get<Object>("/wallet/employee/vcard/{id}", localVarRequestOptions, this.Configuration);
 
             if (this.ExceptionFactory != null)
             {
@@ -1614,10 +1614,10 @@ namespace WalletInc.Api
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of string</returns>
-        public async System.Threading.Tasks.Task<string> CreateEmployeeVCardAsync(string id, System.Threading.CancellationToken cancellationToken = default)
+        /// <returns>Task of Object</returns>
+        public async System.Threading.Tasks.Task<Object> CreateEmployeeVCardAsync(string id, System.Threading.CancellationToken cancellationToken = default)
         {
-            WalletInc.Client.ApiResponse<string> localVarResponse = await CreateEmployeeVCardWithHttpInfoAsync(id, cancellationToken).ConfigureAwait(false);
+            WalletInc.Client.ApiResponse<Object> localVarResponse = await CreateEmployeeVCardWithHttpInfoAsync(id, cancellationToken).ConfigureAwait(false);
             return localVarResponse.Data;
         }
 
@@ -1627,8 +1627,8 @@ namespace WalletInc.Api
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="id"></param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of ApiResponse (string)</returns>
-        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<string>> CreateEmployeeVCardWithHttpInfoAsync(string id, System.Threading.CancellationToken cancellationToken = default)
+        /// <returns>Task of ApiResponse (Object)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<Object>> CreateEmployeeVCardWithHttpInfoAsync(string id, System.Threading.CancellationToken cancellationToken = default)
         {
             // verify the required parameter 'id' is set
             if (id == null)
@@ -1657,7 +1657,7 @@ namespace WalletInc.Api
 
             // make the HTTP request
 
-            var localVarResponse = await this.AsynchronousClient.GetAsync<string>("/wallet/employee/vcard/{id}", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+            var localVarResponse = await this.AsynchronousClient.GetAsync<Object>("/wallet/employee/vcard/{id}", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
 
             if (this.ExceptionFactory != null)
             {

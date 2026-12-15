@@ -224,7 +224,7 @@ No authorization required
 
 <a id="createemployeevcard"></a>
 # **CreateEmployeeVCard**
-> string CreateEmployeeVCard (string id)
+> Object CreateEmployeeVCard (string id)
 
 Download a representative's Virtual Business Card
 
@@ -254,7 +254,7 @@ namespace Example
             try
             {
                 // Download a representative's Virtual Business Card
-                string result = apiInstance.CreateEmployeeVCard(id);
+                Object result = apiInstance.CreateEmployeeVCard(id);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -275,7 +275,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Download a representative's Virtual Business Card
-    ApiResponse<string> response = apiInstance.CreateEmployeeVCardWithHttpInfo(id);
+    ApiResponse<Object> response = apiInstance.CreateEmployeeVCardWithHttpInfo(id);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -296,7 +296,7 @@ catch (ApiException e)
 
 ### Return type
 
-**string**
+**Object**
 
 ### Authorization
 
@@ -312,6 +312,7 @@ No authorization required
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** | Ok |  -  |
+| **404** | Not Found |  -  |
 | **422** | Validation Failed |  -  |
 | **500** | Internal Server Error |  -  |
 
