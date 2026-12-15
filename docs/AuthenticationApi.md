@@ -699,7 +699,7 @@ catch (ApiException e)
 
 <a id="twofactorsetup"></a>
 # **TwoFactorSetup**
-> WTTwoFactorSetup TwoFactorSetup ()
+> WTTwoFactorSetup TwoFactorSetup (WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = null)
 
 Start two-factor setup
 
@@ -729,11 +729,12 @@ namespace Example
             HttpClient httpClient = new HttpClient();
             HttpClientHandler httpClientHandler = new HttpClientHandler();
             var apiInstance = new AuthenticationApi(httpClient, config, httpClientHandler);
+            var wTTwoFactorSetupRequest = new WTTwoFactorSetupRequest?(); // WTTwoFactorSetupRequest? |  (optional) 
 
             try
             {
                 // Start two-factor setup
-                WTTwoFactorSetup result = apiInstance.TwoFactorSetup();
+                WTTwoFactorSetup result = apiInstance.TwoFactorSetup(wTTwoFactorSetupRequest);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -754,7 +755,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Start two-factor setup
-    ApiResponse<WTTwoFactorSetup> response = apiInstance.TwoFactorSetupWithHttpInfo();
+    ApiResponse<WTTwoFactorSetup> response = apiInstance.TwoFactorSetupWithHttpInfo(wTTwoFactorSetupRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -768,7 +769,11 @@ catch (ApiException e)
 ```
 
 ### Parameters
-This endpoint does not need any parameter.
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **wTTwoFactorSetupRequest** | [**WTTwoFactorSetupRequest?**](WTTwoFactorSetupRequest?.md) |  | [optional]  |
+
 ### Return type
 
 [**WTTwoFactorSetup**](WTTwoFactorSetup.md)
@@ -779,7 +784,7 @@ This endpoint does not need any parameter.
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
 

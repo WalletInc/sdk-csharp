@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-14T16:03:03.742Z
+ * Wallet Inc. API reference.  **Spec version 2.75.0**, built 2026-12-15T15:29:32.533Z
  *
  * The version of the OpenAPI document: 2.75.0
  * Contact: development@wallet.inc
@@ -158,8 +158,9 @@ namespace WalletInc.Api
         /// Start two-factor setup
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <returns>WTTwoFactorSetup</returns>
-        WTTwoFactorSetup TwoFactorSetup();
+        WTTwoFactorSetup TwoFactorSetup(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default);
 
         /// <summary>
         /// Start two-factor setup
@@ -168,8 +169,9 @@ namespace WalletInc.Api
         /// 
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <returns>ApiResponse of WTTwoFactorSetup</returns>
-        ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo();
+        ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default);
         /// <summary>
         /// Two-factor sign-in status
         /// </summary>
@@ -363,9 +365,10 @@ namespace WalletInc.Api
         /// 
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of WTTwoFactorSetup</returns>
-        System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(System.Threading.CancellationToken cancellationToken = default);
+        System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default, System.Threading.CancellationToken cancellationToken = default);
 
         /// <summary>
         /// Start two-factor setup
@@ -374,9 +377,10 @@ namespace WalletInc.Api
         /// 
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (WTTwoFactorSetup)</returns>
-        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default);
+        System.Threading.Tasks.Task<ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default, System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Two-factor sign-in status
         /// </summary>
@@ -1460,10 +1464,11 @@ namespace WalletInc.Api
         /// Start two-factor setup 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <returns>WTTwoFactorSetup</returns>
-        public WTTwoFactorSetup TwoFactorSetup()
+        public WTTwoFactorSetup TwoFactorSetup(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default)
         {
-            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = TwoFactorSetupWithHttpInfo();
+            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = TwoFactorSetupWithHttpInfo(wTTwoFactorSetupRequest);
             return localVarResponse.Data;
         }
 
@@ -1471,12 +1476,14 @@ namespace WalletInc.Api
         /// Start two-factor setup 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <returns>ApiResponse of WTTwoFactorSetup</returns>
-        public WalletInc.Client.ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo()
+        public WalletInc.Client.ApiResponse<WTTwoFactorSetup> TwoFactorSetupWithHttpInfo(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default)
         {
             WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
 
             string[] _contentTypes = new string[] {
+                "application/json"
             };
 
             // to determine the Accept header
@@ -1490,6 +1497,7 @@ namespace WalletInc.Api
             var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
             if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
 
+            localVarRequestOptions.Data = wTTwoFactorSetupRequest;
 
             // authentication (api_token) required
             if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
@@ -1513,11 +1521,12 @@ namespace WalletInc.Api
         /// Start two-factor setup 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of WTTwoFactorSetup</returns>
-        public async System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(System.Threading.CancellationToken cancellationToken = default)
+        public async System.Threading.Tasks.Task<WTTwoFactorSetup> TwoFactorSetupAsync(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default, System.Threading.CancellationToken cancellationToken = default)
         {
-            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = await TwoFactorSetupWithHttpInfoAsync(cancellationToken).ConfigureAwait(false);
+            WalletInc.Client.ApiResponse<WTTwoFactorSetup> localVarResponse = await TwoFactorSetupWithHttpInfoAsync(wTTwoFactorSetupRequest, cancellationToken).ConfigureAwait(false);
             return localVarResponse.Data;
         }
 
@@ -1525,14 +1534,16 @@ namespace WalletInc.Api
         /// Start two-factor setup 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTTwoFactorSetupRequest"> (optional)</param>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (WTTwoFactorSetup)</returns>
-        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default)
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTTwoFactorSetup>> TwoFactorSetupWithHttpInfoAsync(WTTwoFactorSetupRequest? wTTwoFactorSetupRequest = default, System.Threading.CancellationToken cancellationToken = default)
         {
 
             WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
 
             string[] _contentTypes = new string[] {
+                "application/json"
             };
 
             // to determine the Accept header
@@ -1547,6 +1558,7 @@ namespace WalletInc.Api
             var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
             if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
 
+            localVarRequestOptions.Data = wTTwoFactorSetupRequest;
 
             // authentication (api_token) required
             if (!string.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("access-token")))
