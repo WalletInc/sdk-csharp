@@ -1853,7 +1853,7 @@ No authorization required
 
 <a id="identifyitem"></a>
 # **IdentifyItem**
-> Object IdentifyItem (string itemID, bool? isRefresh = null, string? phoneVerificationToken = null, string? referrer = null)
+> Object IdentifyItem (string itemID, bool? isRefresh = null, string? phoneVerificationToken = null, string? referrer = null, string? homeTemplate = null)
 
 Identify item
 
@@ -1882,11 +1882,12 @@ namespace Example
             var isRefresh = true;  // bool? |  (optional) 
             var phoneVerificationToken = "phoneVerificationToken_example";  // string? |  (optional) 
             var referrer = "referrer_example";  // string? |  (optional) 
+            var homeTemplate = "homeTemplate_example";  // string? | KAN-1353: the admin preview's home layout. Only \"creator\" has an effect (the home read then carries CreatorHome before the merchant saves the template); any other value is ignored. (optional) 
 
             try
             {
                 // Identify item
-                Object result = apiInstance.IdentifyItem(itemID, isRefresh, phoneVerificationToken, referrer);
+                Object result = apiInstance.IdentifyItem(itemID, isRefresh, phoneVerificationToken, referrer, homeTemplate);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -1907,7 +1908,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Identify item
-    ApiResponse<Object> response = apiInstance.IdentifyItemWithHttpInfo(itemID, isRefresh, phoneVerificationToken, referrer);
+    ApiResponse<Object> response = apiInstance.IdentifyItemWithHttpInfo(itemID, isRefresh, phoneVerificationToken, referrer, homeTemplate);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -1928,6 +1929,7 @@ catch (ApiException e)
 | **isRefresh** | **bool?** |  | [optional]  |
 | **phoneVerificationToken** | **string?** |  | [optional]  |
 | **referrer** | **string?** |  | [optional]  |
+| **homeTemplate** | **string?** | KAN-1353: the admin preview&#39;s home layout. Only \&quot;creator\&quot; has an effect (the home read then carries CreatorHome before the merchant saves the template); any other value is ignored. | [optional]  |
 
 ### Return type
 
