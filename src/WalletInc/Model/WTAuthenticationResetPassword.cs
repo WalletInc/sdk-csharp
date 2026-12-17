@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T22:45:11.110Z
+ * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T23:42:37.301Z
  *
  * The version of the OpenAPI document: 2.76.1
  * Contact: development@wallet.inc
@@ -44,18 +44,12 @@ namespace WalletInc.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="WTAuthenticationResetPassword" /> class.
         /// </summary>
-        /// <param name="username">username (required).</param>
+        /// <param name="username">username.</param>
         /// <param name="password">password (required).</param>
-        /// <param name="turnstileToken">turnstileToken.</param>
         /// <param name="token">token (required).</param>
-        public WTAuthenticationResetPassword(string username = default, string password = default, string turnstileToken = default, string token = default)
+        /// <param name="turnstileToken">turnstileToken.</param>
+        public WTAuthenticationResetPassword(string username = default, string password = default, string token = default, string turnstileToken = default)
         {
-            // to ensure "username" is required (not null)
-            if (username == null)
-            {
-                throw new ArgumentNullException("username is a required property for WTAuthenticationResetPassword and cannot be null");
-            }
-            this.Username = username;
             // to ensure "password" is required (not null)
             if (password == null)
             {
@@ -68,6 +62,7 @@ namespace WalletInc.Model
                 throw new ArgumentNullException("token is a required property for WTAuthenticationResetPassword and cannot be null");
             }
             this.Token = token;
+            this.Username = username;
             this.TurnstileToken = turnstileToken;
             this.AdditionalProperties = new Dictionary<string, object>();
         }
@@ -78,7 +73,7 @@ namespace WalletInc.Model
         /*
         <example>username</example>
         */
-        [DataMember(Name = "username", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "username", EmitDefaultValue = false)]
         public string Username { get; set; }
 
         /// <summary>
@@ -88,12 +83,6 @@ namespace WalletInc.Model
         public string Password { get; set; }
 
         /// <summary>
-        /// Gets or Sets TurnstileToken
-        /// </summary>
-        [DataMember(Name = "turnstile_token", EmitDefaultValue = false)]
-        public string TurnstileToken { get; set; }
-
-        /// <summary>
         /// Gets or Sets Token
         /// </summary>
         /*
@@ -101,6 +90,12 @@ namespace WalletInc.Model
         */
         [DataMember(Name = "token", IsRequired = true, EmitDefaultValue = true)]
         public string Token { get; set; }
+
+        /// <summary>
+        /// Gets or Sets TurnstileToken
+        /// </summary>
+        [DataMember(Name = "turnstile_token", EmitDefaultValue = false)]
+        public string TurnstileToken { get; set; }
 
         /// <summary>
         /// Gets or Sets additional properties
@@ -118,8 +113,8 @@ namespace WalletInc.Model
             sb.Append("class WTAuthenticationResetPassword {\n");
             sb.Append("  Username: ").Append(Username).Append("\n");
             sb.Append("  Password: ").Append(Password).Append("\n");
-            sb.Append("  TurnstileToken: ").Append(TurnstileToken).Append("\n");
             sb.Append("  Token: ").Append(Token).Append("\n");
+            sb.Append("  TurnstileToken: ").Append(TurnstileToken).Append("\n");
             sb.Append("  AdditionalProperties: ").Append(AdditionalProperties).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -141,16 +136,16 @@ namespace WalletInc.Model
         /// <returns>Validation Result</returns>
         IEnumerable<ValidationResult> IValidatableObject.Validate(ValidationContext validationContext)
         {
-            // Username (string) minLength
-            if (this.Username != null && this.Username.Length < 1)
-            {
-                yield return new ValidationResult("Invalid value for Username, length must be greater than 1.", new [] { "Username" });
-            }
-
             // Password (string) minLength
             if (this.Password != null && this.Password.Length < 1)
             {
                 yield return new ValidationResult("Invalid value for Password, length must be greater than 1.", new [] { "Password" });
+            }
+
+            // Token (string) minLength
+            if (this.Token != null && this.Token.Length < 1)
+            {
+                yield return new ValidationResult("Invalid value for Token, length must be greater than 1.", new [] { "Token" });
             }
 
             yield break;

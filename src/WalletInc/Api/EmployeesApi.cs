@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T22:45:11.110Z
+ * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T23:42:37.301Z
  *
  * The version of the OpenAPI document: 2.76.1
  * Contact: development@wallet.inc
@@ -162,8 +162,8 @@ namespace WalletInc.Api
         /// Get employee&#39;s permissions
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <returns>List&lt;Webpage&gt;</returns>
-        List<Webpage> LoadWebpagesOfEmployee();
+        /// <returns>Object</returns>
+        Object LoadWebpagesOfEmployee();
 
         /// <summary>
         /// Get employee&#39;s permissions
@@ -172,8 +172,8 @@ namespace WalletInc.Api
         /// 
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <returns>ApiResponse of List&lt;Webpage&gt;</returns>
-        ApiResponse<List<Webpage>> LoadWebpagesOfEmployeeWithHttpInfo();
+        /// <returns>ApiResponse of Object</returns>
+        ApiResponse<Object> LoadWebpagesOfEmployeeWithHttpInfo();
         /// <summary>
         /// Modify peer&#39;s roles
         /// </summary>
@@ -518,8 +518,8 @@ namespace WalletInc.Api
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of List&lt;Webpage&gt;</returns>
-        System.Threading.Tasks.Task<List<Webpage>> LoadWebpagesOfEmployeeAsync(System.Threading.CancellationToken cancellationToken = default);
+        /// <returns>Task of Object</returns>
+        System.Threading.Tasks.Task<Object> LoadWebpagesOfEmployeeAsync(System.Threading.CancellationToken cancellationToken = default);
 
         /// <summary>
         /// Get employee&#39;s permissions
@@ -529,8 +529,8 @@ namespace WalletInc.Api
         /// </remarks>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of ApiResponse (List&lt;Webpage&gt;)</returns>
-        System.Threading.Tasks.Task<ApiResponse<List<Webpage>>> LoadWebpagesOfEmployeeWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default);
+        /// <returns>Task of ApiResponse (Object)</returns>
+        System.Threading.Tasks.Task<ApiResponse<Object>> LoadWebpagesOfEmployeeWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Modify peer&#39;s roles
         /// </summary>
@@ -1854,10 +1854,10 @@ namespace WalletInc.Api
         /// Get employee&#39;s permissions 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <returns>List&lt;Webpage&gt;</returns>
-        public List<Webpage> LoadWebpagesOfEmployee()
+        /// <returns>Object</returns>
+        public Object LoadWebpagesOfEmployee()
         {
-            WalletInc.Client.ApiResponse<List<Webpage>> localVarResponse = LoadWebpagesOfEmployeeWithHttpInfo();
+            WalletInc.Client.ApiResponse<Object> localVarResponse = LoadWebpagesOfEmployeeWithHttpInfo();
             return localVarResponse.Data;
         }
 
@@ -1865,8 +1865,8 @@ namespace WalletInc.Api
         /// Get employee&#39;s permissions 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <returns>ApiResponse of List&lt;Webpage&gt;</returns>
-        public WalletInc.Client.ApiResponse<List<Webpage>> LoadWebpagesOfEmployeeWithHttpInfo()
+        /// <returns>ApiResponse of Object</returns>
+        public WalletInc.Client.ApiResponse<Object> LoadWebpagesOfEmployeeWithHttpInfo()
         {
             WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
 
@@ -1892,7 +1892,7 @@ namespace WalletInc.Api
             }
 
             // make the HTTP request
-            var localVarResponse = this.Client.Get<List<Webpage>>("/v2/employee/webpages/all", localVarRequestOptions, this.Configuration);
+            var localVarResponse = this.Client.Get<Object>("/v2/employee/webpages/all", localVarRequestOptions, this.Configuration);
 
             if (this.ExceptionFactory != null)
             {
@@ -1908,10 +1908,10 @@ namespace WalletInc.Api
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of List&lt;Webpage&gt;</returns>
-        public async System.Threading.Tasks.Task<List<Webpage>> LoadWebpagesOfEmployeeAsync(System.Threading.CancellationToken cancellationToken = default)
+        /// <returns>Task of Object</returns>
+        public async System.Threading.Tasks.Task<Object> LoadWebpagesOfEmployeeAsync(System.Threading.CancellationToken cancellationToken = default)
         {
-            WalletInc.Client.ApiResponse<List<Webpage>> localVarResponse = await LoadWebpagesOfEmployeeWithHttpInfoAsync(cancellationToken).ConfigureAwait(false);
+            WalletInc.Client.ApiResponse<Object> localVarResponse = await LoadWebpagesOfEmployeeWithHttpInfoAsync(cancellationToken).ConfigureAwait(false);
             return localVarResponse.Data;
         }
 
@@ -1920,8 +1920,8 @@ namespace WalletInc.Api
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
-        /// <returns>Task of ApiResponse (List&lt;Webpage&gt;)</returns>
-        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<List<Webpage>>> LoadWebpagesOfEmployeeWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default)
+        /// <returns>Task of ApiResponse (Object)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<Object>> LoadWebpagesOfEmployeeWithHttpInfoAsync(System.Threading.CancellationToken cancellationToken = default)
         {
 
             WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
@@ -1950,7 +1950,7 @@ namespace WalletInc.Api
 
             // make the HTTP request
 
-            var localVarResponse = await this.AsynchronousClient.GetAsync<List<Webpage>>("/v2/employee/webpages/all", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+            var localVarResponse = await this.AsynchronousClient.GetAsync<Object>("/v2/employee/webpages/all", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
 
             if (this.ExceptionFactory != null)
             {

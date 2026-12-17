@@ -726,7 +726,7 @@ This endpoint does not need any parameter.
 
 <a id="loadwebpagesofemployee"></a>
 # **LoadWebpagesOfEmployee**
-> List&lt;Webpage&gt; LoadWebpagesOfEmployee ()
+> Object LoadWebpagesOfEmployee ()
 
 Get employee's permissions
 
@@ -760,7 +760,7 @@ namespace Example
             try
             {
                 // Get employee's permissions
-                List<Webpage> result = apiInstance.LoadWebpagesOfEmployee();
+                Object result = apiInstance.LoadWebpagesOfEmployee();
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -781,7 +781,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Get employee's permissions
-    ApiResponse<List<Webpage>> response = apiInstance.LoadWebpagesOfEmployeeWithHttpInfo();
+    ApiResponse<Object> response = apiInstance.LoadWebpagesOfEmployeeWithHttpInfo();
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -798,7 +798,7 @@ catch (ApiException e)
 This endpoint does not need any parameter.
 ### Return type
 
-[**List&lt;Webpage&gt;**](Webpage.md)
+**Object**
 
 ### Authorization
 
