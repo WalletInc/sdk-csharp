@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-17T23:42:37.301Z
+ * Wallet Inc. API reference.  **Spec version 2.76.1**, built 2026-12-18T01:12:06.906Z
  *
  * The version of the OpenAPI document: 2.76.1
  * Contact: development@wallet.inc
@@ -36,69 +36,24 @@ namespace WalletInc.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="WTMerchantUpdate" /> class.
         /// </summary>
-        [JsonConstructorAttribute]
-        protected WTMerchantUpdate() { }
-        /// <summary>
-        /// Initializes a new instance of the <see cref="WTMerchantUpdate" /> class.
-        /// </summary>
-        /// <param name="companyName">companyName (required).</param>
-        /// <param name="address1">address1 (required).</param>
-        /// <param name="address2">address2 (required).</param>
-        /// <param name="city">city (required).</param>
-        /// <param name="state">state (required).</param>
-        /// <param name="country">country (required).</param>
-        /// <param name="phoneNumber">phoneNumber (required).</param>
-        /// <param name="zip">zip (required).</param>
+        /// <param name="companyName">companyName.</param>
+        /// <param name="address1">address1.</param>
+        /// <param name="address2">address2.</param>
+        /// <param name="city">city.</param>
+        /// <param name="state">state.</param>
+        /// <param name="country">country.</param>
+        /// <param name="phoneNumber">phoneNumber.</param>
+        /// <param name="zip">zip.</param>
         /// <param name="currencyAbbreviation">currencyAbbreviation.</param>
         public WTMerchantUpdate(string companyName = default, string address1 = default, string address2 = default, string city = default, string state = default, string country = default, string phoneNumber = default, string zip = default, string currencyAbbreviation = default)
         {
-            // to ensure "companyName" is required (not null)
-            if (companyName == null)
-            {
-                throw new ArgumentNullException("companyName is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.CompanyName = companyName;
-            // to ensure "address1" is required (not null)
-            if (address1 == null)
-            {
-                throw new ArgumentNullException("address1 is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.Address1 = address1;
-            // to ensure "address2" is required (not null)
-            if (address2 == null)
-            {
-                throw new ArgumentNullException("address2 is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.Address2 = address2;
-            // to ensure "city" is required (not null)
-            if (city == null)
-            {
-                throw new ArgumentNullException("city is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.City = city;
-            // to ensure "state" is required (not null)
-            if (state == null)
-            {
-                throw new ArgumentNullException("state is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.State = state;
-            // to ensure "country" is required (not null)
-            if (country == null)
-            {
-                throw new ArgumentNullException("country is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.Country = country;
-            // to ensure "phoneNumber" is required (not null)
-            if (phoneNumber == null)
-            {
-                throw new ArgumentNullException("phoneNumber is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.PhoneNumber = phoneNumber;
-            // to ensure "zip" is required (not null)
-            if (zip == null)
-            {
-                throw new ArgumentNullException("zip is a required property for WTMerchantUpdate and cannot be null");
-            }
             this.Zip = zip;
             this.CurrencyAbbreviation = currencyAbbreviation;
         }
@@ -109,49 +64,49 @@ namespace WalletInc.Model
         /*
         <example>Wallet Inc</example>
         */
-        [DataMember(Name = "companyName", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "companyName", EmitDefaultValue = false)]
         public string CompanyName { get; set; }
 
         /// <summary>
         /// Gets or Sets Address1
         /// </summary>
-        [DataMember(Name = "address1", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "address1", EmitDefaultValue = false)]
         public string Address1 { get; set; }
 
         /// <summary>
         /// Gets or Sets Address2
         /// </summary>
-        [DataMember(Name = "address2", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "address2", EmitDefaultValue = false)]
         public string Address2 { get; set; }
 
         /// <summary>
         /// Gets or Sets City
         /// </summary>
-        [DataMember(Name = "city", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "city", EmitDefaultValue = false)]
         public string City { get; set; }
 
         /// <summary>
         /// Gets or Sets State
         /// </summary>
-        [DataMember(Name = "state", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "state", EmitDefaultValue = false)]
         public string State { get; set; }
 
         /// <summary>
         /// Gets or Sets Country
         /// </summary>
-        [DataMember(Name = "country", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "country", EmitDefaultValue = false)]
         public string Country { get; set; }
 
         /// <summary>
         /// Gets or Sets PhoneNumber
         /// </summary>
-        [DataMember(Name = "phoneNumber", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "phoneNumber", EmitDefaultValue = false)]
         public string PhoneNumber { get; set; }
 
         /// <summary>
         /// Gets or Sets Zip
         /// </summary>
-        [DataMember(Name = "zip", IsRequired = true, EmitDefaultValue = true)]
+        [DataMember(Name = "zip", EmitDefaultValue = false)]
         public string Zip { get; set; }
 
         /// <summary>
