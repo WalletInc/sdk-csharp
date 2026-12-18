@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-18T13:53:23.746Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-18T14:26:46.939Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -45,9 +45,11 @@ namespace WalletInc.Model
         /// Initializes a new instance of the <see cref="WTSmsCreditOverdraftUpdate" /> class.
         /// </summary>
         /// <param name="overdraft">Segments a contracted account may go below zero, settled on its invoice. 0 for everyone else. (required).</param>
-        public WTSmsCreditOverdraftUpdate(double overdraft = default)
+        /// <param name="reason">Why. Required when Wallet staff change it; recorded in the staff activity log..</param>
+        public WTSmsCreditOverdraftUpdate(double overdraft = default, string reason = default)
         {
             this.Overdraft = overdraft;
+            this.Reason = reason;
             this.AdditionalProperties = new Dictionary<string, object>();
         }
 
@@ -57,6 +59,13 @@ namespace WalletInc.Model
         /// <value>Segments a contracted account may go below zero, settled on its invoice. 0 for everyone else.</value>
         [DataMember(Name = "overdraft", IsRequired = true, EmitDefaultValue = true)]
         public double Overdraft { get; set; }
+
+        /// <summary>
+        /// Why. Required when Wallet staff change it; recorded in the staff activity log.
+        /// </summary>
+        /// <value>Why. Required when Wallet staff change it; recorded in the staff activity log.</value>
+        [DataMember(Name = "reason", EmitDefaultValue = false)]
+        public string Reason { get; set; }
 
         /// <summary>
         /// Gets or Sets additional properties
@@ -73,6 +82,7 @@ namespace WalletInc.Model
             StringBuilder sb = new StringBuilder();
             sb.Append("class WTSmsCreditOverdraftUpdate {\n");
             sb.Append("  Overdraft: ").Append(Overdraft).Append("\n");
+            sb.Append("  Reason: ").Append(Reason).Append("\n");
             sb.Append("  AdditionalProperties: ").Append(AdditionalProperties).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
