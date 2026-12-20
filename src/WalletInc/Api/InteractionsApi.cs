@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-19T05:20:29.373Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-20T15:41:05.134Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -249,6 +249,24 @@ namespace WalletInc.Api
         /// <returns>ApiResponse of DynamicVoucher</returns>
         ApiResponse<DynamicVoucher> FetchDynamicVoucherWithVoucherIDWithHttpInfo(string voucherID);
         /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575)
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <returns>WTGuestAvailableCredit</returns>
+        WTGuestAvailableCredit FetchGuestAvailableCredit(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest);
+
+        /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <returns>ApiResponse of WTGuestAvailableCredit</returns>
+        ApiResponse<WTGuestAvailableCredit> FetchGuestAvailableCreditWithHttpInfo(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest);
+        /// <summary>
         /// Fetch a guest order receipt (KAN-802)
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
@@ -440,6 +458,24 @@ namespace WalletInc.Api
         /// <param name="wTCartPriceRequest"></param>
         /// <returns>ApiResponse of WTCartQuote</returns>
         ApiResponse<WTCartQuote> PriceGuestCartWithHttpInfo(WTCartPriceRequest wTCartPriceRequest);
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575)
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <returns>WTGuestReleaseCheckout</returns>
+        WTGuestReleaseCheckout ReleaseGuestCheckout(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest);
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <returns>ApiResponse of WTGuestReleaseCheckout</returns>
+        ApiResponse<WTGuestReleaseCheckout> ReleaseGuestCheckoutWithHttpInfo(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest);
         /// <summary>
         /// Request Merchant URL
         /// </summary>
@@ -786,6 +822,29 @@ namespace WalletInc.Api
         /// <returns>Task of ApiResponse (DynamicVoucher)</returns>
         System.Threading.Tasks.Task<ApiResponse<DynamicVoucher>> FetchDynamicVoucherWithVoucherIDWithHttpInfoAsync(string voucherID, System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTGuestAvailableCredit</returns>
+        System.Threading.Tasks.Task<WTGuestAvailableCredit> FetchGuestAvailableCreditAsync(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTGuestAvailableCredit)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTGuestAvailableCredit>> FetchGuestAvailableCreditWithHttpInfoAsync(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
         /// Fetch a guest order receipt (KAN-802)
         /// </summary>
         /// <remarks>
@@ -1027,6 +1086,29 @@ namespace WalletInc.Api
         /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
         /// <returns>Task of ApiResponse (WTCartQuote)</returns>
         System.Threading.Tasks.Task<ApiResponse<WTCartQuote>> PriceGuestCartWithHttpInfoAsync(WTCartPriceRequest wTCartPriceRequest, System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTGuestReleaseCheckout</returns>
+        System.Threading.Tasks.Task<WTGuestReleaseCheckout> ReleaseGuestCheckoutAsync(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest, System.Threading.CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575)
+        /// </summary>
+        /// <remarks>
+        /// 
+        /// </remarks>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTGuestReleaseCheckout)</returns>
+        System.Threading.Tasks.Task<ApiResponse<WTGuestReleaseCheckout>> ReleaseGuestCheckoutWithHttpInfoAsync(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest, System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Request Merchant URL
         /// </summary>
@@ -2730,6 +2812,123 @@ namespace WalletInc.Api
         }
 
         /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <returns>WTGuestAvailableCredit</returns>
+        public WTGuestAvailableCredit FetchGuestAvailableCredit(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest)
+        {
+            WalletInc.Client.ApiResponse<WTGuestAvailableCredit> localVarResponse = FetchGuestAvailableCreditWithHttpInfo(wTGuestAvailableCreditRequest);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <returns>ApiResponse of WTGuestAvailableCredit</returns>
+        public WalletInc.Client.ApiResponse<WTGuestAvailableCredit> FetchGuestAvailableCreditWithHttpInfo(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest)
+        {
+            // verify the required parameter 'wTGuestAvailableCreditRequest' is set
+            if (wTGuestAvailableCreditRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTGuestAvailableCreditRequest' when calling InteractionsApi->FetchGuestAvailableCredit");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTGuestAvailableCreditRequest;
+
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<WTGuestAvailableCredit>("/wallet/payments/availableCredit", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("FetchGuestAvailableCredit", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTGuestAvailableCredit</returns>
+        public async System.Threading.Tasks.Task<WTGuestAvailableCredit> FetchGuestAvailableCreditAsync(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTGuestAvailableCredit> localVarResponse = await FetchGuestAvailableCreditWithHttpInfoAsync(wTGuestAvailableCreditRequest, cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// The guest&#39;s store credit available at checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestAvailableCreditRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTGuestAvailableCredit)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTGuestAvailableCredit>> FetchGuestAvailableCreditWithHttpInfoAsync(WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTGuestAvailableCreditRequest' is set
+            if (wTGuestAvailableCreditRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTGuestAvailableCreditRequest' when calling InteractionsApi->FetchGuestAvailableCredit");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTGuestAvailableCreditRequest;
+
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<WTGuestAvailableCredit>("/wallet/payments/availableCredit", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("FetchGuestAvailableCredit", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
         /// Fetch a guest order receipt (KAN-802) 
         /// </summary>
         /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
@@ -3967,6 +4166,123 @@ namespace WalletInc.Api
             if (this.ExceptionFactory != null)
             {
                 Exception _exception = this.ExceptionFactory("PriceGuestCart", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <returns>WTGuestReleaseCheckout</returns>
+        public WTGuestReleaseCheckout ReleaseGuestCheckout(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest)
+        {
+            WalletInc.Client.ApiResponse<WTGuestReleaseCheckout> localVarResponse = ReleaseGuestCheckoutWithHttpInfo(wTGuestReleaseCheckoutRequest);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <returns>ApiResponse of WTGuestReleaseCheckout</returns>
+        public WalletInc.Client.ApiResponse<WTGuestReleaseCheckout> ReleaseGuestCheckoutWithHttpInfo(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest)
+        {
+            // verify the required parameter 'wTGuestReleaseCheckoutRequest' is set
+            if (wTGuestReleaseCheckoutRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTGuestReleaseCheckoutRequest' when calling InteractionsApi->ReleaseGuestCheckout");
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTGuestReleaseCheckoutRequest;
+
+
+            // make the HTTP request
+            var localVarResponse = this.Client.Post<WTGuestReleaseCheckout>("/wallet/payments/releaseCheckout", localVarRequestOptions, this.Configuration);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("ReleaseGuestCheckout", localVarResponse);
+                if (_exception != null) throw _exception;
+            }
+
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of WTGuestReleaseCheckout</returns>
+        public async System.Threading.Tasks.Task<WTGuestReleaseCheckout> ReleaseGuestCheckoutAsync(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            WalletInc.Client.ApiResponse<WTGuestReleaseCheckout> localVarResponse = await ReleaseGuestCheckoutWithHttpInfoAsync(wTGuestReleaseCheckoutRequest, cancellationToken).ConfigureAwait(false);
+            return localVarResponse.Data;
+        }
+
+        /// <summary>
+        /// Close an unpaid guest checkout (KAN-1575) 
+        /// </summary>
+        /// <exception cref="WalletInc.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="wTGuestReleaseCheckoutRequest"></param>
+        /// <param name="cancellationToken">Cancellation Token to cancel the request.</param>
+        /// <returns>Task of ApiResponse (WTGuestReleaseCheckout)</returns>
+        public async System.Threading.Tasks.Task<WalletInc.Client.ApiResponse<WTGuestReleaseCheckout>> ReleaseGuestCheckoutWithHttpInfoAsync(WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest, System.Threading.CancellationToken cancellationToken = default)
+        {
+            // verify the required parameter 'wTGuestReleaseCheckoutRequest' is set
+            if (wTGuestReleaseCheckoutRequest == null)
+                throw new WalletInc.Client.ApiException(400, "Missing required parameter 'wTGuestReleaseCheckoutRequest' when calling InteractionsApi->ReleaseGuestCheckout");
+
+
+            WalletInc.Client.RequestOptions localVarRequestOptions = new WalletInc.Client.RequestOptions();
+
+            string[] _contentTypes = new string[] {
+                "application/json"
+            };
+
+            // to determine the Accept header
+            string[] _accepts = new string[] {
+                "application/json"
+            };
+
+
+            var localVarContentType = WalletInc.Client.ClientUtils.SelectHeaderContentType(_contentTypes);
+            if (localVarContentType != null) localVarRequestOptions.HeaderParameters.Add("Content-Type", localVarContentType);
+
+            var localVarAccept = WalletInc.Client.ClientUtils.SelectHeaderAccept(_accepts);
+            if (localVarAccept != null) localVarRequestOptions.HeaderParameters.Add("Accept", localVarAccept);
+
+            localVarRequestOptions.Data = wTGuestReleaseCheckoutRequest;
+
+
+            // make the HTTP request
+
+            var localVarResponse = await this.AsynchronousClient.PostAsync<WTGuestReleaseCheckout>("/wallet/payments/releaseCheckout", localVarRequestOptions, this.Configuration, cancellationToken).ConfigureAwait(false);
+
+            if (this.ExceptionFactory != null)
+            {
+                Exception _exception = this.ExceptionFactory("ReleaseGuestCheckout", localVarResponse);
                 if (_exception != null) throw _exception;
             }
 

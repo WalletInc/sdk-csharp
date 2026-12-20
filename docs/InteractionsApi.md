@@ -16,6 +16,7 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchAllStaticVouchersAssociatedWithCustomerWithVoucherID**](InteractionsApi.md#fetchallstaticvouchersassociatedwithcustomerwithvoucherid) | **GET** /wallet/staticVoucher/all | Get a customer&#39;s static vouchers on the basis of a given voucher ID |
 | [**FetchCustomerTicketsWithToken**](InteractionsApi.md#fetchcustomerticketswithtoken) | **POST** /wallet/tickets/fetchCustomerTicketsWithToken | Get a customer&#39;s upcoming tickets via phone verification token |
 | [**FetchDynamicVoucherWithVoucherID**](InteractionsApi.md#fetchdynamicvoucherwithvoucherid) | **GET** /wallet/dynamicVoucher/{voucherID} | Get dynamic voucher |
+| [**FetchGuestAvailableCredit**](InteractionsApi.md#fetchguestavailablecredit) | **POST** /wallet/payments/availableCredit | The guest&#39;s store credit available at checkout (KAN-1575) |
 | [**FetchGuestOrder**](InteractionsApi.md#fetchguestorder) | **GET** /wallet/payments/order/{id} | Fetch a guest order receipt (KAN-802) |
 | [**FetchMemberInformation**](InteractionsApi.md#fetchmemberinformation) | **GET** /wallet/member | Get member information |
 | [**FetchPrizeGameStates**](InteractionsApi.md#fetchprizegamestates) | **GET** /wallet/prizeGame/states | Check the state of prize games a guest&#39;s device remembers Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \&quot;PP\&quot; game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \&quot;ended\&quot;. This is a status check: it records no page view. |
@@ -26,6 +27,7 @@ All URIs are relative to *https://api.wall.et*
 | [**IdentifyItem**](InteractionsApi.md#identifyitem) | **GET** /wallet/item/identify/{itemID} | Identify item |
 | [**PlayPrizeGame**](InteractionsApi.md#playprizegame) | **POST** /wallet/prizeGame/play | Play a prize game Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest&#39;s My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free). |
 | [**PriceGuestCart**](InteractionsApi.md#priceguestcart) | **POST** /wallet/cart/price | Price a guest&#39;s cart |
+| [**ReleaseGuestCheckout**](InteractionsApi.md#releaseguestcheckout) | **POST** /wallet/payments/releaseCheckout | Close an unpaid guest checkout (KAN-1575) |
 | [**RequestMerchantURLRedirect**](InteractionsApi.md#requestmerchanturlredirect) | **POST** /wallet/merchantURL/{itemID} | Request Merchant URL |
 | [**SubscribeEmail**](InteractionsApi.md#subscribeemail) | **POST** /wallet/subscribeEmail | Create email subscriber |
 | [**SubscribeSms**](InteractionsApi.md#subscribesms) | **POST** /wallet/subscribeSms | Create sms subscriber |
@@ -1176,6 +1178,101 @@ No authorization required
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+<a id="fetchguestavailablecredit"></a>
+# **FetchGuestAvailableCredit**
+> WTGuestAvailableCredit FetchGuestAvailableCredit (WTGuestAvailableCreditRequest wTGuestAvailableCreditRequest)
+
+The guest's store credit available at checkout (KAN-1575)
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class FetchGuestAvailableCreditExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new InteractionsApi(httpClient, config, httpClientHandler);
+            var wTGuestAvailableCreditRequest = new WTGuestAvailableCreditRequest(); // WTGuestAvailableCreditRequest | 
+
+            try
+            {
+                // The guest's store credit available at checkout (KAN-1575)
+                WTGuestAvailableCredit result = apiInstance.FetchGuestAvailableCredit(wTGuestAvailableCreditRequest);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling InteractionsApi.FetchGuestAvailableCredit: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the FetchGuestAvailableCreditWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // The guest's store credit available at checkout (KAN-1575)
+    ApiResponse<WTGuestAvailableCredit> response = apiInstance.FetchGuestAvailableCreditWithHttpInfo(wTGuestAvailableCreditRequest);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling InteractionsApi.FetchGuestAvailableCreditWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **wTGuestAvailableCreditRequest** | [**WTGuestAvailableCreditRequest**](WTGuestAvailableCreditRequest.md) |  |  |
+
+### Return type
+
+[**WTGuestAvailableCredit**](WTGuestAvailableCredit.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 <a id="fetchguestorder"></a>
 # **FetchGuestOrder**
 > WTGuestOrderReceipt FetchGuestOrder (string id, string phoneVerificationToken)
@@ -2125,6 +2222,101 @@ catch (ApiException e)
 ### Return type
 
 [**WTCartQuote**](WTCartQuote.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+<a id="releaseguestcheckout"></a>
+# **ReleaseGuestCheckout**
+> WTGuestReleaseCheckout ReleaseGuestCheckout (WTGuestReleaseCheckoutRequest wTGuestReleaseCheckoutRequest)
+
+Close an unpaid guest checkout (KAN-1575)
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class ReleaseGuestCheckoutExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new InteractionsApi(httpClient, config, httpClientHandler);
+            var wTGuestReleaseCheckoutRequest = new WTGuestReleaseCheckoutRequest(); // WTGuestReleaseCheckoutRequest | 
+
+            try
+            {
+                // Close an unpaid guest checkout (KAN-1575)
+                WTGuestReleaseCheckout result = apiInstance.ReleaseGuestCheckout(wTGuestReleaseCheckoutRequest);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling InteractionsApi.ReleaseGuestCheckout: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the ReleaseGuestCheckoutWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Close an unpaid guest checkout (KAN-1575)
+    ApiResponse<WTGuestReleaseCheckout> response = apiInstance.ReleaseGuestCheckoutWithHttpInfo(wTGuestReleaseCheckoutRequest);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling InteractionsApi.ReleaseGuestCheckoutWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **wTGuestReleaseCheckoutRequest** | [**WTGuestReleaseCheckoutRequest**](WTGuestReleaseCheckoutRequest.md) |  |  |
+
+### Return type
+
+[**WTGuestReleaseCheckout**](WTGuestReleaseCheckout.md)
 
 ### Authorization
 

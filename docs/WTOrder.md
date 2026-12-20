@@ -25,6 +25,8 @@ Name | Type | Description | Notes
 **VenueType** | **WTMenuVenueType** |  | [optional] 
 **VenueID** | **string** |  | [optional] 
 **VenueTitle** | **string** |  | [optional] 
+**CreditAppliedCents** | **int** |  | [optional] 
+**AmountChargedCents** | **int** |  | [optional] 
 **LineItems** | [**List&lt;WTOrderLineItem&gt;**](WTOrderLineItem.md) |  | 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

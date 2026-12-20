@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-19T05:20:29.373Z
+ * Wallet Inc. API reference.  **Spec version 2.76.2**, built 2026-12-20T15:41:05.134Z
  *
  * The version of the OpenAPI document: 2.76.2
  * Contact: development@wallet.inc
@@ -80,8 +80,10 @@ namespace WalletInc.Model
         /// <param name="venueType">venueType.</param>
         /// <param name="venueID">venueID.</param>
         /// <param name="venueTitle">venueTitle.</param>
+        /// <param name="creditAppliedCents">creditAppliedCents.</param>
+        /// <param name="amountChargedCents">amountChargedCents.</param>
         /// <param name="lineItems">lineItems (required).</param>
-        public Order(AmenityId id = default, DateTime createdAt = default, DateTime updatedAt = default, string merchantID = default, string memberID = default, string mobileNumber = default, OrderStatus status = default, string currency = default, int amountTotal = default, string stripeCheckoutSessionID = default, string stripePaymentIntentID = default, string stripeChargeID = default, string receiptURL = default, string acquisitionSource = default, string shareId = default, string donorNote = default, WTAgeRestriction? ageRequirement = default, bool idCheckRequired = default, WTMenuVenueType? venueType = default, string venueID = default, string venueTitle = default, List<WTOrderLineItem> lineItems = default)
+        public Order(AmenityId id = default, DateTime createdAt = default, DateTime updatedAt = default, string merchantID = default, string memberID = default, string mobileNumber = default, OrderStatus status = default, string currency = default, int amountTotal = default, string stripeCheckoutSessionID = default, string stripePaymentIntentID = default, string stripeChargeID = default, string receiptURL = default, string acquisitionSource = default, string shareId = default, string donorNote = default, WTAgeRestriction? ageRequirement = default, bool idCheckRequired = default, WTMenuVenueType? venueType = default, string venueID = default, string venueTitle = default, int creditAppliedCents = default, int amountChargedCents = default, List<WTOrderLineItem> lineItems = default)
         {
             // to ensure "id" is required (not null)
             if (id == null)
@@ -125,6 +127,8 @@ namespace WalletInc.Model
             this.VenueType = venueType;
             this.VenueID = venueID;
             this.VenueTitle = venueTitle;
+            this.CreditAppliedCents = creditAppliedCents;
+            this.AmountChargedCents = amountChargedCents;
         }
 
         /// <summary>
@@ -252,6 +256,24 @@ namespace WalletInc.Model
         public string VenueTitle { get; set; }
 
         /// <summary>
+        /// Gets or Sets CreditAppliedCents
+        /// </summary>
+        /*
+        <example>500</example>
+        */
+        [DataMember(Name = "creditAppliedCents", EmitDefaultValue = false)]
+        public int CreditAppliedCents { get; set; }
+
+        /// <summary>
+        /// Gets or Sets AmountChargedCents
+        /// </summary>
+        /*
+        <example>400</example>
+        */
+        [DataMember(Name = "amountChargedCents", EmitDefaultValue = false)]
+        public int AmountChargedCents { get; set; }
+
+        /// <summary>
         /// Gets or Sets LineItems
         /// </summary>
         [DataMember(Name = "lineItems", IsRequired = true, EmitDefaultValue = true)]
@@ -286,6 +308,8 @@ namespace WalletInc.Model
             sb.Append("  VenueType: ").Append(VenueType).Append("\n");
             sb.Append("  VenueID: ").Append(VenueID).Append("\n");
             sb.Append("  VenueTitle: ").Append(VenueTitle).Append("\n");
+            sb.Append("  CreditAppliedCents: ").Append(CreditAppliedCents).Append("\n");
+            sb.Append("  AmountChargedCents: ").Append(AmountChargedCents).Append("\n");
             sb.Append("  LineItems: ").Append(LineItems).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
