@@ -10,6 +10,8 @@ Name | Type | Description | Notes
 **CompanyLogoURL** | **string** |  | [optional] 
 **HeaderBackgroundColor** | **string** |  | [optional] 
 **HeaderStyle** | **WTWalletHeaderStyle** |  | [optional] 
+**MenuStyle** | **WTWalletMenuStyle** |  | [optional] 
+**MenuSectionColors** | **WTWalletMenuSectionColors** |  | [optional] 
 **MobileAppIconURL** | **string** |  | [optional] 
 **AndroidSHA256Fingerprint** | **string** |  | [optional] 
 **IsCall** | **bool** |  | [optional] 

@@ -7,6 +7,8 @@ Name | Type | Description | Notes
 **HeaderBackgroundColor** | **string** |  | [optional] 
 **HeaderButtonColor** | **string** |  | [optional] 
 **HeaderStyle** | **WTWalletHeaderStyle** |  | [optional] 
+**MenuStyle** | **WTWalletMenuStyle** |  | [optional] 
+**MenuSectionColors** | **WTWalletMenuSectionColors** |  | [optional] 
 **PageBackgroundColor** | **string** |  | [optional] 
 **CardBackgroundColor** | **string** |  | [optional] 
 **CardTextColor** | **string** |  | [optional] 

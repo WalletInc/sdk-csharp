@@ -16,6 +16,7 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchTicketReachStatsAll**](PerformancesApi.md#fetchticketreachstatsall) | **GET** /v2/performances/reach/all | Ticket reach funnel across all of the merchant&#39;s performances Merchant-wide ticket lifecycle funnel (Issued -&gt; Claimed -&gt; Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics &gt; Customers &gt; Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when. |
 | [**FetchTicketReachStatsForPerformance**](PerformancesApi.md#fetchticketreachstatsforperformance) | **GET** /v2/performances/{id}/reach | Ticket reach funnel for a single performance Per-performance ticket lifecycle funnel (Issued -&gt; Claimed -&gt; Redeemed) with seats and comp/paid splits, for the /tickets \&quot;Show Analytics\&quot; slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance&#39;s all-time funnel. |
 | [**ImportTickets**](PerformancesApi.md#importtickets) | **POST** /v2/performances/{id}/tickets/import | Import Performance&#39;s Tickets |
+| [**ImportTicketsFromFile**](PerformancesApi.md#importticketsfromfile) | **POST** /performances/{id}/tickets/import/file | Import an event&#39;s tickets from a file |
 | [**RestorePerformance**](PerformancesApi.md#restoreperformance) | **PATCH** /v2/performances/{id} | Restore Performance |
 | [**SaveTicketSettings**](PerformancesApi.md#saveticketsettings) | **POST** /v2/performances/{id} | Update performance&#39;s Ticket Settings |
 | [**UpdatePerformance**](PerformancesApi.md#updateperformance) | **PUT** /v2/performances/{id} | Update Performance |
@@ -123,7 +124,7 @@ catch (ApiException e)
 
 <a id="countclaimedcomps"></a>
 # **CountClaimedComps**
-> CountClaimedComps200Response CountClaimedComps (string id)
+> SeatCount CountClaimedComps (string id)
 
 Count Performance's claimed Tickets
 
@@ -158,7 +159,7 @@ namespace Example
             try
             {
                 // Count Performance's claimed Tickets
-                CountClaimedComps200Response result = apiInstance.CountClaimedComps(id);
+                SeatCount result = apiInstance.CountClaimedComps(id);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -179,7 +180,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Count Performance's claimed Tickets
-    ApiResponse<CountClaimedComps200Response> response = apiInstance.CountClaimedCompsWithHttpInfo(id);
+    ApiResponse<SeatCount> response = apiInstance.CountClaimedCompsWithHttpInfo(id);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -200,7 +201,7 @@ catch (ApiException e)
 
 ### Return type
 
-[**CountClaimedComps200Response**](CountClaimedComps200Response.md)
+[**SeatCount**](SeatCount.md)
 
 ### Authorization
 
@@ -224,7 +225,7 @@ catch (ApiException e)
 
 <a id="countredeemedcomps"></a>
 # **CountRedeemedComps**
-> CountClaimedComps200Response CountRedeemedComps (string id)
+> SeatCount CountRedeemedComps (string id)
 
 Count Performance's redeemed Tickets
 
@@ -259,7 +260,7 @@ namespace Example
             try
             {
                 // Count Performance's redeemed Tickets
-                CountClaimedComps200Response result = apiInstance.CountRedeemedComps(id);
+                SeatCount result = apiInstance.CountRedeemedComps(id);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -280,7 +281,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Count Performance's redeemed Tickets
-    ApiResponse<CountClaimedComps200Response> response = apiInstance.CountRedeemedCompsWithHttpInfo(id);
+    ApiResponse<SeatCount> response = apiInstance.CountRedeemedCompsWithHttpInfo(id);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -301,7 +302,7 @@ catch (ApiException e)
 
 ### Return type
 
-[**CountClaimedComps200Response**](CountClaimedComps200Response.md)
+[**SeatCount**](SeatCount.md)
 
 ### Authorization
 
@@ -1251,6 +1252,111 @@ catch (ApiException e)
 |-------------|-------------|------------------|
 | **200** | Ok |  -  |
 | **401** | Authentication Failed |  -  |
+| **422** | Validation Failed |  -  |
+| **500** | Internal Server Error |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+<a id="importticketsfromfile"></a>
+# **ImportTicketsFromFile**
+> WTTicketImportStarted ImportTicketsFromFile (string id, WTEmployeeImportRecords wTEmployeeImportRecords)
+
+Import an event's tickets from a file
+
+### Example
+```csharp
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net.Http;
+using WalletInc.Api;
+using WalletInc.Client;
+using WalletInc.Model;
+
+namespace Example
+{
+    public class ImportTicketsFromFileExample
+    {
+        public static void Main()
+        {
+            Configuration config = new Configuration();
+            config.BasePath = "https://api.wall.et";
+            // Configure API key authorization: api_token
+            config.AddApiKey("access-token", "YOUR_API_KEY");
+            // Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+            // config.AddApiKeyPrefix("access-token", "Bearer");
+
+            // create instances of HttpClient, HttpClientHandler to be reused later with different Api classes
+            HttpClient httpClient = new HttpClient();
+            HttpClientHandler httpClientHandler = new HttpClientHandler();
+            var apiInstance = new PerformancesApi(httpClient, config, httpClientHandler);
+            var id = "id_example";  // string | 
+            var wTEmployeeImportRecords = new WTEmployeeImportRecords(); // WTEmployeeImportRecords | 
+
+            try
+            {
+                // Import an event's tickets from a file
+                WTTicketImportStarted result = apiInstance.ImportTicketsFromFile(id, wTEmployeeImportRecords);
+                Debug.WriteLine(result);
+            }
+            catch (ApiException  e)
+            {
+                Debug.Print("Exception when calling PerformancesApi.ImportTicketsFromFile: " + e.Message);
+                Debug.Print("Status Code: " + e.ErrorCode);
+                Debug.Print(e.StackTrace);
+            }
+        }
+    }
+}
+```
+
+#### Using the ImportTicketsFromFileWithHttpInfo variant
+This returns an ApiResponse object which contains the response data, status code and headers.
+
+```csharp
+try
+{
+    // Import an event's tickets from a file
+    ApiResponse<WTTicketImportStarted> response = apiInstance.ImportTicketsFromFileWithHttpInfo(id, wTEmployeeImportRecords);
+    Debug.Write("Status Code: " + response.StatusCode);
+    Debug.Write("Response Headers: " + response.Headers);
+    Debug.Write("Response Body: " + response.Data);
+}
+catch (ApiException e)
+{
+    Debug.Print("Exception when calling PerformancesApi.ImportTicketsFromFileWithHttpInfo: " + e.Message);
+    Debug.Print("Status Code: " + e.ErrorCode);
+    Debug.Print(e.StackTrace);
+}
+```
+
+### Parameters
+
+| Name | Type | Description | Notes |
+|------|------|-------------|-------|
+| **id** | **string** |  |  |
+| **wTEmployeeImportRecords** | [**WTEmployeeImportRecords**](WTEmployeeImportRecords.md) |  |  |
+
+### Return type
+
+[**WTTicketImportStarted**](WTTicketImportStarted.md)
+
+### Authorization
+
+[api_token](../README.md#api_token)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Ok |  -  |
+| **401** | Authentication Failed |  -  |
+| **404** | Not Found |  -  |
+| **409** | Not available yet |  -  |
 | **422** | Validation Failed |  -  |
 | **500** | Internal Server Error |  -  |
 

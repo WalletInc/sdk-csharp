@@ -51,7 +51,6 @@ docs/ChatCompletionMessageToolCallFunction.md
 docs/ClaimTicketRequest.md
 docs/ClubMembersApi.md
 docs/ContentStatus.md
-docs/CountClaimedComps200Response.md
 docs/CountriesApi.md
 docs/CreateFile200Response.md
 docs/CreateRunOnThreadRequest.md
@@ -106,6 +105,7 @@ docs/HelpDeskApi.md
 docs/HelpDeskRequest.md
 docs/ImageGrid.md
 docs/ImportExportApi.md
+docs/ImportTicketsFromFile409Response.md
 docs/ImportTicketsRequest.md
 docs/ImportedList.md
 docs/ImportedListRecipient.md
@@ -122,7 +122,6 @@ docs/LedgerEntryParentObjectID.md
 docs/LinkBook.md
 docs/LinkBookSection.md
 docs/LoginStatus200Response.md
-docs/LoginStatus200ResponseAnyOf.md
 docs/Lounge.md
 docs/LoungeApi.md
 docs/MSAnalyticsMemberCountPartitionedByDate.md
@@ -258,6 +257,7 @@ docs/SSOptInSource.md
 docs/SSOutboundStatuses.md
 docs/SaveMerchantCreditPaymentDesignRequest.md
 docs/SaveTicketSettingsRequest.md
+docs/SeatCount.md
 docs/Service.md
 docs/ServicesApi.md
 docs/SetDefaultPaymentMethodRequest.md
@@ -385,6 +385,8 @@ docs/WTEmployee.md
 docs/WTEmployeeAPIKey.md
 docs/WTEmployeeAPIKeyCreateParams.md
 docs/WTEmployeeAPIKeyUpdateParams.md
+docs/WTEmployeeAlertServiceCreate.md
+docs/WTEmployeeAlertStatus.md
 docs/WTEmployeeCreate.md
 docs/WTEmployeeCreateDocument.md
 docs/WTEmployeeCreateMediaFile.md
@@ -612,6 +614,7 @@ docs/WTTCPAPrivacyRequestForMerchant.md
 docs/WTTCPAPrivacyRequestResult.md
 docs/WTTicket.md
 docs/WTTicketCreateParams.md
+docs/WTTicketImportStarted.md
 docs/WTTicketReachStats.md
 docs/WTTicketUpdateParams.md
 docs/WTTierThresholdApplyResult.md
@@ -647,6 +650,8 @@ docs/WTWalletConfigurationSaveWalletRecordSmsOptInSourceID.md
 docs/WTWalletCornerStyle.md
 docs/WTWalletHeaderStyle.md
 docs/WTWalletItemRedemption.md
+docs/WTWalletMenuSectionColors.md
+docs/WTWalletMenuStyle.md
 docs/WTWalletObjectPrefixCounts.md
 docs/WTWalletOrdering.md
 docs/WTWalletPageView.md
@@ -673,10 +678,13 @@ docs/WhatsNewStage.md
 docs/WixTerminalApi.md
 docs/WooCommerceTerminalApi.md
 git_push.sh
-src/WalletInc.Test/Model/WTGuestAvailableCreditRequestTests.cs
-src/WalletInc.Test/Model/WTGuestAvailableCreditTests.cs
-src/WalletInc.Test/Model/WTGuestReleaseCheckoutRequestTests.cs
-src/WalletInc.Test/Model/WTGuestReleaseCheckoutTests.cs
+src/WalletInc.Test/Model/ImportTicketsFromFile409ResponseTests.cs
+src/WalletInc.Test/Model/SeatCountTests.cs
+src/WalletInc.Test/Model/WTEmployeeAlertServiceCreateTests.cs
+src/WalletInc.Test/Model/WTEmployeeAlertStatusTests.cs
+src/WalletInc.Test/Model/WTTicketImportStartedTests.cs
+src/WalletInc.Test/Model/WTWalletMenuSectionColorsTests.cs
+src/WalletInc.Test/Model/WTWalletMenuStyleTests.cs
 src/WalletInc.Test/WalletInc.Test.csproj
 src/WalletInc/Api/APIKeysApi.cs
 src/WalletInc/Api/AmenitiesApi.cs
@@ -803,7 +811,6 @@ src/WalletInc/Model/ChatCompletionMessageToolCall.cs
 src/WalletInc/Model/ChatCompletionMessageToolCallFunction.cs
 src/WalletInc/Model/ClaimTicketRequest.cs
 src/WalletInc/Model/ContentStatus.cs
-src/WalletInc/Model/CountClaimedComps200Response.cs
 src/WalletInc/Model/CreateFile200Response.cs
 src/WalletInc/Model/CreateRunOnThreadRequest.cs
 src/WalletInc/Model/CreateStaticVoucherCampaign.cs
@@ -844,6 +851,7 @@ src/WalletInc/Model/ForeignKeyDoesNotExist.cs
 src/WalletInc/Model/Gaming.cs
 src/WalletInc/Model/HelpDeskRequest.cs
 src/WalletInc/Model/ImageGrid.cs
+src/WalletInc/Model/ImportTicketsFromFile409Response.cs
 src/WalletInc/Model/ImportTicketsRequest.cs
 src/WalletInc/Model/ImportedList.cs
 src/WalletInc/Model/ImportedListRecipient.cs
@@ -855,7 +863,6 @@ src/WalletInc/Model/LedgerEntryParentObjectID.cs
 src/WalletInc/Model/LinkBook.cs
 src/WalletInc/Model/LinkBookSection.cs
 src/WalletInc/Model/LoginStatus200Response.cs
-src/WalletInc/Model/LoginStatus200ResponseAnyOf.cs
 src/WalletInc/Model/Lounge.cs
 src/WalletInc/Model/MSAnalyticsMemberCountPartitionedByDate.cs
 src/WalletInc/Model/MSAnalyticsMemberPointsRedeemedPartitionedByDate.cs
@@ -968,6 +975,7 @@ src/WalletInc/Model/SSOptInSource.cs
 src/WalletInc/Model/SSOutboundStatuses.cs
 src/WalletInc/Model/SaveMerchantCreditPaymentDesignRequest.cs
 src/WalletInc/Model/SaveTicketSettingsRequest.cs
+src/WalletInc/Model/SeatCount.cs
 src/WalletInc/Model/Service.cs
 src/WalletInc/Model/SetDefaultPaymentMethodRequest.cs
 src/WalletInc/Model/SimpleSMSBroadcast.cs
@@ -1085,6 +1093,8 @@ src/WalletInc/Model/WTEmployee.cs
 src/WalletInc/Model/WTEmployeeAPIKey.cs
 src/WalletInc/Model/WTEmployeeAPIKeyCreateParams.cs
 src/WalletInc/Model/WTEmployeeAPIKeyUpdateParams.cs
+src/WalletInc/Model/WTEmployeeAlertServiceCreate.cs
+src/WalletInc/Model/WTEmployeeAlertStatus.cs
 src/WalletInc/Model/WTEmployeeCreate.cs
 src/WalletInc/Model/WTEmployeeCreateDocument.cs
 src/WalletInc/Model/WTEmployeeCreateMediaFile.cs
@@ -1312,6 +1322,7 @@ src/WalletInc/Model/WTTCPAPrivacyRequestForMerchant.cs
 src/WalletInc/Model/WTTCPAPrivacyRequestResult.cs
 src/WalletInc/Model/WTTicket.cs
 src/WalletInc/Model/WTTicketCreateParams.cs
+src/WalletInc/Model/WTTicketImportStarted.cs
 src/WalletInc/Model/WTTicketReachStats.cs
 src/WalletInc/Model/WTTicketUpdateParams.cs
 src/WalletInc/Model/WTTierThresholdApplyResult.cs
@@ -1347,6 +1358,8 @@ src/WalletInc/Model/WTWalletConfigurationSaveWalletRecordSmsOptInSourceID.cs
 src/WalletInc/Model/WTWalletCornerStyle.cs
 src/WalletInc/Model/WTWalletHeaderStyle.cs
 src/WalletInc/Model/WTWalletItemRedemption.cs
+src/WalletInc/Model/WTWalletMenuSectionColors.cs
+src/WalletInc/Model/WTWalletMenuStyle.cs
 src/WalletInc/Model/WTWalletObjectPrefixCounts.cs
 src/WalletInc/Model/WTWalletOrdering.cs
 src/WalletInc/Model/WTWalletPageView.cs
