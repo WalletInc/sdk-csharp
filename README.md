@@ -5,7 +5,7 @@
 [![NuGet version](https://img.shields.io/nuget/v/WalletInc.svg?color=2d7ff9)](https://www.nuget.org/packages/WalletInc)
 [![NuGet downloads](https://img.shields.io/nuget/dt/WalletInc.svg?color=2d7ff9)](https://www.nuget.org/packages/WalletInc)
 
-The official server-side .NET SDK for the [Wallet Inc](https://wallet.inc) CRM & Digital Payments platform. Create and manage membership tiers, club members, vouchers, promotions, store credit, payment designs, Apple & Google Wallet passes, SMS/MMS, and more.
+The official server-side .NET SDK for the [Wallet API](https://wallet.dev). Give your customers a branded mobile wallet, and manage memberships, vouchers, promo codes, store credit, payment designs and more from your own systems.
 
 > **Access note:** this library is currently restricted to Wallet Inc customers. Need access or a hand getting started? Join us on [Discord](https://discord.gg/xzwhcNCjcQ).
 
@@ -63,7 +63,7 @@ Full API reference and guides live in the [Wallet Developer Hub](https://wallet.
 
 ## About Wallet Inc
 
-[Wallet Inc](https://wallet.inc) is a CRM and digital payments platform: digital membership cards, loyalty and rewards, vouchers and store credit, Apple & Google Wallet passes, and SMS/MMS marketing. Learn more at [wallet.inc](https://wallet.inc) and explore the APIs at the [Wallet Developer Hub](https://wallet.dev).
+With Wallet, a business gives its customers a mobile wallet in its own brand, with offers, points, memberships, tickets and store credit in one place. Learn more at [wallet.inc](https://wallet.inc) and explore the APIs at the [Wallet Developer Hub](https://wallet.dev).
 
 ## License
 
