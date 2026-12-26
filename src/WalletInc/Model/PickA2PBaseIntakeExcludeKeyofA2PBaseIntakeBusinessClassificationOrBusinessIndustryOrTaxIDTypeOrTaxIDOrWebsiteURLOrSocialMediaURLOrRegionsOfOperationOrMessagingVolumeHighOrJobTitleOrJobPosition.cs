@@ -1,7 +1,7 @@
 /*
  * wallet-api
  *
- * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-24T19:37:13.239Z
+ * Wallet Inc. API reference.  **Spec version 2.77.1**, built 2026-12-26T07:05:53.502Z
  *
  * The version of the OpenAPI document: 2.77.1
  * Contact: development@wallet.inc
@@ -50,6 +50,7 @@ namespace WalletInc.Model
         /// <param name="firstName">firstName (required).</param>
         /// <param name="lastName">lastName (required).</param>
         /// <param name="email">email (required).</param>
+        /// <param name="phoneNumber">phoneNumber (required).</param>
         /// <param name="billingConsent">billingConsent.</param>
         /// <param name="businessName">businessName (required).</param>
         /// <param name="businessType">businessType (required).</param>
@@ -59,7 +60,6 @@ namespace WalletInc.Model
         /// <param name="state">state (required).</param>
         /// <param name="postalCode">postalCode (required).</param>
         /// <param name="country">country (required).</param>
-        /// <param name="phoneNumber">phoneNumber (required).</param>
         /// <param name="privacyPolicyUrl">privacyPolicyUrl.</param>
         /// <param name="isTwilioTermsRead">isTwilioTermsRead (required).</param>
         /// <param name="isWalletSmsTermsRead">isWalletSmsTermsRead (required).</param>
@@ -70,7 +70,7 @@ namespace WalletInc.Model
         /// <param name="willFollowContentRules">willFollowContentRules (required).</param>
         /// <param name="willComplyLawAndHours">willComplyLawAndHours (required).</param>
         /// <param name="infoIsAccurate">infoIsAccurate (required).</param>
-        public PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition(string firstName = default, string lastName = default, string email = default, A2PBillingConsent billingConsent = default, string businessName = default, BusinessType businessType = default, string address1 = default, string address2 = default, string city = default, string state = default, string postalCode = default, string country = default, string phoneNumber = default, string privacyPolicyUrl = default, bool isTwilioTermsRead = default, bool isWalletSmsTermsRead = default, bool isPricingUnderstood = default, bool isPrivacyAndTosPresent = default, bool willObtainConsent = default, bool willHonorOptOut = default, bool willFollowContentRules = default, bool willComplyLawAndHours = default, bool infoIsAccurate = default)
+        public PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition(string firstName = default, string lastName = default, string email = default, string phoneNumber = default, A2PBillingConsent billingConsent = default, string businessName = default, BusinessType businessType = default, string address1 = default, string address2 = default, string city = default, string state = default, string postalCode = default, string country = default, string privacyPolicyUrl = default, bool isTwilioTermsRead = default, bool isWalletSmsTermsRead = default, bool isPricingUnderstood = default, bool isPrivacyAndTosPresent = default, bool willObtainConsent = default, bool willHonorOptOut = default, bool willFollowContentRules = default, bool willComplyLawAndHours = default, bool infoIsAccurate = default)
         {
             // to ensure "firstName" is required (not null)
             if (firstName == null)
@@ -90,6 +90,12 @@ namespace WalletInc.Model
                 throw new ArgumentNullException("email is a required property for PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition and cannot be null");
             }
             this.Email = email;
+            // to ensure "phoneNumber" is required (not null)
+            if (phoneNumber == null)
+            {
+                throw new ArgumentNullException("phoneNumber is a required property for PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition and cannot be null");
+            }
+            this.PhoneNumber = phoneNumber;
             // to ensure "businessName" is required (not null)
             if (businessName == null)
             {
@@ -127,12 +133,6 @@ namespace WalletInc.Model
                 throw new ArgumentNullException("country is a required property for PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition and cannot be null");
             }
             this.Country = country;
-            // to ensure "phoneNumber" is required (not null)
-            if (phoneNumber == null)
-            {
-                throw new ArgumentNullException("phoneNumber is a required property for PickA2PBaseIntakeExcludeKeyofA2PBaseIntakeBusinessClassificationOrBusinessIndustryOrTaxIDTypeOrTaxIDOrWebsiteURLOrSocialMediaURLOrRegionsOfOperationOrMessagingVolumeHighOrJobTitleOrJobPosition and cannot be null");
-            }
-            this.PhoneNumber = phoneNumber;
             this.IsTwilioTermsRead = isTwilioTermsRead;
             this.IsWalletSmsTermsRead = isWalletSmsTermsRead;
             this.IsPricingUnderstood = isPricingUnderstood;
@@ -170,6 +170,15 @@ namespace WalletInc.Model
         /// </summary>
         [DataMember(Name = "email", IsRequired = true, EmitDefaultValue = true)]
         public string Email { get; set; }
+
+        /// <summary>
+        /// Gets or Sets PhoneNumber
+        /// </summary>
+        /*
+        <example>+1 800 123 4567</example>
+        */
+        [DataMember(Name = "phoneNumber", IsRequired = true, EmitDefaultValue = true)]
+        public string PhoneNumber { get; set; }
 
         /// <summary>
         /// Gets or Sets BillingConsent
@@ -239,15 +248,6 @@ namespace WalletInc.Model
         */
         [DataMember(Name = "country", IsRequired = true, EmitDefaultValue = true)]
         public string Country { get; set; }
-
-        /// <summary>
-        /// Gets or Sets PhoneNumber
-        /// </summary>
-        /*
-        <example>+1 800 123 4567</example>
-        */
-        [DataMember(Name = "phoneNumber", IsRequired = true, EmitDefaultValue = true)]
-        public string PhoneNumber { get; set; }
 
         /// <summary>
         /// Gets or Sets PrivacyPolicyUrl
@@ -320,6 +320,7 @@ namespace WalletInc.Model
             sb.Append("  FirstName: ").Append(FirstName).Append("\n");
             sb.Append("  LastName: ").Append(LastName).Append("\n");
             sb.Append("  Email: ").Append(Email).Append("\n");
+            sb.Append("  PhoneNumber: ").Append(PhoneNumber).Append("\n");
             sb.Append("  BillingConsent: ").Append(BillingConsent).Append("\n");
             sb.Append("  BusinessName: ").Append(BusinessName).Append("\n");
             sb.Append("  BusinessType: ").Append(BusinessType).Append("\n");
@@ -329,7 +330,6 @@ namespace WalletInc.Model
             sb.Append("  State: ").Append(State).Append("\n");
             sb.Append("  PostalCode: ").Append(PostalCode).Append("\n");
             sb.Append("  Country: ").Append(Country).Append("\n");
-            sb.Append("  PhoneNumber: ").Append(PhoneNumber).Append("\n");
             sb.Append("  PrivacyPolicyUrl: ").Append(PrivacyPolicyUrl).Append("\n");
             sb.Append("  IsTwilioTermsRead: ").Append(IsTwilioTermsRead).Append("\n");
             sb.Append("  IsWalletSmsTermsRead: ").Append(IsWalletSmsTermsRead).Append("\n");
@@ -378,6 +378,12 @@ namespace WalletInc.Model
                 yield return new ValidationResult("Invalid value for Email, length must be greater than 6.", new [] { "Email" });
             }
 
+            // PhoneNumber (string) minLength
+            if (this.PhoneNumber != null && this.PhoneNumber.Length < 7)
+            {
+                yield return new ValidationResult("Invalid value for PhoneNumber, length must be greater than 7.", new [] { "PhoneNumber" });
+            }
+
             // BusinessName (string) minLength
             if (this.BusinessName != null && this.BusinessName.Length < 1)
             {
@@ -418,12 +424,6 @@ namespace WalletInc.Model
             if (this.Country != null && this.Country.Length < 2)
             {
                 yield return new ValidationResult("Invalid value for Country, length must be greater than 2.", new [] { "Country" });
-            }
-
-            // PhoneNumber (string) minLength
-            if (this.PhoneNumber != null && this.PhoneNumber.Length < 7)
-            {
-                yield return new ValidationResult("Invalid value for PhoneNumber, length must be greater than 7.", new [] { "PhoneNumber" });
             }
 
             yield break;

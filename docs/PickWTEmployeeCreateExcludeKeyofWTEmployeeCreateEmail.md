@@ -8,8 +8,8 @@ Name | Type | Description | Notes
 **EmployeeID** | **string** |  | 
 **FirstName** | **string** |  | 
 **LastName** | **string** |  | 
-**JobTitle** | **string** |  | 
 **PhoneNumber** | **string** |  | 
+**JobTitle** | **string** |  | 
 **IsPublicRepresentative** | **bool** |  | 
 **WalletSequenceNumber** | **int** |  | 
 **Department** | **string** |  | 

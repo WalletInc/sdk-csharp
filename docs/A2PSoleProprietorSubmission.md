@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **FirstName** | **string** |  | 
 **LastName** | **string** |  | 
 **Email** | **string** |  | 
+**PhoneNumber** | **string** |  | 
 **BillingConsent** | [**A2PBillingConsent**](A2PBillingConsent.md) |  | [optional] 
 **BusinessName** | **string** |  | 
 **BusinessType** | **BusinessTypeSoleProprietorship** |  | 
@@ -16,7 +17,6 @@ Name | Type | Description | Notes
 **State** | **string** |  | 
 **PostalCode** | **string** |  | 
 **Country** | **string** |  | 
-**PhoneNumber** | **string** |  | 
 **PrivacyPolicyUrl** | **string** |  | [optional] 
 **IsTwilioTermsRead** | **bool** |  | 
 **IsWalletSmsTermsRead** | **bool** |  | 

@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **FirstName** | **string** |  | 
 **LastName** | **string** |  | 
 **Email** | **string** |  | 
+**PhoneNumber** | **string** |  | 
 **BusinessClassification** | **BusinessClassification** |  | 
 **BusinessIndustry** | **BusinessIndustry** |  | 
 **TaxIDType** | **BusinessRegistrationIdentifier** |  | 
@@ -27,7 +28,6 @@ Name | Type | Description | Notes
 **State** | **string** |  | 
 **PostalCode** | **string** |  | 
 **Country** | **string** |  | 
-**PhoneNumber** | **string** |  | 
 **PrivacyPolicyUrl** | **string** |  | [optional] 
 **IsTwilioTermsRead** | **bool** |  | 
 **IsWalletSmsTermsRead** | **bool** |  | 
