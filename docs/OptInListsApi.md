@@ -25,7 +25,7 @@ All URIs are relative to *https://api.wall.et*
 
 <a id="countoptinlistsubscribers"></a>
 # **CountOptInListSubscribers**
-> WTCountResult CountOptInListSubscribers (string listID, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null, DateTime? startDate = null, DateTime? endDate = null)
+> WTCountResult CountOptInListSubscribers (string listID, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null, DateTime? startDate = null, DateTime? endDate = null, bool? isPendingReconfirmation = null)
 
 Count opt in list subscribers
 
@@ -61,11 +61,12 @@ namespace Example
             var isArchiveIncluded = true;  // bool? |  (optional) 
             var startDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? |  (optional) 
             var endDate = DateTime.Parse("2013-10-20T19:20:30+01:00");  // DateTime? |  (optional) 
+            var isPendingReconfirmation = true;  // bool? |  (optional) 
 
             try
             {
                 // Count opt in list subscribers
-                WTCountResult result = apiInstance.CountOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate);
+                WTCountResult result = apiInstance.CountOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate, isPendingReconfirmation);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -86,7 +87,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Count opt in list subscribers
-    ApiResponse<WTCountResult> response = apiInstance.CountOptInListSubscribersWithHttpInfo(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate);
+    ApiResponse<WTCountResult> response = apiInstance.CountOptInListSubscribersWithHttpInfo(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, startDate, endDate, isPendingReconfirmation);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -109,6 +110,7 @@ catch (ApiException e)
 | **isArchiveIncluded** | **bool?** |  | [optional]  |
 | **startDate** | **DateTime?** |  | [optional]  |
 | **endDate** | **DateTime?** |  | [optional]  |
+| **isPendingReconfirmation** | **bool?** |  | [optional]  |
 
 ### Return type
 
@@ -949,7 +951,7 @@ This endpoint does not need any parameter.
 
 <a id="fetchoptinlistsubscribers"></a>
 # **FetchOptInListSubscribers**
-> List&lt;OptInListSubscriber&gt; FetchOptInListSubscribers (string listID, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null)
+> List&lt;OptInListSubscriber&gt; FetchOptInListSubscribers (string listID, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null, bool? isPendingReconfirmation = null)
 
 Get opt in list subscribers
 
@@ -983,11 +985,12 @@ namespace Example
             var isSubscribed = true;  // bool? |  (optional) 
             var isPendingAge21Verification = true;  // bool? |  (optional) 
             var isArchiveIncluded = true;  // bool? |  (optional) 
+            var isPendingReconfirmation = true;  // bool? |  (optional) 
 
             try
             {
                 // Get opt in list subscribers
-                List<OptInListSubscriber> result = apiInstance.FetchOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded);
+                List<OptInListSubscriber> result = apiInstance.FetchOptInListSubscribers(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -1008,7 +1011,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Get opt in list subscribers
-    ApiResponse<List<OptInListSubscriber>> response = apiInstance.FetchOptInListSubscribersWithHttpInfo(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded);
+    ApiResponse<List<OptInListSubscriber>> response = apiInstance.FetchOptInListSubscribersWithHttpInfo(listID, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -1029,6 +1032,7 @@ catch (ApiException e)
 | **isSubscribed** | **bool?** |  | [optional]  |
 | **isPendingAge21Verification** | **bool?** |  | [optional]  |
 | **isArchiveIncluded** | **bool?** |  | [optional]  |
+| **isPendingReconfirmation** | **bool?** |  | [optional]  |
 
 ### Return type
 
@@ -1056,7 +1060,7 @@ catch (ApiException e)
 
 <a id="fetchoptinlistsubscribersbypage"></a>
 # **FetchOptInListSubscribersByPage**
-> FetchOptInListSubscribersByPage200Response FetchOptInListSubscribersByPage (string listID, double? pageSize = null, double? pageNum = null, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null)
+> FetchOptInListSubscribersByPage200Response FetchOptInListSubscribersByPage (string listID, double? pageSize = null, double? pageNum = null, bool? isSubscribed = null, bool? isPendingAge21Verification = null, bool? isArchiveIncluded = null, bool? isPendingReconfirmation = null)
 
 Get opt in list subscribers by page
 
@@ -1092,11 +1096,12 @@ namespace Example
             var isSubscribed = true;  // bool? |  (optional) 
             var isPendingAge21Verification = true;  // bool? |  (optional) 
             var isArchiveIncluded = true;  // bool? |  (optional) 
+            var isPendingReconfirmation = true;  // bool? |  (optional) 
 
             try
             {
                 // Get opt in list subscribers by page
-                FetchOptInListSubscribersByPage200Response result = apiInstance.FetchOptInListSubscribersByPage(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded);
+                FetchOptInListSubscribersByPage200Response result = apiInstance.FetchOptInListSubscribersByPage(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation);
                 Debug.WriteLine(result);
             }
             catch (ApiException  e)
@@ -1117,7 +1122,7 @@ This returns an ApiResponse object which contains the response data, status code
 try
 {
     // Get opt in list subscribers by page
-    ApiResponse<FetchOptInListSubscribersByPage200Response> response = apiInstance.FetchOptInListSubscribersByPageWithHttpInfo(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded);
+    ApiResponse<FetchOptInListSubscribersByPage200Response> response = apiInstance.FetchOptInListSubscribersByPageWithHttpInfo(listID, pageSize, pageNum, isSubscribed, isPendingAge21Verification, isArchiveIncluded, isPendingReconfirmation);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
     Debug.Write("Response Body: " + response.Data);
@@ -1140,6 +1145,7 @@ catch (ApiException e)
 | **isSubscribed** | **bool?** |  | [optional]  |
 | **isPendingAge21Verification** | **bool?** |  | [optional]  |
 | **isArchiveIncluded** | **bool?** |  | [optional]  |
+| **isPendingReconfirmation** | **bool?** |  | [optional]  |
 
 ### Return type
 

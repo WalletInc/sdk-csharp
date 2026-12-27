@@ -32,7 +32,7 @@ Name | Type | Description | Notes
 **FailedLoginAttempts** | **double** |  | [optional] 
 **LastLoginDate** | **DateTime** |  | [optional] 
 **Cfuvid** | **string** |  | [optional] 
-**Schedule** | **Object** | Construct a type with a set of properties K of type T | [optional] 
+**Schedule** | **Dictionary&lt;string, Object&gt;** |  | [optional] 
 **IsEmailNotificationDisabled** | **bool** |  | [optional] 
 **ChromeTheme** | **string** |  | [optional] 
 **IsPageTipsDisabled** | **bool** |  | [optional] 

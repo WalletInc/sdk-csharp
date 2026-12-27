@@ -5,8 +5,8 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | **string** |  | 
-**SerializedJsonConfiguration** | **Object** | Construct a type with a set of properties K of type T | 
-**SerializedJsonBorder** | **Object** | Construct a type with a set of properties K of type T | [optional] 
+**SerializedJsonConfiguration** | **Dictionary&lt;string, Object&gt;** |  | 
+**SerializedJsonBorder** | **Dictionary&lt;string, Object&gt;** |  | [optional] 
 **Id** | [**AmenityId**](AmenityId.md) |  | 
 **CreatedAt** | **DateTime** |  | 
 **UpdatedAt** | **DateTime** |  | 
