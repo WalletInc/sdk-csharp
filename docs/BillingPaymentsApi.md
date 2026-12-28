@@ -17,7 +17,7 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchSubscription**](BillingPaymentsApi.md#fetchsubscription) | **GET** /v2/billing/subscription | Get subscription |
 | [**FetchUsageSummary**](BillingPaymentsApi.md#fetchusagesummary) | **GET** /v2/billing/summary | Get usage summary |
 | [**KeepPlan**](BillingPaymentsApi.md#keepplan) | **POST** /billing/plan/keep | Keep the current plan |
-| [**RunFinancingSoftPull**](BillingPaymentsApi.md#runfinancingsoftpull) | **POST** /v2/billing/financing/soft-pull | Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau) Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is captured server-side from the request; the inquiry is refused when it cannot be captured. Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off). |
+| [**RunFinancingSoftPull**](BillingPaymentsApi.md#runfinancingsoftpull) | **POST** /v2/billing/financing/soft-pull | Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau) |
 | [**SavePaymentMethod**](BillingPaymentsApi.md#savepaymentmethod) | **PUT** /v2/billing/paymentMethod | Save payment method |
 | [**SetDefaultPaymentMethod**](BillingPaymentsApi.md#setdefaultpaymentmethod) | **POST** /v2/billing/paymentMethod/default | Set payment method as default |
 | [**SetIndustry**](BillingPaymentsApi.md#setindustry) | **PUT** /v2/billing/industry | Set merchant&#39;s industry |
@@ -1298,7 +1298,9 @@ This endpoint does not need any parameter.
 # **RunFinancingSoftPull**
 > WTFinancingSoftPullResponse RunFinancingSoftPull (WTFinancingSoftPullRequest wTFinancingSoftPullRequest)
 
-Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau) Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is captured server-side from the request; the inquiry is refused when it cannot be captured. Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
+Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau)
+
+Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is captured server-side from the request; the inquiry is refused when it cannot be captured. Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
 
 ### Example
 ```csharp
@@ -1330,7 +1332,7 @@ namespace Example
 
             try
             {
-                // Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau) Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is captured server-side from the request; the inquiry is refused when it cannot be captured. Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
+                // Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau)
                 WTFinancingSoftPullResponse result = apiInstance.RunFinancingSoftPull(wTFinancingSoftPullRequest);
                 Debug.WriteLine(result);
             }
@@ -1351,7 +1353,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau) Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is captured server-side from the request; the inquiry is refused when it cannot be captured. Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
+    // Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau)
     ApiResponse<WTFinancingSoftPullResponse> response = apiInstance.RunFinancingSoftPullWithHttpInfo(wTFinancingSoftPullRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

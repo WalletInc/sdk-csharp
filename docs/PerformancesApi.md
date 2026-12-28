@@ -13,8 +13,8 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchAllPerformances**](PerformancesApi.md#fetchallperformances) | **GET** /v2/performances/all | Get all Performances |
 | [**FetchPerformance**](PerformancesApi.md#fetchperformance) | **GET** /v2/performances/{id} | Get Performance |
 | [**FetchPerformanceTicketsPage**](PerformancesApi.md#fetchperformanceticketspage) | **GET** /v2/performances/tickets/page/{performanceID} | Get Performance&#39;s Tickets |
-| [**FetchTicketReachStatsAll**](PerformancesApi.md#fetchticketreachstatsall) | **GET** /v2/performances/reach/all | Ticket reach funnel across all of the merchant&#39;s performances Merchant-wide ticket lifecycle funnel (Issued -&gt; Claimed -&gt; Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics &gt; Customers &gt; Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when. |
-| [**FetchTicketReachStatsForPerformance**](PerformancesApi.md#fetchticketreachstatsforperformance) | **GET** /v2/performances/{id}/reach | Ticket reach funnel for a single performance Per-performance ticket lifecycle funnel (Issued -&gt; Claimed -&gt; Redeemed) with seats and comp/paid splits, for the /tickets \&quot;Show Analytics\&quot; slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance&#39;s all-time funnel. |
+| [**FetchTicketReachStatsAll**](PerformancesApi.md#fetchticketreachstatsall) | **GET** /v2/performances/reach/all | Ticket reach funnel across all of the merchant&#39;s performances |
+| [**FetchTicketReachStatsForPerformance**](PerformancesApi.md#fetchticketreachstatsforperformance) | **GET** /v2/performances/{id}/reach | Ticket reach funnel for a single performance |
 | [**ImportTickets**](PerformancesApi.md#importtickets) | **POST** /v2/performances/{id}/tickets/import | Import Performance&#39;s Tickets |
 | [**ImportTicketsFromFile**](PerformancesApi.md#importticketsfromfile) | **POST** /performances/{id}/tickets/import/file | Import an event&#39;s tickets from a file |
 | [**RestorePerformance**](PerformancesApi.md#restoreperformance) | **PATCH** /v2/performances/{id} | Restore Performance |
@@ -950,7 +950,9 @@ catch (ApiException e)
 # **FetchTicketReachStatsAll**
 > WTTicketReachStats FetchTicketReachStatsAll (DateTime? startDate = null, DateTime? endDate = null)
 
-Ticket reach funnel across all of the merchant's performances Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when.
+Ticket reach funnel across all of the merchant's performances
+
+Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when.
 
 ### Example
 ```csharp
@@ -983,7 +985,7 @@ namespace Example
 
             try
             {
-                // Ticket reach funnel across all of the merchant's performances Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when.
+                // Ticket reach funnel across all of the merchant's performances
                 WTTicketReachStats result = apiInstance.FetchTicketReachStatsAll(startDate, endDate);
                 Debug.WriteLine(result);
             }
@@ -1004,7 +1006,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Ticket reach funnel across all of the merchant's performances Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued (createdAt), and the later stages count how far those tickets got, regardless of when.
+    // Ticket reach funnel across all of the merchant's performances
     ApiResponse<WTTicketReachStats> response = apiInstance.FetchTicketReachStatsAllWithHttpInfo(startDate, endDate);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -1053,7 +1055,9 @@ catch (ApiException e)
 # **FetchTicketReachStatsForPerformance**
 > WTTicketReachStats FetchTicketReachStatsForPerformance (string id, DateTime? startDate = null, DateTime? endDate = null)
 
-Ticket reach funnel for a single performance Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the /tickets \"Show Analytics\" slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance's all-time funnel.
+Ticket reach funnel for a single performance
+
+Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the /tickets \"Show Analytics\" slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance's all-time funnel.
 
 ### Example
 ```csharp
@@ -1087,7 +1091,7 @@ namespace Example
 
             try
             {
-                // Ticket reach funnel for a single performance Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the /tickets \"Show Analytics\" slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance's all-time funnel.
+                // Ticket reach funnel for a single performance
                 WTTicketReachStats result = apiInstance.FetchTicketReachStatsForPerformance(id, startDate, endDate);
                 Debug.WriteLine(result);
             }
@@ -1108,7 +1112,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Ticket reach funnel for a single performance Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid splits, for the /tickets \"Show Analytics\" slide-open. Optional startDate/endDate key the cohort on issue date (createdAt); omit them for the performance's all-time funnel.
+    // Ticket reach funnel for a single performance
     ApiResponse<WTTicketReachStats> response = apiInstance.FetchTicketReachStatsForPerformanceWithHttpInfo(id, startDate, endDate);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

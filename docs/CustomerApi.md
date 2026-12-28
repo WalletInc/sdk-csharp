@@ -6,7 +6,7 @@ All URIs are relative to *https://api.wall.et*
 |--------|--------------|-------------|
 | [**FetchActiveVouchers**](CustomerApi.md#fetchactivevouchers) | **GET** /v2/customer/vouchers/active | Get active static vouchers |
 | [**FetchAllVouchers**](CustomerApi.md#fetchallvouchers) | **GET** /v2/customer/vouchers/all | Get all static vouchers |
-| [**FetchCustomerByChatIdentity**](CustomerApi.md#fetchcustomerbychatidentity) | **GET** /customer/chatIdentity/{chatUserID} | Resolve a chat identity to its customer Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that POST /v2/customer/search/phoneNumber returns, scoped to the operator&#39;s own merchant. The guest phone number is resolved server-side and never travels to the chat processor. |
+| [**FetchCustomerByChatIdentity**](CustomerApi.md#fetchcustomerbychatidentity) | **GET** /customer/chatIdentity/{chatUserID} | Resolve a chat identity to its customer |
 | [**FetchExpiredVouchers**](CustomerApi.md#fetchexpiredvouchers) | **GET** /v2/customer/vouchers/expired | Get expired static vouchers |
 | [**FetchRedeemedVouchers**](CustomerApi.md#fetchredeemedvouchers) | **GET** /v2/customer/vouchers/redeemed | Get redeemed static vouchers |
 | [**FetchRefundedVouchers**](CustomerApi.md#fetchrefundedvouchers) | **GET** /v2/customer/vouchers/refunded | Get refunded static vouchers |
@@ -225,7 +225,9 @@ catch (ApiException e)
 # **FetchCustomerByChatIdentity**
 > Object FetchCustomerByChatIdentity (string chatUserID, bool? identityOnly = null)
 
-Resolve a chat identity to its customer Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest phone number is resolved server-side and never travels to the chat processor.
+Resolve a chat identity to its customer
+
+Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest phone number is resolved server-side and never travels to the chat processor.
 
 ### Example
 ```csharp
@@ -258,7 +260,7 @@ namespace Example
 
             try
             {
-                // Resolve a chat identity to its customer Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest phone number is resolved server-side and never travels to the chat processor.
+                // Resolve a chat identity to its customer
                 Object result = apiInstance.FetchCustomerByChatIdentity(chatUserID, identityOnly);
                 Debug.WriteLine(result);
             }
@@ -279,7 +281,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Resolve a chat identity to its customer Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest phone number is resolved server-side and never travels to the chat processor.
+    // Resolve a chat identity to its customer
     ApiResponse<Object> response = apiInstance.FetchCustomerByChatIdentityWithHttpInfo(chatUserID, identityOnly);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

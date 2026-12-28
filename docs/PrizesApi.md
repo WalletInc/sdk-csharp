@@ -6,15 +6,15 @@ All URIs are relative to *https://api.wall.et*
 |--------|--------------|-------------|
 | [**ArchiveAdvertisementCredit**](PrizesApi.md#archiveadvertisementcredit) | **DELETE** /v2/payment/advertisementCredit/{id} | Archive Prize |
 | [**CreateAdvertisementCredit**](PrizesApi.md#createadvertisementcredit) | **POST** /v2/payment/advertisementCredit | Create Prize |
-| [**CreatePrizePromotion**](PrizesApi.md#createprizepromotion) | **POST** /v2/prizePromotions | Create a prize-game promotion Creates one instant-win promotion for the authenticated merchant. Every play wins one of its items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent trigger only; items are claimable things, never cash, credit, gift cards or restricted products; a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York registration or exclusion; minimum age 18; and one live promotion per game type. |
+| [**CreatePrizePromotion**](PrizesApi.md#createprizepromotion) | **POST** /v2/prizePromotions | Create a prize-game promotion |
 | [**FetchAdvertisementCreditById**](PrizesApi.md#fetchadvertisementcreditbyid) | **GET** /v2/payment/advertisementCredit/{id} | Get Prize |
 | [**FetchAdvertisementCreditScans**](PrizesApi.md#fetchadvertisementcreditscans) | **GET** /v2/payment/advertisementCredit/scans/{id} | Get Prizes awarded |
 | [**FetchAllAdvertisementCredits**](PrizesApi.md#fetchalladvertisementcredits) | **GET** /v2/payment/advertisementCredit/all | Get all Prizes |
-| [**FetchPrizeItemRules**](PrizesApi.md#fetchprizeitemrules) | **GET** /prizePromotions/itemRules | The rules a prize-game item must meet The label length limit, the claim-terms length limit, and the word lists a label may not use: words that read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is checked against the same rules. |
+| [**FetchPrizeItemRules**](PrizesApi.md#fetchprizeitemrules) | **GET** /prizePromotions/itemRules | The rules a prize-game item must meet |
 | [**FetchPrizePromotions**](PrizesApi.md#fetchprizepromotions) | **GET** /v2/prizePromotions/all | List the merchant&#39;s prize-game promotions |
 | [**RestoreAdvertisementCredit**](PrizesApi.md#restoreadvertisementcredit) | **PATCH** /v2/payment/advertisementCredit/{id} | Restore Prize |
 | [**UpdateAdvertisementCredit**](PrizesApi.md#updateadvertisementcredit) | **PUT** /v2/payment/advertisementCredit/{id} | Update Prize |
-| [**UpdatePrizePromotion**](PrizesApi.md#updateprizepromotion) | **PUT** /v2/prizePromotions/{promotionID} | Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \&quot;last updated\&quot; date. |
+| [**UpdatePrizePromotion**](PrizesApi.md#updateprizepromotion) | **PUT** /v2/prizePromotions/{promotionID} | Update a prize-game promotion |
 
 <a id="archiveadvertisementcredit"></a>
 # **ArchiveAdvertisementCredit**
@@ -224,7 +224,9 @@ catch (ApiException e)
 # **CreatePrizePromotion**
 > WTPrizePromotion CreatePrizePromotion (WTPrizePromotionCreateParams wTPrizePromotionCreateParams)
 
-Create a prize-game promotion Creates one instant-win promotion for the authenticated merchant. Every play wins one of its items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent trigger only; items are claimable things, never cash, credit, gift cards or restricted products; a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York registration or exclusion; minimum age 18; and one live promotion per game type.
+Create a prize-game promotion
+
+Creates one instant-win promotion for the authenticated merchant. Every play wins one of its items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent trigger only; items are claimable things, never cash, credit, gift cards or restricted products; a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York registration or exclusion; minimum age 18; and one live promotion per game type.
 
 ### Example
 ```csharp
@@ -256,7 +258,7 @@ namespace Example
 
             try
             {
-                // Create a prize-game promotion Creates one instant-win promotion for the authenticated merchant. Every play wins one of its items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent trigger only; items are claimable things, never cash, credit, gift cards or restricted products; a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York registration or exclusion; minimum age 18; and one live promotion per game type.
+                // Create a prize-game promotion
                 WTPrizePromotion result = apiInstance.CreatePrizePromotion(wTPrizePromotionCreateParams);
                 Debug.WriteLine(result);
             }
@@ -277,7 +279,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Create a prize-game promotion Creates one instant-win promotion for the authenticated merchant. Every play wins one of its items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent trigger only; items are claimable things, never cash, credit, gift cards or restricted products; a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York registration or exclusion; minimum age 18; and one live promotion per game type.
+    // Create a prize-game promotion
     ApiResponse<WTPrizePromotion> response = apiInstance.CreatePrizePromotionWithHttpInfo(wTPrizePromotionCreateParams);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -628,7 +630,9 @@ catch (ApiException e)
 # **FetchPrizeItemRules**
 > WTPrizeItemRules FetchPrizeItemRules ()
 
-The rules a prize-game item must meet The label length limit, the claim-terms length limit, and the word lists a label may not use: words that read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is checked against the same rules.
+The rules a prize-game item must meet
+
+The label length limit, the claim-terms length limit, and the word lists a label may not use: words that read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is checked against the same rules.
 
 ### Example
 ```csharp
@@ -659,7 +663,7 @@ namespace Example
 
             try
             {
-                // The rules a prize-game item must meet The label length limit, the claim-terms length limit, and the word lists a label may not use: words that read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is checked against the same rules.
+                // The rules a prize-game item must meet
                 WTPrizeItemRules result = apiInstance.FetchPrizeItemRules();
                 Debug.WriteLine(result);
             }
@@ -680,7 +684,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // The rules a prize-game item must meet The label length limit, the claim-terms length limit, and the word lists a label may not use: words that read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is checked against the same rules.
+    // The rules a prize-game item must meet
     ApiResponse<WTPrizeItemRules> response = apiInstance.FetchPrizeItemRulesWithHttpInfo();
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -1025,7 +1029,9 @@ catch (ApiException e)
 # **UpdatePrizePromotion**
 > WTPrizePromotion UpdatePrizePromotion (string promotionID, WTPrizePromotionUpdateParams wTPrizePromotionUpdateParams)
 
-Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
+Update a prize-game promotion
+
+Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
 
 ### Example
 ```csharp
@@ -1058,7 +1064,7 @@ namespace Example
 
             try
             {
-                // Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
+                // Update a prize-game promotion
                 WTPrizePromotion result = apiInstance.UpdatePrizePromotion(promotionID, wTPrizePromotionUpdateParams);
                 Debug.WriteLine(result);
             }
@@ -1079,7 +1085,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Update a prize-game promotion Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules \"last updated\" date.
+    // Update a prize-game promotion
     ApiResponse<WTPrizePromotion> response = apiInstance.UpdatePrizePromotionWithHttpInfo(promotionID, wTPrizePromotionUpdateParams);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

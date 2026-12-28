@@ -19,13 +19,13 @@ All URIs are relative to *https://api.wall.et*
 | [**FetchGuestAvailableCredit**](InteractionsApi.md#fetchguestavailablecredit) | **POST** /wallet/payments/availableCredit | The guest&#39;s store credit available at checkout (KAN-1575) |
 | [**FetchGuestOrder**](InteractionsApi.md#fetchguestorder) | **GET** /wallet/payments/order/{id} | Fetch a guest order receipt (KAN-802) |
 | [**FetchMemberInformation**](InteractionsApi.md#fetchmemberinformation) | **GET** /wallet/member | Get member information |
-| [**FetchPrizeGameStates**](InteractionsApi.md#fetchprizegamestates) | **GET** /wallet/prizeGame/states | Check the state of prize games a guest&#39;s device remembers Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \&quot;PP\&quot; game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \&quot;ended\&quot;. This is a status check: it records no page view. |
+| [**FetchPrizeGameStates**](InteractionsApi.md#fetchprizegamestates) | **GET** /wallet/prizeGame/states | Check the state of prize games a guest&#39;s device remembers |
 | [**FetchStaticVoucherWithVoucherID**](InteractionsApi.md#fetchstaticvoucherwithvoucherid) | **GET** /wallet/staticVoucher/{voucherID} | Get static voucher |
 | [**FetchWalletPageWithToken**](InteractionsApi.md#fetchwalletpagewithtoken) | **POST** /wallet/page/token | Get page (token-scoped) |
 | [**FetchWalletPaymentObjectsWithToken**](InteractionsApi.md#fetchwalletpaymentobjectswithtoken) | **POST** /wallet/paymentObject/token | Get payment objects (token-scoped) |
 | [**FindByVanityHandle**](InteractionsApi.md#findbyvanityhandle) | **GET** /wallet/vanityHandle/{handle} | Get vanity handle |
 | [**IdentifyItem**](InteractionsApi.md#identifyitem) | **GET** /wallet/item/identify/{itemID} | Identify item |
-| [**PlayPrizeGame**](InteractionsApi.md#playprizegame) | **POST** /wallet/prizeGame/play | Play a prize game Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest&#39;s My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free). |
+| [**PlayPrizeGame**](InteractionsApi.md#playprizegame) | **POST** /wallet/prizeGame/play | Play a prize game |
 | [**PriceGuestCart**](InteractionsApi.md#priceguestcart) | **POST** /wallet/cart/price | Price a guest&#39;s cart |
 | [**ReleaseGuestCheckout**](InteractionsApi.md#releaseguestcheckout) | **POST** /wallet/payments/releaseCheckout | Close an unpaid guest checkout (KAN-1575) |
 | [**RequestMerchantURLRedirect**](InteractionsApi.md#requestmerchanturlredirect) | **POST** /wallet/merchantURL/{itemID} | Request Merchant URL |
@@ -1478,7 +1478,9 @@ catch (ApiException e)
 # **FetchPrizeGameStates**
 > List&lt;WTPrizeGameStateEntry&gt; FetchPrizeGameStates (string ids)
 
-Check the state of prize games a guest's device remembers Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \"PP\" game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \"ended\". This is a status check: it records no page view.
+Check the state of prize games a guest's device remembers
+
+Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \"PP\" game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \"ended\". This is a status check: it records no page view.
 
 ### Example
 ```csharp
@@ -1505,7 +1507,7 @@ namespace Example
 
             try
             {
-                // Check the state of prize games a guest's device remembers Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \"PP\" game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \"ended\". This is a status check: it records no page view.
+                // Check the state of prize games a guest's device remembers
                 List<WTPrizeGameStateEntry> result = apiInstance.FetchPrizeGameStates(ids);
                 Debug.WriteLine(result);
             }
@@ -1526,7 +1528,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Check the state of prize games a guest's device remembers Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant ended early. Takes up to 10 \"PP\" game ids, comma-separated; anything else is ignored. A game that no longer exists reads as \"ended\". This is a status check: it records no page view.
+    // Check the state of prize games a guest's device remembers
     ApiResponse<List<WTPrizeGameStateEntry>> response = apiInstance.FetchPrizeGameStatesWithHttpInfo(ids);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -2059,7 +2061,9 @@ No authorization required
 # **PlayPrizeGame**
 > WTPrizeGamePlayResult PlayPrizeGame (WTPrizeGamePlayRequest wTPrizeGamePlayRequest)
 
-Play a prize game Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest's My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free).
+Play a prize game
+
+Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest's My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free).
 
 ### Example
 ```csharp
@@ -2086,7 +2090,7 @@ namespace Example
 
             try
             {
-                // Play a prize game Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest's My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free).
+                // Play a prize game
                 WTPrizeGamePlayResult result = apiInstance.PlayPrizeGame(wTPrizeGamePlayRequest);
                 Debug.WriteLine(result);
             }
@@ -2107,7 +2111,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Play a prize game Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the audited play with its odds snapshot, and on a win issues the prize into the guest's My Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified phone token; carries NO payment surface of any kind (plays are always free).
+    // Play a prize game
     ApiResponse<WTPrizeGamePlayResult> response = apiInstance.PlayPrizeGameWithHttpInfo(wTPrizeGamePlayRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

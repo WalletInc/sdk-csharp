@@ -4,19 +4,21 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
-| [**ClaimGift**](GiftCardsApi.md#claimgift) | **POST** /giftcards/{giftID}/claim | Claim a gifted card or certificate Claims a gift into the recipient&#39;s wallet (guest-to-guest). For a certificate with the gift-redemption requirement, the claimer must be someone other than the purchaser. |
-| [**CreateCertificateDeal**](GiftCardsApi.md#createcertificatedeal) | **POST** /giftcards/deals | Create a gift-certificate deal (draft) Creates the discounted \&quot;deal\&quot; template (product/service entitlement, retail + sale price, quantity, validity) as a DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect. |
+| [**ClaimGift**](GiftCardsApi.md#claimgift) | **POST** /giftcards/{giftID}/claim | Claim a gifted card or certificate |
+| [**CreateCertificateDeal**](GiftCardsApi.md#createcertificatedeal) | **POST** /giftcards/deals | Create a gift-certificate deal (draft) |
 | [**FetchCertificateDeal**](GiftCardsApi.md#fetchcertificatedeal) | **GET** /giftcards/deals/{dealID} | Fetch a certificate deal by id |
 | [**FetchGift**](GiftCardsApi.md#fetchgift) | **GET** /giftcards/{giftID} | Fetch a gift card or certificate by id |
-| [**PublishCertificateDeal**](GiftCardsApi.md#publishcertificatedeal) | **POST** /giftcards/deals/{dealID}/publish | Publish a certificate deal (put it on sale) Flips a draft deal live so guests can buy certificates from it. Requires the merchant&#39;s Stripe Connect account to be active (charges enabled), since a purchase is a direct charge to that account. |
-| [**PurchaseCertificateFromDeal**](GiftCardsApi.md#purchasecertificatefromdeal) | **POST** /giftcards/deals/{dealID}/purchase | Purchase a certificate from a deal Runs the (mock) Connect direct charge of the deal&#39;s discounted sale price to the merchant, then mints a single-use certificate from the deal. Optionally gifts it to a recipient. |
-| [**PurchaseGiftCard**](GiftCardsApi.md#purchasegiftcard) | **POST** /giftcards/purchase | Purchase a gift card Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally gifts it to a recipient. Requires the merchant&#39;s Stripe Connect account to be active (charges enabled). |
+| [**PublishCertificateDeal**](GiftCardsApi.md#publishcertificatedeal) | **POST** /giftcards/deals/{dealID}/publish | Publish a certificate deal (put it on sale) |
+| [**PurchaseCertificateFromDeal**](GiftCardsApi.md#purchasecertificatefromdeal) | **POST** /giftcards/deals/{dealID}/purchase | Purchase a certificate from a deal |
+| [**PurchaseGiftCard**](GiftCardsApi.md#purchasegiftcard) | **POST** /giftcards/purchase | Purchase a gift card |
 
 <a id="claimgift"></a>
 # **ClaimGift**
 > Object ClaimGift (string giftID, WTGiftClaimRequest wTGiftClaimRequest)
 
-Claim a gifted card or certificate Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption requirement, the claimer must be someone other than the purchaser.
+Claim a gifted card or certificate
+
+Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption requirement, the claimer must be someone other than the purchaser.
 
 ### Example
 ```csharp
@@ -49,7 +51,7 @@ namespace Example
 
             try
             {
-                // Claim a gifted card or certificate Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption requirement, the claimer must be someone other than the purchaser.
+                // Claim a gifted card or certificate
                 Object result = apiInstance.ClaimGift(giftID, wTGiftClaimRequest);
                 Debug.WriteLine(result);
             }
@@ -70,7 +72,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Claim a gifted card or certificate Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption requirement, the claimer must be someone other than the purchaser.
+    // Claim a gifted card or certificate
     ApiResponse<Object> response = apiInstance.ClaimGiftWithHttpInfo(giftID, wTGiftClaimRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -119,7 +121,9 @@ catch (ApiException e)
 # **CreateCertificateDeal**
 > Object CreateCertificateDeal (WTCertificateDealCreateRequest wTCertificateDealCreateRequest)
 
-Create a gift-certificate deal (draft) Creates the discounted \"deal\" template (product/service entitlement, retail + sale price, quantity, validity) as a DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
+Create a gift-certificate deal (draft)
+
+Creates the discounted \"deal\" template (product/service entitlement, retail + sale price, quantity, validity) as a DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
 
 ### Example
 ```csharp
@@ -151,7 +155,7 @@ namespace Example
 
             try
             {
-                // Create a gift-certificate deal (draft) Creates the discounted \"deal\" template (product/service entitlement, retail + sale price, quantity, validity) as a DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
+                // Create a gift-certificate deal (draft)
                 Object result = apiInstance.CreateCertificateDeal(wTCertificateDealCreateRequest);
                 Debug.WriteLine(result);
             }
@@ -172,7 +176,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Create a gift-certificate deal (draft) Creates the discounted \"deal\" template (product/service entitlement, retail + sale price, quantity, validity) as a DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
+    // Create a gift-certificate deal (draft)
     ApiResponse<Object> response = apiInstance.CreateCertificateDealWithHttpInfo(wTCertificateDealCreateRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -422,7 +426,9 @@ catch (ApiException e)
 # **PublishCertificateDeal**
 > Object PublishCertificateDeal (string dealID)
 
-Publish a certificate deal (put it on sale) Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to be active (charges enabled), since a purchase is a direct charge to that account.
+Publish a certificate deal (put it on sale)
+
+Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to be active (charges enabled), since a purchase is a direct charge to that account.
 
 ### Example
 ```csharp
@@ -454,7 +460,7 @@ namespace Example
 
             try
             {
-                // Publish a certificate deal (put it on sale) Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to be active (charges enabled), since a purchase is a direct charge to that account.
+                // Publish a certificate deal (put it on sale)
                 Object result = apiInstance.PublishCertificateDeal(dealID);
                 Debug.WriteLine(result);
             }
@@ -475,7 +481,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Publish a certificate deal (put it on sale) Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to be active (charges enabled), since a purchase is a direct charge to that account.
+    // Publish a certificate deal (put it on sale)
     ApiResponse<Object> response = apiInstance.PublishCertificateDealWithHttpInfo(dealID);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -523,7 +529,9 @@ catch (ApiException e)
 # **PurchaseCertificateFromDeal**
 > Object PurchaseCertificateFromDeal (string dealID, WTCertificatePurchaseRequest wTCertificatePurchaseRequest)
 
-Purchase a certificate from a deal Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a single-use certificate from the deal. Optionally gifts it to a recipient.
+Purchase a certificate from a deal
+
+Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a single-use certificate from the deal. Optionally gifts it to a recipient.
 
 ### Example
 ```csharp
@@ -556,7 +564,7 @@ namespace Example
 
             try
             {
-                // Purchase a certificate from a deal Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a single-use certificate from the deal. Optionally gifts it to a recipient.
+                // Purchase a certificate from a deal
                 Object result = apiInstance.PurchaseCertificateFromDeal(dealID, wTCertificatePurchaseRequest);
                 Debug.WriteLine(result);
             }
@@ -577,7 +585,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Purchase a certificate from a deal Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a single-use certificate from the deal. Optionally gifts it to a recipient.
+    // Purchase a certificate from a deal
     ApiResponse<Object> response = apiInstance.PurchaseCertificateFromDealWithHttpInfo(dealID, wTCertificatePurchaseRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -626,7 +634,9 @@ catch (ApiException e)
 # **PurchaseGiftCard**
 > Object PurchaseGiftCard (WTGiftCardPurchaseRequest wTGiftCardPurchaseRequest)
 
-Purchase a gift card Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
+Purchase a gift card
+
+Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
 
 ### Example
 ```csharp
@@ -658,7 +668,7 @@ namespace Example
 
             try
             {
-                // Purchase a gift card Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
+                // Purchase a gift card
                 Object result = apiInstance.PurchaseGiftCard(wTGiftCardPurchaseRequest);
                 Debug.WriteLine(result);
             }
@@ -679,7 +689,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Purchase a gift card Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
+    // Purchase a gift card
     ApiResponse<Object> response = apiInstance.PurchaseGiftCardWithHttpInfo(wTGiftCardPurchaseRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

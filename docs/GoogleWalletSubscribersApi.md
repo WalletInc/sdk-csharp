@@ -4,14 +4,16 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
-| [**FetchGoogleWalletSubscriberActivity**](GoogleWalletSubscribersApi.md#fetchgooglewalletsubscriberactivity) | **GET** /google/wallet/pass/subscriber/activity/{subscriptionID} | Get subscriber activity Scoped to the caller&#39;s merchant: the subscription must belong to them (tightening the Apple sibling, which does not re-check ownership on this route). |
+| [**FetchGoogleWalletSubscriberActivity**](GoogleWalletSubscribersApi.md#fetchgooglewalletsubscriberactivity) | **GET** /google/wallet/pass/subscriber/activity/{subscriptionID} | Get subscriber activity |
 | [**FetchGoogleWalletSubscribers**](GoogleWalletSubscribersApi.md#fetchgooglewalletsubscribers) | **GET** /google/wallet/pass/subscribers/all | Get all subscribers |
 
 <a id="fetchgooglewalletsubscriberactivity"></a>
 # **FetchGoogleWalletSubscriberActivity**
 > List&lt;Object&gt; FetchGoogleWalletSubscriberActivity (string subscriptionID)
 
-Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple sibling, which does not re-check ownership on this route).
+Get subscriber activity
+
+Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple sibling, which does not re-check ownership on this route).
 
 ### Example
 ```csharp
@@ -43,7 +45,7 @@ namespace Example
 
             try
             {
-                // Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple sibling, which does not re-check ownership on this route).
+                // Get subscriber activity
                 List<Object> result = apiInstance.FetchGoogleWalletSubscriberActivity(subscriptionID);
                 Debug.WriteLine(result);
             }
@@ -64,7 +66,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple sibling, which does not re-check ownership on this route).
+    // Get subscriber activity
     ApiResponse<List<Object>> response = apiInstance.FetchGoogleWalletSubscriberActivityWithHttpInfo(subscriptionID);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

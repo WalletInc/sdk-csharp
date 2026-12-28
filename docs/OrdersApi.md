@@ -4,17 +4,19 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
-| [**FetchOrder**](OrdersApi.md#fetchorder) | **GET** /orders/{orderId} | Fetch one of the authenticated merchant&#39;s orders by id Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side). |
+| [**FetchOrder**](OrdersApi.md#fetchorder) | **GET** /orders/{orderId} | Fetch one of the authenticated merchant&#39;s orders by id |
 | [**FetchOrderingSettings**](OrdersApi.md#fetchorderingsettings) | **GET** /ordering/settings | Get ordering settings |
-| [**ListOrders**](OrdersApi.md#listorders) | **GET** /orders | List the authenticated merchant&#39;s orders Newest first, each hydrated with its line items. Read-only receipts/status for Flow B. |
-| [**RedactOrderDonorNote**](OrdersApi.md#redactorderdonornote) | **POST** /orders/{orderId}/donor-note/redact | Redact (soft-delete) the donor note on one of the authenticated merchant&#39;s orders KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no \&quot;[redacted]\&quot; placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op). 403-family error if the order belongs to another merchant (ownership is asserted server-side). |
+| [**ListOrders**](OrdersApi.md#listorders) | **GET** /orders | List the authenticated merchant&#39;s orders |
+| [**RedactOrderDonorNote**](OrdersApi.md#redactorderdonornote) | **POST** /orders/{orderId}/donor-note/redact | Redact (soft-delete) the donor note on one of the authenticated merchant&#39;s orders |
 | [**UpdateOrderingSettings**](OrdersApi.md#updateorderingsettings) | **PUT** /ordering/settings | Update ordering settings |
 
 <a id="fetchorder"></a>
 # **FetchOrder**
 > WTOrder FetchOrder (string orderId)
 
-Fetch one of the authenticated merchant's orders by id Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+Fetch one of the authenticated merchant's orders by id
+
+Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
 
 ### Example
 ```csharp
@@ -46,7 +48,7 @@ namespace Example
 
             try
             {
-                // Fetch one of the authenticated merchant's orders by id Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+                // Fetch one of the authenticated merchant's orders by id
                 WTOrder result = apiInstance.FetchOrder(orderId);
                 Debug.WriteLine(result);
             }
@@ -67,7 +69,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Fetch one of the authenticated merchant's orders by id Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents, amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+    // Fetch one of the authenticated merchant's orders by id
     ApiResponse<WTOrder> response = apiInstance.FetchOrderWithHttpInfo(orderId);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -211,7 +213,9 @@ This endpoint does not need any parameter.
 # **ListOrders**
 > List&lt;WTOrder&gt; ListOrders (string? venueID = null)
 
-List the authenticated merchant's orders Newest first, each hydrated with its line items. Read-only receipts/status for Flow B.
+List the authenticated merchant's orders
+
+Newest first, each hydrated with its line items. Read-only receipts/status for Flow B.
 
 ### Example
 ```csharp
@@ -243,7 +247,7 @@ namespace Example
 
             try
             {
-                // List the authenticated merchant's orders Newest first, each hydrated with its line items. Read-only receipts/status for Flow B.
+                // List the authenticated merchant's orders
                 List<WTOrder> result = apiInstance.ListOrders(venueID);
                 Debug.WriteLine(result);
             }
@@ -264,7 +268,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // List the authenticated merchant's orders Newest first, each hydrated with its line items. Read-only receipts/status for Flow B.
+    // List the authenticated merchant's orders
     ApiResponse<List<WTOrder>> response = apiInstance.ListOrdersWithHttpInfo(venueID);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -312,7 +316,9 @@ catch (ApiException e)
 # **RedactOrderDonorNote**
 > WTOrder RedactOrderDonorNote (string orderId)
 
-Redact (soft-delete) the donor note on one of the authenticated merchant's orders KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no \"[redacted]\" placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+Redact (soft-delete) the donor note on one of the authenticated merchant's orders
+
+KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no \"[redacted]\" placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
 
 ### Example
 ```csharp
@@ -344,7 +350,7 @@ namespace Example
 
             try
             {
-                // Redact (soft-delete) the donor note on one of the authenticated merchant's orders KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no \"[redacted]\" placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+                // Redact (soft-delete) the donor note on one of the authenticated merchant's orders
                 WTOrder result = apiInstance.RedactOrderDonorNote(orderId);
                 Debug.WriteLine(result);
             }
@@ -365,7 +371,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Redact (soft-delete) the donor note on one of the authenticated merchant's orders KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no \"[redacted]\" placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op). 403-family error if the order belongs to another merchant (ownership is asserted server-side).
+    // Redact (soft-delete) the donor note on one of the authenticated merchant's orders
     ApiResponse<WTOrder> response = apiInstance.RedactOrderDonorNoteWithHttpInfo(orderId);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

@@ -4,14 +4,16 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
-| [**FetchAppleWalletSubscriberActivity**](AppleWalletSubscribersApi.md#fetchapplewalletsubscriberactivity) | **GET** /v2/apple/wallet/pass/subscriber/activity/{subscriptionID} | Get subscriber activity Scoped to the caller&#39;s merchant: the subscription must belong to them. |
+| [**FetchAppleWalletSubscriberActivity**](AppleWalletSubscribersApi.md#fetchapplewalletsubscriberactivity) | **GET** /v2/apple/wallet/pass/subscriber/activity/{subscriptionID} | Get subscriber activity |
 | [**FetchAppleWalletSubscribers**](AppleWalletSubscribersApi.md#fetchapplewalletsubscribers) | **GET** /v2/apple/wallet/pass/subscribers/all | Get all subscribers |
 
 <a id="fetchapplewalletsubscriberactivity"></a>
 # **FetchAppleWalletSubscriberActivity**
 > List&lt;Object&gt; FetchAppleWalletSubscriberActivity (string subscriptionID)
 
-Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them.
+Get subscriber activity
+
+Scoped to the caller's merchant: the subscription must belong to them.
 
 ### Example
 ```csharp
@@ -43,7 +45,7 @@ namespace Example
 
             try
             {
-                // Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them.
+                // Get subscriber activity
                 List<Object> result = apiInstance.FetchAppleWalletSubscriberActivity(subscriptionID);
                 Debug.WriteLine(result);
             }
@@ -64,7 +66,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Get subscriber activity Scoped to the caller's merchant: the subscription must belong to them.
+    // Get subscriber activity
     ApiResponse<List<Object>> response = apiInstance.FetchAppleWalletSubscriberActivityWithHttpInfo(subscriptionID);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

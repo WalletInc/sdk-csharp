@@ -4,15 +4,17 @@ All URIs are relative to *https://api.wall.et*
 
 | Method | HTTP request | Description |
 |--------|--------------|-------------|
-| [**CreateConnectOnboardingLink**](StripeConnectApi.md#createconnectonboardinglink) | **POST** /v2/connect/account/onboarding-link | Create a Stripe Connect onboarding link Creates the merchant&#39;s STANDARD connected account on first call (pass-through model; the merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use, expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a fund-moving write; 403 when the merchant&#39;s plan does not include Connect ecommerce. |
-| [**FetchConnectAccountStatus**](StripeConnectApi.md#fetchconnectaccountstatus) | **GET** /v2/connect/account | Get Stripe Connect account status Observability for Flow B ecommerce: the connected-account id and capability flags for the authenticated merchant, plus the derived onboarding status and the server-side ecommerce eligibility flag. Returns the defined not-started shape (accountId null) rather than 404 when onboarding has not begun. |
-| [**FetchConnectPaymentsSummary**](StripeConnectApi.md#fetchconnectpaymentssummary) | **GET** /v2/connect/payments-summary | Get a read-only Connect payments summary Balances, recent payouts, and recent charges (up to 10 each) for the merchant&#39;s connected account, in Stripe minor units with currency codes. Read-only observability; Wallet is not in the Flow B money path. |
+| [**CreateConnectOnboardingLink**](StripeConnectApi.md#createconnectonboardinglink) | **POST** /v2/connect/account/onboarding-link | Create a Stripe Connect onboarding link |
+| [**FetchConnectAccountStatus**](StripeConnectApi.md#fetchconnectaccountstatus) | **GET** /v2/connect/account | Get Stripe Connect account status |
+| [**FetchConnectPaymentsSummary**](StripeConnectApi.md#fetchconnectpaymentssummary) | **GET** /v2/connect/payments-summary | Get a read-only Connect payments summary |
 
 <a id="createconnectonboardinglink"></a>
 # **CreateConnectOnboardingLink**
 > WTConnectOnboardingLinkResponse CreateConnectOnboardingLink (WTConnectOnboardingLinkRequest wTConnectOnboardingLinkRequest)
 
-Create a Stripe Connect onboarding link Creates the merchant's STANDARD connected account on first call (pass-through model; the merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use, expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
+Create a Stripe Connect onboarding link
+
+Creates the merchant's STANDARD connected account on first call (pass-through model; the merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use, expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
 
 ### Example
 ```csharp
@@ -44,7 +46,7 @@ namespace Example
 
             try
             {
-                // Create a Stripe Connect onboarding link Creates the merchant's STANDARD connected account on first call (pass-through model; the merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use, expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
+                // Create a Stripe Connect onboarding link
                 WTConnectOnboardingLinkResponse result = apiInstance.CreateConnectOnboardingLink(wTConnectOnboardingLinkRequest);
                 Debug.WriteLine(result);
             }
@@ -65,7 +67,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Create a Stripe Connect onboarding link Creates the merchant's STANDARD connected account on first call (pass-through model; the merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use, expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
+    // Create a Stripe Connect onboarding link
     ApiResponse<WTConnectOnboardingLinkResponse> response = apiInstance.CreateConnectOnboardingLinkWithHttpInfo(wTConnectOnboardingLinkRequest);
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -113,7 +115,9 @@ catch (ApiException e)
 # **FetchConnectAccountStatus**
 > WTConnectAccountStatus FetchConnectAccountStatus ()
 
-Get Stripe Connect account status Observability for Flow B ecommerce: the connected-account id and capability flags for the authenticated merchant, plus the derived onboarding status and the server-side ecommerce eligibility flag. Returns the defined not-started shape (accountId null) rather than 404 when onboarding has not begun.
+Get Stripe Connect account status
+
+Observability for Flow B ecommerce: the connected-account id and capability flags for the authenticated merchant, plus the derived onboarding status and the server-side ecommerce eligibility flag. Returns the defined not-started shape (accountId null) rather than 404 when onboarding has not begun.
 
 ### Example
 ```csharp
@@ -144,7 +148,7 @@ namespace Example
 
             try
             {
-                // Get Stripe Connect account status Observability for Flow B ecommerce: the connected-account id and capability flags for the authenticated merchant, plus the derived onboarding status and the server-side ecommerce eligibility flag. Returns the defined not-started shape (accountId null) rather than 404 when onboarding has not begun.
+                // Get Stripe Connect account status
                 WTConnectAccountStatus result = apiInstance.FetchConnectAccountStatus();
                 Debug.WriteLine(result);
             }
@@ -165,7 +169,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Get Stripe Connect account status Observability for Flow B ecommerce: the connected-account id and capability flags for the authenticated merchant, plus the derived onboarding status and the server-side ecommerce eligibility flag. Returns the defined not-started shape (accountId null) rather than 404 when onboarding has not begun.
+    // Get Stripe Connect account status
     ApiResponse<WTConnectAccountStatus> response = apiInstance.FetchConnectAccountStatusWithHttpInfo();
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);
@@ -209,7 +213,9 @@ This endpoint does not need any parameter.
 # **FetchConnectPaymentsSummary**
 > WTConnectPaymentsSummary FetchConnectPaymentsSummary ()
 
-Get a read-only Connect payments summary Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected account, in Stripe minor units with currency codes. Read-only observability; Wallet is not in the Flow B money path.
+Get a read-only Connect payments summary
+
+Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected account, in Stripe minor units with currency codes. Read-only observability; Wallet is not in the Flow B money path.
 
 ### Example
 ```csharp
@@ -240,7 +246,7 @@ namespace Example
 
             try
             {
-                // Get a read-only Connect payments summary Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected account, in Stripe minor units with currency codes. Read-only observability; Wallet is not in the Flow B money path.
+                // Get a read-only Connect payments summary
                 WTConnectPaymentsSummary result = apiInstance.FetchConnectPaymentsSummary();
                 Debug.WriteLine(result);
             }
@@ -261,7 +267,7 @@ This returns an ApiResponse object which contains the response data, status code
 ```csharp
 try
 {
-    // Get a read-only Connect payments summary Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected account, in Stripe minor units with currency codes. Read-only observability; Wallet is not in the Flow B money path.
+    // Get a read-only Connect payments summary
     ApiResponse<WTConnectPaymentsSummary> response = apiInstance.FetchConnectPaymentsSummaryWithHttpInfo();
     Debug.Write("Status Code: " + response.StatusCode);
     Debug.Write("Response Headers: " + response.Headers);

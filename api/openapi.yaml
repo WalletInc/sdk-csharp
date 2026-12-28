@@ -6,11 +6,11 @@ info:
   description: |-
     Wallet Inc. API reference.
 
-    **Spec version 2.77.4**, built 2026-12-28T00:05:09.693Z
+    **Spec version 2.77.5**, built 2026-12-28T01:17:20.196Z
   license:
     name: https://wallet.law
   title: wallet-api
-  version: 2.77.4
+  version: 2.77.5
 servers:
 - description: Production API
   url: https://api.wall.et
@@ -91,6 +91,8 @@ paths:
       - Apple Wallet Subscribers
   /v2/apple/wallet/pass/subscriber/activity/{subscriptionID}:
     get:
+      description: "Scoped to the caller's merchant: the subscription must belong\
+        \ to them."
       operationId: fetchAppleWalletSubscriberActivity
       parameters:
       - explode: false
@@ -151,9 +153,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Get subscriber activity
-        Scoped to the caller's merchant: the subscription must belong to them.
+      summary: Get subscriber activity
       tags:
       - Apple Wallet Subscribers
   /v2/a2p/application:
@@ -2375,6 +2375,11 @@ paths:
       - Billing & Payments
   /v2/billing/financing/soft-pull:
     post:
+      description: |-
+        Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the
+        check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is
+        captured server-side from the request; the inquiry is refused when it cannot be captured.
+        Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
       operationId: runFinancingSoftPull
       parameters: []
       requestBody:
@@ -2432,12 +2437,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau)
-        Consumer-initiated FCRA permissible purpose: the authenticated user explicitly authorizes the
-        check (disclosure text is submitted verbatim and persisted as evidence). The consent IP is
-        captured server-side from the request; the inquiry is refused when it cannot be captured.
-        Fails fast until LeadFi credentials are provisioned (go-live gated on counsel sign-off).
+      summary: "Run a consumer-authorized financing soft credit inquiry (LeadFi, tri-bureau)"
       tags:
       - Billing & Payments
   /v2/billing/products/addOns:
@@ -2743,6 +2743,11 @@ paths:
       - Billing & Payments
   /v2/connect/account:
     get:
+      description: |-
+        Observability for Flow B ecommerce: the connected-account id and capability flags for the
+        authenticated merchant, plus the derived onboarding status and the server-side ecommerce
+        eligibility flag. Returns the defined not-started shape (accountId null) rather than 404
+        when onboarding has not begun.
       operationId: fetchConnectAccountStatus
       parameters: []
       responses:
@@ -2794,16 +2799,16 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Get Stripe Connect account status
-        Observability for Flow B ecommerce: the connected-account id and capability flags for the
-        authenticated merchant, plus the derived onboarding status and the server-side ecommerce
-        eligibility flag. Returns the defined not-started shape (accountId null) rather than 404
-        when onboarding has not begun.
+      summary: Get Stripe Connect account status
       tags:
       - Stripe Connect
   /v2/connect/account/onboarding-link:
     post:
+      description: |-
+        Creates the merchant's STANDARD connected account on first call (pass-through model; the
+        merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use,
+        expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a
+        fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
       operationId: createConnectOnboardingLink
       parameters: []
       requestBody:
@@ -2861,16 +2866,15 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Create a Stripe Connect onboarding link
-        Creates the merchant's STANDARD connected account on first call (pass-through model; the
-        merchant owns their Stripe relationship) and returns a hosted onboarding link (single-use,
-        expiring). returnUrl/refreshUrl are validated against the origin allowlist. Not a
-        fund-moving write; 403 when the merchant's plan does not include Connect ecommerce.
+      summary: Create a Stripe Connect onboarding link
       tags:
       - Stripe Connect
   /v2/connect/payments-summary:
     get:
+      description: |-
+        Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected
+        account, in Stripe minor units with currency codes. Read-only observability; Wallet is not
+        in the Flow B money path.
       operationId: fetchConnectPaymentsSummary
       parameters: []
       responses:
@@ -2922,11 +2926,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Get a read-only Connect payments summary
-        Balances, recent payouts, and recent charges (up to 10 each) for the merchant's connected
-        account, in Stripe minor units with currency codes. Read-only observability; Wallet is not
-        in the Flow B money path.
+      summary: Get a read-only Connect payments summary
       tags:
       - Stripe Connect
   /employee/walletConfiguration/customDomain:
@@ -3165,6 +3165,10 @@ paths:
       - Wallet Configuration
   /customer/chatIdentity/{chatUserID}:
     get:
+      description: |-
+        Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that
+        POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest
+        phone number is resolved server-side and never travels to the chat processor.
       operationId: fetchCustomerByChatIdentity
       parameters:
       - explode: false
@@ -3243,11 +3247,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Resolve a chat identity to its customer
-        Resolves an opaque chatUserID (a CustomerChatIdentity id) to the same customer payload that
-        POST /v2/customer/search/phoneNumber returns, scoped to the operator's own merchant. The guest
-        phone number is resolved server-side and never travels to the chat processor.
+      summary: Resolve a chat identity to its customer
       tags:
       - Customer
   /v2/customer/vouchers/all:
@@ -5020,8 +5020,8 @@ paths:
                     description: Description about the API Key
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:14.802Z
-                    updatedAt: 2026-12-28T00:03:14.802Z
+                    createdAt: 2026-12-28T01:15:09.207Z
+                    updatedAt: 2026-12-28T01:15:09.207Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTEmployeeAPIKey"
@@ -14276,6 +14276,8 @@ paths:
       - News
   /orders:
     get:
+      description: "Newest first, each hydrated with its line items. Read-only receipts/status\
+        \ for Flow B."
       operationId: listOrders
       parameters:
       - description: "Only the orders of this Dining outlet (DI...) or Lounge (LO...),\
@@ -14339,13 +14341,15 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        List the authenticated merchant's orders
-        Newest first, each hydrated with its line items. Read-only receipts/status for Flow B.
+      summary: List the authenticated merchant's orders
       tags:
       - Orders
   /orders/{orderId}:
     get:
+      description: |-
+        Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents,
+        amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted
+        server-side).
       operationId: fetchOrder
       parameters:
       - explode: false
@@ -14404,15 +14408,16 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Fetch one of the authenticated merchant's orders by id
-        Returns the order with its line items and, for a guest checkout, how it was paid (creditAppliedCents,
-        amountChargedCents). 403-family error if the order belongs to another merchant (ownership is asserted
-        server-side).
+      summary: Fetch one of the authenticated merchant's orders by id
       tags:
       - Orders
   /orders/{orderId}/donor-note/redact:
     post:
+      description: |-
+        KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original
+        text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no "[redacted]"
+        placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op).
+        403-family error if the order belongs to another merchant (ownership is asserted server-side).
       operationId: redactOrderDonorNote
       parameters:
       - explode: false
@@ -14471,12 +14476,8 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Redact (soft-delete) the donor note on one of the authenticated merchant's orders
-        KAN-862 takedown path: hides a guest-supplied tip / donation note from every surface. The original
-        text is RETAINED server-side (soft-delete) for a possible exposure / legal review; no "[redacted]"
-        placeholder is shown. Idempotent (an order with no note, or an already-redacted note, is a no-op).
-        403-family error if the order belongs to another merchant (ownership is asserted server-side).
+      summary: Redact (soft-delete) the donor note on one of the authenticated merchant's
+        orders
       tags:
       - Orders
   /ordering/settings:
@@ -15460,6 +15461,11 @@ paths:
       - Performances
   /v2/performances/reach/all:
     get:
+      description: |-
+        Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid
+        splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort
+        is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued
+        (createdAt), and the later stages count how far those tickets got, regardless of when.
       operationId: fetchTicketReachStatsAll
       parameters:
       - explode: true
@@ -15527,16 +15533,15 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Ticket reach funnel across all of the merchant's performances
-        Merchant-wide ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid
-        splits, for the Dashboard Customer tab and the View Analytics > Customers > Tickets page. Cohort
-        is keyed on issue date: the optional startDate/endDate filter tickets by when they were issued
-        (createdAt), and the later stages count how far those tickets got, regardless of when.
+      summary: Ticket reach funnel across all of the merchant's performances
       tags:
       - Performances
   /v2/performances/{id}/reach:
     get:
+      description: |-
+        Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid
+        splits, for the /tickets "Show Analytics" slide-open. Optional startDate/endDate key the cohort
+        on issue date (createdAt); omit them for the performance's all-time funnel.
       operationId: fetchTicketReachStatsForPerformance
       parameters:
       - explode: false
@@ -15611,11 +15616,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Ticket reach funnel for a single performance
-        Per-performance ticket lifecycle funnel (Issued -> Claimed -> Redeemed) with seats and comp/paid
-        splits, for the /tickets "Show Analytics" slide-open. Optional startDate/endDate key the cohort
-        on issue date (createdAt); omit them for the performance's all-time funnel.
+      summary: Ticket reach funnel for a single performance
       tags:
       - Performances
   /v2/performances/tickets/all/{id}:
@@ -22953,6 +22954,9 @@ paths:
       - Google Wallet Subscribers
   /google/wallet/pass/subscriber/activity/{subscriptionID}:
     get:
+      description: |-
+        Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple
+        sibling, which does not re-check ownership on this route).
       operationId: fetchGoogleWalletSubscriberActivity
       parameters:
       - explode: false
@@ -23013,10 +23017,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Get subscriber activity
-        Scoped to the caller's merchant: the subscription must belong to them (tightening the Apple
-        sibling, which does not re-check ownership on this route).
+      summary: Get subscriber activity
       tags:
       - Google Wallet Subscribers
   /v2/interop/openai/assistant/all:
@@ -26037,8 +26038,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-28T00:03:18.960Z
-                    updatedAt: 2026-12-28T00:03:18.960Z
+                    createdAt: 2026-12-28T01:15:13.413Z
+                    updatedAt: 2026-12-28T01:15:13.413Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26112,8 +26113,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-28T00:03:18.921Z
-                    updatedAt: 2026-12-28T00:03:18.921Z
+                    createdAt: 2026-12-28T01:15:13.377Z
+                    updatedAt: 2026-12-28T01:15:13.377Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26187,8 +26188,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-28T00:03:18.964Z
-                    updatedAt: 2026-12-28T00:03:18.964Z
+                    createdAt: 2026-12-28T01:15:13.417Z
+                    updatedAt: 2026-12-28T01:15:13.417Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26268,8 +26269,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-28T00:03:18.946Z
-                    updatedAt: 2026-12-28T00:03:18.946Z
+                    createdAt: 2026-12-28T01:15:13.400Z
+                    updatedAt: 2026-12-28T01:15:13.400Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26369,8 +26370,8 @@ paths:
                     tierDiscount: 25
                     tierDesignID: hd749SHJAx
                     pointsDesignID: hd749SHJAx
-                    createdAt: 2026-12-28T00:03:18.931Z
-                    updatedAt: 2026-12-28T00:03:18.931Z
+                    createdAt: 2026-12-28T01:15:13.386Z
+                    updatedAt: 2026-12-28T01:15:13.386Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTMembershipTier"
@@ -26666,8 +26667,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.067Z
-                    updatedAt: 2026-12-28T00:03:19.067Z
+                    createdAt: 2026-12-28T01:15:13.512Z
+                    updatedAt: 2026-12-28T01:15:13.512Z
                     isActive: false
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26744,8 +26745,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.017Z
-                    updatedAt: 2026-12-28T00:03:19.017Z
+                    createdAt: 2026-12-28T01:15:13.466Z
+                    updatedAt: 2026-12-28T01:15:13.466Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26822,8 +26823,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.071Z
-                    updatedAt: 2026-12-28T00:03:19.071Z
+                    createdAt: 2026-12-28T01:15:13.516Z
+                    updatedAt: 2026-12-28T01:15:13.516Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -26906,8 +26907,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.053Z
-                    updatedAt: 2026-12-28T00:03:19.053Z
+                    createdAt: 2026-12-28T01:15:13.500Z
+                    updatedAt: 2026-12-28T01:15:13.500Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -27010,8 +27011,8 @@ paths:
                     valueType: percent
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.027Z
-                    updatedAt: 2026-12-28T00:03:19.027Z
+                    createdAt: 2026-12-28T01:15:13.476Z
+                    updatedAt: 2026-12-28T01:15:13.476Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTAdvertisementCredit"
@@ -27255,8 +27256,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.197Z
-                    updatedAt: 2026-12-28T00:03:19.197Z
+                    createdAt: 2026-12-28T01:15:13.639Z
+                    updatedAt: 2026-12-28T01:15:13.639Z
                     isActive: false
                     textPlate: false
                     textPlateOpacity: 0.55
@@ -27342,8 +27343,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.147Z
-                    updatedAt: 2026-12-28T00:03:19.147Z
+                    createdAt: 2026-12-28T01:15:13.590Z
+                    updatedAt: 2026-12-28T01:15:13.590Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27430,8 +27431,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.201Z
-                    updatedAt: 2026-12-28T00:03:19.201Z
+                    createdAt: 2026-12-28T01:15:13.643Z
+                    updatedAt: 2026-12-28T01:15:13.643Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27524,8 +27525,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.184Z
-                    updatedAt: 2026-12-28T00:03:19.184Z
+                    createdAt: 2026-12-28T01:15:13.627Z
+                    updatedAt: 2026-12-28T01:15:13.627Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27638,8 +27639,8 @@ paths:
                     companyLogoURL: https://example.com/company-logo
                     employeeID: JD729Dhw3m
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.157Z
-                    updatedAt: 2026-12-28T00:03:19.157Z
+                    createdAt: 2026-12-28T01:15:13.600Z
+                    updatedAt: 2026-12-28T01:15:13.600Z
                     isActive: true
                     textPlate: true
                     textPlateOpacity: 0.55
@@ -27861,8 +27862,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.207Z
-                    updatedAt: 2026-12-28T00:03:19.207Z
+                    createdAt: 2026-12-28T01:15:13.649Z
+                    updatedAt: 2026-12-28T01:15:13.649Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -27991,8 +27992,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.275Z
-                    updatedAt: 2026-12-28T00:03:19.275Z
+                    createdAt: 2026-12-28T01:15:13.715Z
+                    updatedAt: 2026-12-28T01:15:13.715Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28207,8 +28208,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.261Z
-                    updatedAt: 2026-12-28T00:03:19.261Z
+                    createdAt: 2026-12-28T01:15:13.703Z
+                    updatedAt: 2026-12-28T01:15:13.703Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTDynamicVoucher"
@@ -28358,8 +28359,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.290Z
-                    updatedAt: 2026-12-28T00:03:19.290Z
+                    createdAt: 2026-12-28T01:15:13.729Z
+                    updatedAt: 2026-12-28T01:15:13.729Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -28482,8 +28483,8 @@ paths:
                       expired: false
                     employeeID: EMpa729Fhe
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.296Z
-                    updatedAt: 2026-12-28T00:03:19.296Z
+                    createdAt: 2026-12-28T01:15:13.734Z
+                    updatedAt: 2026-12-28T01:15:13.734Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/DynamicVoucher"
@@ -28714,6 +28715,9 @@ paths:
       - Dynamic Vouchers
   /giftcards/purchase:
     post:
+      description: |-
+        Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally
+        gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
       operationId: purchaseGiftCard
       parameters: []
       requestBody:
@@ -28770,14 +28774,14 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Purchase a gift card
-        Runs the (mock) Connect direct charge to the merchant, then issues a funded, reloadable gift card. Optionally
-        gifts it to a recipient. Requires the merchant's Stripe Connect account to be active (charges enabled).
+      summary: Purchase a gift card
       tags:
       - Gift Cards
   /giftcards/deals:
     post:
+      description: |-
+        Creates the discounted "deal" template (product/service entitlement, retail + sale price, quantity, validity) as a
+        DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
       operationId: createCertificateDeal
       parameters: []
       requestBody:
@@ -28834,14 +28838,14 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Create a gift-certificate deal (draft)
-        Creates the discounted "deal" template (product/service entitlement, retail + sale price, quantity, validity) as a
-        DRAFT. It is not purchasable until published. Authoring a draft does not require Stripe Connect.
+      summary: Create a gift-certificate deal (draft)
       tags:
       - Gift Cards
   /giftcards/deals/{dealID}/publish:
     post:
+      description: |-
+        Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to
+        be active (charges enabled), since a purchase is a direct charge to that account.
       operationId: publishCertificateDeal
       parameters:
       - explode: false
@@ -28899,14 +28903,14 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Publish a certificate deal (put it on sale)
-        Flips a draft deal live so guests can buy certificates from it. Requires the merchant's Stripe Connect account to
-        be active (charges enabled), since a purchase is a direct charge to that account.
+      summary: Publish a certificate deal (put it on sale)
       tags:
       - Gift Cards
   /giftcards/deals/{dealID}/purchase:
     post:
+      description: |-
+        Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a
+        single-use certificate from the deal. Optionally gifts it to a recipient.
       operationId: purchaseCertificateFromDeal
       parameters:
       - explode: false
@@ -28970,14 +28974,14 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Purchase a certificate from a deal
-        Runs the (mock) Connect direct charge of the deal's discounted sale price to the merchant, then mints a
-        single-use certificate from the deal. Optionally gifts it to a recipient.
+      summary: Purchase a certificate from a deal
       tags:
       - Gift Cards
   /giftcards/{giftID}/claim:
     post:
+      description: |-
+        Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption
+        requirement, the claimer must be someone other than the purchaser.
       operationId: claimGift
       parameters:
       - explode: false
@@ -29041,10 +29045,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Claim a gifted card or certificate
-        Claims a gift into the recipient's wallet (guest-to-guest). For a certificate with the gift-redemption
-        requirement, the claimer must be someone other than the purchaser.
+      summary: Claim a gifted card or certificate
       tags:
       - Gift Cards
   /giftcards/{giftID}:
@@ -29947,6 +29948,10 @@ paths:
       - Merchant Credits
   /prizePromotions/itemRules:
     get:
+      description: |-
+        The label length limit, the claim-terms length limit, and the word lists a label may not use: words that
+        read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is
+        checked against the same rules.
       operationId: fetchPrizeItemRules
       parameters: []
       responses:
@@ -29984,15 +29989,17 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        The rules a prize-game item must meet
-        The label length limit, the claim-terms length limit, and the word lists a label may not use: words that
-        read as cash or credit, and words naming alcohol, tobacco, vaping or cannabis products. Every create is
-        checked against the same rules.
+      summary: The rules a prize-game item must meet
       tags:
       - Prizes
   /v2/prizePromotions:
     post:
+      description: |-
+        Creates one instant-win promotion for the authenticated merchant. Every play wins one of its
+        items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent
+        trigger only; items are claimable things, never cash, credit, gift cards or restricted products;
+        a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York
+        registration or exclusion; minimum age 18; and one live promotion per game type.
       operationId: createPrizePromotion
       parameters: []
       requestBody:
@@ -30050,13 +30057,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Create a prize-game promotion
-        Creates one instant-win promotion for the authenticated merchant. Every play wins one of its
-        items, picked by the item odds (which add up to 100%). Guardrails enforced: purchase-independent
-        trigger only; items are claimable things, never cash, credit, gift cards or restricted products;
-        a prize pool over $500 needs the registration attestation, and over $5,000 Florida and New York
-        registration or exclusion; minimum age 18; and one live promotion per game type.
+      summary: Create a prize-game promotion
       tags:
       - Prizes
   /v2/prizePromotions/all:
@@ -30120,6 +30121,9 @@ paths:
       - Prizes
   /v2/prizePromotions/{promotionID}:
     put:
+      description: "Deactivate a promotion, bring its end date forward, or rename\
+        \ it. A rename changes only the title, is recorded with who made it and when,\
+        \ and moves the Official Rules \"last updated\" date."
       operationId: updatePrizePromotion
       parameters:
       - explode: false
@@ -30184,9 +30188,7 @@ paths:
           description: Internal Server Error
       security:
       - api_token: []
-      summary: |-
-        Update a prize-game promotion
-        Deactivate a promotion, bring its end date forward, or rename it. A rename changes only the title, is recorded with who made it and when, and moves the Official Rules "last updated" date.
+      summary: Update a prize-game promotion
       tags:
       - Prizes
   /v2/payment/staticVoucherCampaign/all:
@@ -30240,8 +30242,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.595Z
-                    updatedAt: 2026-12-28T00:03:19.595Z
+                    createdAt: 2026-12-28T01:15:13.997Z
+                    updatedAt: 2026-12-28T01:15:13.997Z
                     isActive: true
               schema:
                 items:
@@ -30337,8 +30339,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.598Z
-                    updatedAt: 2026-12-28T00:03:19.598Z
+                    createdAt: 2026-12-28T01:15:14.000Z
+                    updatedAt: 2026-12-28T01:15:14.000Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -30631,8 +30633,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.614Z
-                    updatedAt: 2026-12-28T00:03:19.614Z
+                    createdAt: 2026-12-28T01:15:14.016Z
+                    updatedAt: 2026-12-28T01:15:14.016Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31014,8 +31016,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.667Z
-                    updatedAt: 2026-12-28T00:03:19.667Z
+                    createdAt: 2026-12-28T01:15:14.063Z
+                    updatedAt: 2026-12-28T01:15:14.063Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31114,8 +31116,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.683Z
-                    updatedAt: 2026-12-28T00:03:19.683Z
+                    createdAt: 2026-12-28T01:15:14.076Z
+                    updatedAt: 2026-12-28T01:15:14.076Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31207,8 +31209,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.727Z
-                    updatedAt: 2026-12-28T00:03:19.727Z
+                    createdAt: 2026-12-28T01:15:14.120Z
+                    updatedAt: 2026-12-28T01:15:14.120Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31300,8 +31302,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.741Z
-                    updatedAt: 2026-12-28T00:03:19.741Z
+                    createdAt: 2026-12-28T01:15:14.132Z
+                    updatedAt: 2026-12-28T01:15:14.132Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31394,8 +31396,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.757Z
-                    updatedAt: 2026-12-28T00:03:19.757Z
+                    createdAt: 2026-12-28T01:15:14.146Z
+                    updatedAt: 2026-12-28T01:15:14.146Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31487,8 +31489,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.763Z
-                    updatedAt: 2026-12-28T00:03:19.763Z
+                    createdAt: 2026-12-28T01:15:14.153Z
+                    updatedAt: 2026-12-28T01:15:14.153Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/StaticVoucherCampaign"
@@ -31586,8 +31588,8 @@ paths:
                     employeeID: EMpa729Fhe
                     createdBySourceID: 4058
                     merchantID: 736dhakidk
-                    createdAt: 2026-12-28T00:03:19.768Z
-                    updatedAt: 2026-12-28T00:03:19.768Z
+                    createdAt: 2026-12-28T01:15:14.158Z
+                    updatedAt: 2026-12-28T01:15:14.158Z
                     isActive: true
               schema:
                 $ref: "#/components/schemas/WTStaticVoucherCampaign"
@@ -31991,7 +31993,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-28T00:03:19.786Z
+                    dateTimeLastViewed: 2026-12-28T01:15:14.174Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32014,8 +32016,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-28T00:03:19.786Z
-                    updatedAt: 2026-12-28T00:03:19.786Z
+                    createdAt: 2026-12-28T01:15:14.175Z
+                    updatedAt: 2026-12-28T01:15:14.175Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -32104,7 +32106,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-28T00:03:19.796Z
+                    dateTimeLastViewed: 2026-12-28T01:15:14.182Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32127,8 +32129,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-28T00:03:19.796Z
-                    updatedAt: 2026-12-28T00:03:19.796Z
+                    createdAt: 2026-12-28T01:15:14.182Z
+                    updatedAt: 2026-12-28T01:15:14.182Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -32224,7 +32226,7 @@ paths:
                   value:
                     id: bs8ajdhk37
                     orderNumber: 5
-                    dateTimeLastViewed: 2026-12-28T00:03:19.832Z
+                    dateTimeLastViewed: 2026-12-28T01:15:14.213Z
                     authorizedAgainstCheckNumber: dweqd
                     authorizedAmount: 500
                     authorizedAmount_decimal: "5.00"
@@ -32247,8 +32249,8 @@ paths:
                     refundedAmount: 0
                     refundedTransactionID: ""
                     status: redeemed
-                    createdAt: 2026-12-28T00:03:19.832Z
-                    updatedAt: 2026-12-28T00:03:19.832Z
+                    createdAt: 2026-12-28T01:15:14.213Z
+                    updatedAt: 2026-12-28T01:15:14.213Z
                     merchantID: 736dhakidk
                     isActive: true
               schema:
@@ -38026,6 +38028,12 @@ paths:
       - Interactions
   /wallet/prizeGame/play:
     post:
+      description: |-
+        Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize
+        with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the
+        audited play with its odds snapshot, and on a win issues the prize into the guest's My
+        Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified
+        phone token; carries NO payment surface of any kind (plays are always free).
       operationId: playPrizeGame
       parameters: []
       requestBody:
@@ -38069,17 +38077,15 @@ paths:
                 $ref: "#/components/schemas/InternalServerError_500"
           description: Internal Server Error
       security: []
-      summary: |-
-        Play a prize game
-        Server-authoritative instant-win play (KAN-307): the server decides win/lose and the prize
-        with a crypto-grade RNG, enforces the per-guest play limit and prize inventory, records the
-        audited play with its odds snapshot, and on a win issues the prize into the guest's My
-        Prizes via the existing Prize (Advertisement Credit) scan path. Requires the OTP-verified
-        phone token; carries NO payment surface of any kind (plays are always free).
+      summary: Play a prize game
       tags:
       - Interactions
   /wallet/prizeGame/states:
     get:
+      description: |-
+        Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant
+        ended early. Takes up to 10 "PP" game ids, comma-separated; anything else is ignored. A game that no longer
+        exists reads as "ended". This is a status check: it records no page view.
       operationId: fetchPrizeGameStates
       parameters:
       - description: "Comma-separated \"PP\" game ids, at most 10"
@@ -38129,11 +38135,7 @@ paths:
                 $ref: "#/components/schemas/InternalServerError_500"
           description: Internal Server Error
       security: []
-      summary: |-
-        Check the state of prize games a guest's device remembers
-        Whether each game is upcoming, running or ended, so the wallet home can drop a card for a game the merchant
-        ended early. Takes up to 10 "PP" game ids, comma-separated; anything else is ignored. A game that no longer
-        exists reads as "ended". This is a status check: it records no page view.
+      summary: Check the state of prize games a guest's device remembers
       tags:
       - Interactions
   /wallet/advertisementCredit/fetchScans/{merchantID}:
